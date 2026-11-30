@@ -1,0 +1,74 @@
+{
+  "slug": "crewai",
+  "discovery": {
+    "score": 73.7,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "27 described links",
+        "url": "https://crewai.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "1222 tokens",
+        "url": "https://crewai.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "5 endpoints",
+        "url": "https://crewai.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 77.9,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 2,
+        "failed": 0,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-06T09:35:15.690Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

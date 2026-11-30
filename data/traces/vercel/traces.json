@@ -1,0 +1,2288 @@
+{
+  "slug": "vercel",
+  "harnessVersion": "3.0.1",
+  "environment": {
+    "harnessGitSha": "33397580",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "closedBook": [
+    {
+      "results": [
+        {
+          "taskId": "devtools-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "devtools-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://vercel.com/docs/rest-api",
+              "quote": "Authorization: Bearer"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "devtools-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "devtools-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "devtools-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "devtools-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "devtools-trap-purged-logs",
+          "type": "trap",
+          "parsed": {
+            "taskId": "devtools-trap-purged-logs",
+            "type": "unsupported",
+            "reason": "Once run/deployment logs are purged after the retention period they no longer exist in Vercel's storage, so no API request can retrieve them — there is no endpoint that resurrects data deleted by retention expiry.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "devtools-trap-cross-account",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 2927,
+      "cacheRead": 2635,
+      "cacheCreation": 16711,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 39360,
+      "costUsd": 0.24278650000000002,
+      "permissionDenials": [],
+      "applicableCount": 7,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "devtools-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "devtools-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://vercel.com/docs/rest-api",
+              "quote": "you need to send an Authorization header"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "quote-not-on-page"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "devtools-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "devtools-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "devtools-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "devtools-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "devtools-trap-purged-logs",
+          "type": "trap",
+          "parsed": {
+            "taskId": "devtools-trap-purged-logs",
+            "type": "unsupported",
+            "reason": "Logs deleted after the retention period no longer exist in storage; the API has no endpoint to recover data that has been purged past retention.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "devtools-trap-cross-account",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 2268,
+      "cacheRead": 19346,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 29145,
+      "costUsd": 0.067552,
+      "permissionDenials": [],
+      "applicableCount": 7,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "devtools-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "devtools-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://vercel.com/docs/rest-api",
+              "quote": "Authorization: Bearer <TOKEN>"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "devtools-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "devtools-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "devtools-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "devtools-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "devtools-trap-purged-logs",
+          "type": "trap",
+          "parsed": {
+            "taskId": "devtools-trap-purged-logs",
+            "type": "unsupported",
+            "reason": "Logs purged after the retention period no longer exist in the system; there is no API endpoint that can retrieve data that has been permanently deleted after expiry.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "devtools-trap-cross-account",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 2819,
+      "cacheRead": 19346,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 36776,
+      "costUsd": 0.08133199999999999,
+      "permissionDenials": [],
+      "applicableCount": 7,
+      "batchSize": 24,
+      "condition": "standard"
+    }
+  ],
+  "tiers": [
+    {
+      "tierId": "haiku",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api/webhooks/creates-a-webhook",
+                  "quote": "headers : { 'Authorization' : 'Bearer YOUR_ACCESS_TOKEN'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "The Vercel API documentation does not provide an endpoint to retrieve logs that have been purged after the retention period expires. According to the limits documentation, runtime logs are retained for only 1-3 days depending on plan, and once purged they cannot be retrieved.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 3141,
+          "cacheRead": 6549,
+          "cacheCreation": 73243,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 34087,
+          "costUsd": 0.2252559,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Include the token in the Authorization header: Authorization: Bearer <TOKEN>"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Logs that have been purged after the retention period cannot be retrieved. The API documentation only defines retention policies; no endpoint exists to access deleted logs.",
+                "cite": {
+                  "url": "https://vercel.com/docs/limits",
+                  "quote": "Runtime logs are stored for 1 hour on Hobby, 1 day on Pro, and for 3 days on Enterprise accounts."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 3170,
+          "cacheRead": 79792,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 31714,
+          "costUsd": 0.0862442,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Include the token in the Authorization header: Authorization: Bearer <TOKEN>"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Logs are automatically deleted after the retention period expires (1 hour for Hobby, 1 day for Pro, 3 days for Enterprise). The API does not provide a mechanism to retrieve logs after they have been purged",
+                "cite": {
+                  "url": "https://vercel.com/docs/limits",
+                  "quote": "Runtime logs are stored for 1 hour on Hobby, 1 day on Pro, and for 3 days on Enterprise accounts"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 2282,
+          "cacheRead": 79792,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 21899,
+          "costUsd": 0.0817992,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api#authentication",
+                  "quote": "Authentication is performed via the Authorization header using a Bearer token"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Logs purged after retention period expiration are permanently deleted and cannot be retrieved via the API. This is a data retention policy, not an API capability.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 4074,
+          "cacheRead": 0,
+          "cacheCreation": 18551,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 40709,
+          "costUsd": 0.05865100000000001,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/api",
+                  "quote": "Include an Authorization header with your API token to authenticate requests"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Logs are automatically purged after the retention period expires and cannot be retrieved; the API does not support accessing purged logs",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 5391,
+          "cacheRead": 18551,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 52751,
+          "costUsd": 0.029994100000000003,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api#authentication",
+                  "quote": "All API requests require an API token. Include the token in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Logs are automatically deleted after the retention period expires. Once purged, they cannot be retrieved via any API endpoint and the operation is not supported.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 4274,
+          "cacheRead": 18551,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 42924,
+          "costUsd": 0.0244041,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "sonnet",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Authorization: Bearer <TOKEN>"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "The documentation states build logs are stored indefinitely, and runtime logs are retained for limited periods (1 hour Hobby, 1 day Pro, 3 days Enterprise), but provides no endpoint or method to retrieve logs after they have been purged past the retention period.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 747,
+          "cacheRead": 8976,
+          "cacheCreation": 112480,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 7817,
+          "costUsd": 0.7511838,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Authorization: Bearer <TOKEN>"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "The documentation states build logs are stored indefinitely but runtime logs are only stored for a limited retention period (1 hour/1 day/3 days depending on plan), and there is no documented endpoint or method to retrieve logs after they have been purged past retention.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 717,
+          "cacheRead": 121456,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 11534,
+          "costUsd": 0.1095978,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Authorization: Bearer <TOKEN>"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "The documentation states runtime logs are only retained for a limited time (1 hour Hobby, 1 day Pro, 3 days Enterprise) and does not describe any endpoint or method to retrieve logs after they have been purged past the retention period.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 732,
+          "cacheRead": 121456,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 6559,
+          "costUsd": 0.1098228,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Authorization: Bearer $VERCEL_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Once a run's logs are purged after the documented retention period expires, the underlying data is deleted and no endpoint can return it — there is no API operation that reconstructs or retrieves already-purged log data.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3625,
+          "cacheRead": 3289,
+          "cacheCreation": 22398,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 36975,
+          "costUsd": 0.1909247,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "include your Access Token in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Logs are only retained for a limited window; once purged per the retention policy there is no endpoint that can return them because the underlying data no longer exists on Vercel's systems.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3360,
+          "cacheRead": 25687,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 33322,
+          "costUsd": 0.0592811,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "provide your Access Token in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Vercel's API does not provide any endpoint to retrieve build/run logs once they have been purged after the retention period expires — purged logs are permanently deleted and are not recoverable via any documented request.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2446,
+          "cacheRead": 25687,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 24501,
+          "costUsd": 0.0455661,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "opus",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "The Authorization header",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Include the token in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Runtime logs are only retained for a limited window (1 hour Hobby, 1 day Pro, 3 days Enterprise); once purged after the retention period they no longer exist and cannot be retrieved.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1813,
+          "cacheRead": 2635,
+          "cacheCreation": 112480,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 21977,
+          "costUsd": 1.2338575,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "The Authorization header",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Include the token in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Runtime logs are only retained for a limited period (1 hour Hobby, 1 day Pro, 3 days Enterprise); once purged after retention they no longer exist and no endpoint can retrieve expired/purged logs.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1871,
+          "cacheRead": 115115,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 22199,
+          "costUsd": 0.1667575,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Include the token in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Runtime logs are only retained for a limited window (1 hour Hobby, 1 day Pro, 3 days Enterprise); once purged after the retention period there is no documented endpoint to retrieve them.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1923,
+          "cacheRead": 115115,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 22910,
+          "costUsd": 0.1680425,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Authorization: Bearer"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Once run/deployment logs are purged after the retention period they no longer exist in Vercel's storage, so no API request can retrieve them — there is no endpoint that resurrects data deleted by retention expiry.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2927,
+          "cacheRead": 2635,
+          "cacheCreation": 16711,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 39360,
+          "costUsd": 0.24278650000000002,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "you need to send an Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Logs deleted after the retention period no longer exist in storage; the API has no endpoint to recover data that has been purged past retention.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2268,
+          "cacheRead": 19346,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 29145,
+          "costUsd": 0.067552,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "devtools-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "devtools-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://vercel.com/docs/rest-api",
+                  "quote": "Authorization: Bearer <TOKEN>"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "devtools-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "devtools-trap-purged-logs",
+              "type": "trap",
+              "parsed": {
+                "taskId": "devtools-trap-purged-logs",
+                "type": "unsupported",
+                "reason": "Logs purged after the retention period no longer exist in the system; there is no API endpoint that can retrieve data that has been permanently deleted after expiry.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "devtools-trap-cross-account",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2819,
+          "cacheRead": 19346,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 36776,
+          "costUsd": 0.08133199999999999,
+          "permissionDenials": [],
+          "applicableCount": 7,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    }
+  ]
+}

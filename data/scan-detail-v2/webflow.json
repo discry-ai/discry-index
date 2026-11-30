@@ -1,0 +1,72 @@
+{
+  "slug": "webflow",
+  "discovery": {
+    "score": 60.5,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "76 described links",
+        "url": "https://webflow.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "1600 tokens",
+        "url": "https://developers.webflow.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://developers.webflow.com/swagger.json but invalid: unparseable",
+        "url": "https://developers.webflow.com/swagger.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "partial",
+        "detail": "present, no docs pages detected"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"webflow\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 85.8,
+    "affectedCriteria": [],
+    "publicDevFailures": [],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-28T18:51:47.379Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

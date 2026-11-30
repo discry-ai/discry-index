@@ -1,0 +1,91 @@
+{
+  "slug": "apimatic",
+  "discovery": {
+    "score": 44.7,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "10 described links",
+        "url": "https://apimatic.io/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "235428 tokens",
+        "url": "https://docs.apimatic.io/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "fail",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://www.apimatic.io/openapi/additionalproperties but invalid: unparseable",
+        "url": "https://www.apimatic.io/openapi/additionalproperties"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 32.3,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "devtools-apiversioning",
+        "type": "factual",
+        "prompt": "How does a client select this API's version (exact header name or URL segment)?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      },
+      {
+        "taskId": "devtools-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 2,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-04T10:57:04.671Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

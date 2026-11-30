@@ -1,0 +1,81 @@
+{
+  "slug": "senzing",
+  "discovery": {
+    "score": 26.3,
+    "checks": {
+      "llmsTxt": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "llmsFullTxt": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "fail",
+        "detail": "no publicly accessible spec found",
+        "url": null
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "partial",
+        "detail": "present, no docs pages detected"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"senzing\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 42.6,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "infra-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 1,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-23T06:56:58.855Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

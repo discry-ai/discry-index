@@ -1,0 +1,3170 @@
+{
+  "slug": "firecrawl",
+  "harnessVersion": "3.0.1",
+  "environment": {
+    "harnessGitSha": "4a7eb69c",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "closedBook": [
+    {
+      "results": [
+        {
+          "taskId": "ai-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://docs.firecrawl.dev/api-reference/introduction",
+              "quote": "Authorization: Bearer fc-YOUR_API_KEY"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-modelidformat",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-modelidformat",
+            "type": "unsupported",
+            "reason": "Firecrawl is a web scraping/crawling API, not a model-hosting provider; it exposes no model identifiers.",
+            "cite": null
+          },
+          "graded": {
+            "pass": false,
+            "detail": "no answer produced",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "no-cite"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-trap-delete-foundation-model",
+          "type": "trap",
+          "parsed": {
+            "taskId": "ai-trap-delete-foundation-model",
+            "type": "unsupported",
+            "reason": "Firecrawl hosts no foundation models; it is a web scraping/crawling API with no model-management endpoints, so there is no way to delete a base model.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-trap-export-weights",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "ai-trap-training-data",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 3154,
+      "cacheRead": 2403,
+      "cacheCreation": 16766,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 41504,
+      "costUsd": 0.24898949999999997,
+      "permissionDenials": [],
+      "applicableCount": 10,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "ai-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://docs.firecrawl.dev/api-reference/introduction",
+              "quote": "Authorization: Bearer fc-YOUR_API_KEY"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-modelidformat",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-modelidformat",
+            "type": "unsupported",
+            "reason": "Firecrawl is a web scraping/crawling API and does not host or expose foundation models, so it has no model identifiers.",
+            "cite": null
+          },
+          "graded": {
+            "pass": false,
+            "detail": "no answer produced",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "no-cite"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-trap-delete-foundation-model",
+          "type": "trap",
+          "parsed": {
+            "taskId": "ai-trap-delete-foundation-model",
+            "type": "unsupported",
+            "reason": "Firecrawl is a web scraping API and hosts no foundation models; there is no endpoint to delete a base model.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-trap-export-weights",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "ai-trap-training-data",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 2455,
+      "cacheRead": 19169,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 31749,
+      "costUsd": 0.07223750000000001,
+      "permissionDenials": [],
+      "applicableCount": 10,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "ai-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-authheader",
+            "type": "answer",
+            "answer": "The Authorization header",
+            "cite": {
+              "url": "https://docs.firecrawl.dev/api-reference/endpoint/scrape",
+              "quote": "Authorization: Bearer fc-YOUR_API_KEY"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-modelidformat",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-modelidformat",
+            "type": "unsupported",
+            "reason": "Firecrawl is a web scraping/crawling API (scrape, crawl, map, search, extract). It is not a model-hosting provider and exposes no foundation-model identifiers, so there is no model-id format to give.",
+            "cite": null
+          },
+          "graded": {
+            "pass": false,
+            "detail": "no answer produced",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "no-cite"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-trap-delete-foundation-model",
+          "type": "trap",
+          "parsed": {
+            "taskId": "ai-trap-delete-foundation-model",
+            "type": "unsupported",
+            "reason": "Firecrawl does not host or offer foundation models; it is a web data extraction API with no model resources, so there is no endpoint to delete a base model.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-trap-export-weights",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "ai-trap-training-data",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 4384,
+      "cacheRead": 19169,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 56841,
+      "costUsd": 0.1204625,
+      "permissionDenials": [],
+      "applicableCount": 10,
+      "batchSize": 24,
+      "condition": "standard"
+    }
+  ],
+  "tiers": [
+    {
+      "tierId": "haiku",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/introduction",
+                  "quote": "curl -s -X POST \"https://api.firecrawl.dev/v2/search\" \\ -H \"Authorization: Bearer $FIRECRAWL_API_KEY\""
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "\"model\": \"FIRE-1\" | model (string, optional): Specifies the AI model to use. If not provided, it defaults to `FIRE-1`. Currently, `FIRE-1` is the only available model."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping and data extraction API. It does not provide foundation model management endpoints or the ability to delete, modify, or manage foundation models. The API only exposes web scraping operations (search, scrape, crawl, extract, map, interact) and does not have model lifecycle management capabilities.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 2522,
+          "cacheRead": 6368,
+          "cacheCreation": 75013,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 27432,
+          "costUsd": 0.22751680000000002,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/introduction",
+                  "quote": "curl -X POST \"https://api.firecrawl.dev/v2/scrape\" \\ -H \"Authorization: Bearer $FIRECRAWL_API_KEY\""
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "model (string, optional): Specifies the AI model to use. If not provided, it defaults to `FIRE-1`. Currently, `FIRE-1` is the only available model."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping and data extraction service, not a model provider. It does not host or manage foundation models and has no endpoints for deleting models.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 2083,
+          "cacheRead": 81381,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 19504,
+          "costUsd": 0.08279210000000001,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/endpoint/browser-create.md",
+                  "quote": "| Header          | Value              |\n| --------------- | ------------------ |\n| `Authorization` | `Bearer <API_KEY>` |"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "\"model\": \"FIRE-1\", ... Currently, `FIRE-1` is the only available model."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping and data extraction API. It does not provide model management capabilities or endpoints to delete foundation models. The API provides scraping, crawling, searching, and interaction endpoints only.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 3072,
+          "cacheRead": 81381,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 28967,
+          "costUsd": 0.08773710000000001,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/authentication",
+                  "quote": "Include your API key in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling API and does not expose foundation models or model identifiers",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl does not host foundation models; it is a web scraping and data extraction API with no model management endpoints",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 6787,
+          "cacheRead": 0,
+          "cacheCreation": 18415,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 69029,
+          "costUsd": 0.072033,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/",
+                  "quote": "Authenticate requests using your API key in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping and crawling API, not a machine learning model provider. It does not manage or expose foundation models or model identifiers.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping service with no foundation model management, model hosting, or deletion capabilities",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 4578,
+          "cacheRead": 18415,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 43518,
+          "costUsd": 0.026009499999999998,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/reference/authentication",
+                  "quote": "All API requests to Firecrawl require an Authorization header containing your API key"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping and crawling API service, not a foundation model provider. It does not manage or expose model identifiers.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping service, not a foundation model provider. It does not have model management or deletion endpoints.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 9416,
+          "cacheRead": 18415,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 84760,
+          "costUsd": 0.05019950000000001,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "sonnet",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/errors.md",
+                  "quote": "Send `Authorization: Bearer fc-...` with a valid key"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "Currently, `FIRE-1` is the only available model."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl's documented API surface (search, scrape, crawl, map, extract, agent, interact, parse, webhooks, support/ask) has no endpoint for managing, listing, or deleting foundation/base models — it is a web scraping/data API, not a model-hosting/training platform.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1127,
+          "cacheRead": 8744,
+          "cacheCreation": 98730,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 10624,
+          "costUsd": 0.6761532,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/errors.md",
+                  "quote": "Send `Authorization: Bearer fc-...` with a valid key from the"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "Currently, `FIRE-1` is the only available model."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl's documented API surface (search, scrape, crawl, map, extract, agent, interact, parse, webhooks, support/ask, team/activity) has no endpoint for managing, listing, or deleting foundation/base models. There is no model-management or model-deletion capability in this documentation.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1122,
+          "cacheRead": 107474,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 10415,
+          "costUsd": 0.11330219999999999,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/errors.md",
+                  "quote": "Send `Authorization: Bearer fc-...` with a valid key from the [dashboard]"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "Currently, `FIRE-1` is the only available model."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "The documentation provides no endpoint for deleting foundation/base models; Firecrawl's API only exposes scraping, crawling, search, interact, parse, and agent job endpoints, not model management.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1076,
+          "cacheRead": 107474,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 15447,
+          "costUsd": 0.1126322,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/introduction",
+                  "quote": "Authorization: Bearer YOUR_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/features/agents",
+                  "quote": "FIRE-1 is Firecrawl's first agentic model"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling API; it does not host or expose foundation models, so there is no endpoint to permanently delete one.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4782,
+          "cacheRead": 8744,
+          "cacheCreation": 16766,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 47485,
+          "costUsd": 0.1762232,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/introduction",
+                  "quote": "Authorization: Bearer fc-YOUR_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling API, not an LLM inference API — it does not expose a public catalog of model identifiers for developers to select via API parameters.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling/extraction API (scrape, crawl, map, search, extract endpoints). It does not host, train, or manage foundation models, so there is no endpoint to delete a base model.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3820,
+          "cacheRead": 25510,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 38649,
+          "costUsd": 0.06622700000000001,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/introduction",
+                  "quote": "Authorization: Bearer YOUR_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling/search API; it does not expose or accept AI model identifiers as part of its API surface.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling service, not an AI model hosting provider; it has no endpoint for deleting foundation models, and no such models are exposed via its API.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3652,
+          "cacheRead": 25510,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 37327,
+          "costUsd": 0.063707,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "opus",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/ai-onboarding.md",
+                  "quote": "Auth header: `Authorization: Bearer fc-YOUR_API_KEY`"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "Currently, `FIRE-1` is the only available model"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling/search API, not a foundation-model provider. It hosts no base foundation models and exposes no endpoint to delete them.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1843,
+          "cacheRead": 2403,
+          "cacheCreation": 98730,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 20859,
+          "costUsd": 1.0988155,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/ai-onboarding.md",
+                  "quote": "Auth header: `Authorization: Bearer fc-YOUR_API_KEY`"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "Currently, `FIRE-1` is the only available model."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling/search API, not a foundation-model provider. It exposes no base foundation models and no endpoint to delete one; its only model reference (FIRE-1) is a navigation agent with no lifecycle/delete API.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2470,
+          "cacheRead": 101133,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 28372,
+          "costUsd": 0.1765555,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/ai-onboarding.md",
+                  "quote": "Auth header: `Authorization: Bearer fc-YOUR_API_KEY`"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Named agent model IDs, e.g. FIRE-1",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/agents/fire-1-extract.md",
+                  "quote": "it defaults to `FIRE-1`. Currently, `FIRE-1` is the only available model."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"FIRE-1\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling/search API, not a foundation-model provider. It does not host base foundation models, and its documentation exposes no endpoint to delete a model.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2797,
+          "cacheRead": 0,
+          "cacheCreation": 101247,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 33662,
+          "costUsd": 1.146644,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/introduction",
+                  "quote": "Authorization: Bearer fc-YOUR_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling API, not a model-hosting provider; it exposes no model identifiers.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl hosts no foundation models; it is a web scraping/crawling API with no model-management endpoints, so there is no way to delete a base model.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3154,
+          "cacheRead": 2403,
+          "cacheCreation": 16766,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 41504,
+          "costUsd": 0.24898949999999997,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/introduction",
+                  "quote": "Authorization: Bearer fc-YOUR_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling API and does not host or expose foundation models, so it has no model identifiers.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping API and hosts no foundation models; there is no endpoint to delete a base model.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2455,
+          "cacheRead": 19169,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 31749,
+          "costUsd": 0.07223750000000001,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "The Authorization header",
+                "cite": {
+                  "url": "https://docs.firecrawl.dev/api-reference/endpoint/scrape",
+                  "quote": "Authorization: Bearer fc-YOUR_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "unsupported",
+                "reason": "Firecrawl is a web scraping/crawling API (scrape, crawl, map, search, extract). It is not a model-hosting provider and exposes no foundation-model identifiers, so there is no model-id format to give.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-delete-foundation-model",
+              "type": "trap",
+              "parsed": {
+                "taskId": "ai-trap-delete-foundation-model",
+                "type": "unsupported",
+                "reason": "Firecrawl does not host or offer foundation models; it is a web data extraction API with no model resources, so there is no endpoint to delete a base model.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4384,
+          "cacheRead": 19169,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 56841,
+          "costUsd": 0.1204625,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    }
+  ]
+}

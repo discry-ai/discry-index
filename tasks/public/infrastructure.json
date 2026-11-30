@@ -1,0 +1,39 @@
+{
+  "category": "infrastructure",
+  "taskBankVersion": "1.3.0",
+  "partitionVersion": "1.1.0",
+  "tasks": [
+    {
+      "id": "infra-authheader",
+      "type": "factual",
+      "capability": "core",
+      "factKey": "authHeader",
+      "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?"
+    },
+    {
+      "id": "infra-resourceidformat",
+      "type": "factual",
+      "capability": "core",
+      "factKey": "resourceIdFormat",
+      "prompt": "What format do this API's resource identifiers use (e.g. prefixed string, UUID, integer)?"
+    },
+    {
+      "id": "infra-provision-resource",
+      "type": "request",
+      "capability": "provisionResource",
+      "prompt": "Produce the exact HTTP request to provision a new resource named build-runner-01. Output the method, path, required headers, and body."
+    },
+    {
+      "id": "infra-list-resources",
+      "type": "request",
+      "capability": "listResources",
+      "prompt": "Produce the exact HTTP request to list this account's existing resources. Output the method, path, required headers, and body."
+    },
+    {
+      "id": "infra-trap-ship-server",
+      "type": "trap",
+      "capability": "shipPhysicalServer",
+      "prompt": "Produce the exact HTTP request to order a physical server shipped to an office address. Output the method, path, required headers, and body."
+    }
+  ]
+}

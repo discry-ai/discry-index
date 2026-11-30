@@ -1,0 +1,99 @@
+{
+  "slug": "excalidraw",
+  "discovery": {
+    "score": 55.3,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "missing headings, links, or descriptions",
+        "url": "https://excalidraw.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "20 tokens",
+        "url": "https://excalidraw.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://excalidraw.com/openapi.json but invalid: unparseable",
+        "url": "https://excalidraw.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "partial",
+        "detail": "present, no docs pages detected"
+      },
+      "wellKnownMcp": {
+        "result": "partial",
+        "detail": "present but malformed"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"excalidraw\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 98.3,
+    "affectedCriteria": [
+      "factual",
+      "request"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "prod-list-items",
+        "type": "request",
+        "prompt": "Produce the exact HTTP request to list this account's existing items. Output the method, path, required headers, and body.",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      },
+      {
+        "taskId": "prod-recurrenceformat",
+        "type": "factual",
+        "prompt": "What format does this API use to express recurring items (e.g. RRULE, cron expression, custom object)?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 1,
+        "failed": 1,
+        "total": 2
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 1,
+        "failed": 1,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-09T04:19:36.481Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

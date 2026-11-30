@@ -1,0 +1,129 @@
+{
+  "instrumentHash": "018b7576a23f035e90a6c1b5940ceb493d0fa3b84a8665cc153e690b7d1948bf",
+  "lockedAt": "2026-07-29T20:54:48.672Z",
+  "harnessVersion": "3.0.0",
+  "taskBankVersion": "1.3.0",
+  "labelSchemeVersion": "1.0.0",
+  "files": [
+    {
+      "path": "harness/config/harness.json",
+      "sha256": "b57a7b287fbe65a656254bdd1fdc720167458d34f8c66fa2734a77f45404e059"
+    },
+    {
+      "path": "harness/scan-v2.mjs",
+      "sha256": "1db6df2eb8e45e56db73b7dcb1b88f2ade0c705a1ee47c767d6a827a34244128"
+    },
+    {
+      "path": "packages/scan-engine/config/label-scheme.json",
+      "sha256": "cf3da2683ab6ac0908e43fc96c7540b5845b25932565d53d7a3275c42ab2b204"
+    },
+    {
+      "path": "packages/scan-engine/config/tiers.json",
+      "sha256": "a80cc12947fd472d4028e86dd5a81f1d706c090d0762d974592cf82a481769b9"
+    },
+    {
+      "path": "packages/scan-engine/lib/absence.mjs",
+      "sha256": "a5eceb94e1cc3b030787a3e5bcb4c2b220f7cee6afeebb24edabcae8fb1adc9b"
+    },
+    {
+      "path": "packages/scan-engine/lib/artifacts.mjs",
+      "sha256": "f7d07aafae733f3cd969ee0c22180829593e1c432c097cbdf81cd35b73c1fe38"
+    },
+    {
+      "path": "packages/scan-engine/lib/corpus.mjs",
+      "sha256": "46253594a1bdbd5bf3492a3993e41805d4e6d69a829c9253619365aecbba34fa"
+    },
+    {
+      "path": "packages/scan-engine/lib/discovery.mjs",
+      "sha256": "5f02393edf796932563f6ec310a9f91df79a8e272b9f3c7844f41c087568148e"
+    },
+    {
+      "path": "packages/scan-engine/lib/extract.mjs",
+      "sha256": "c749317cd0be6ba417b668b4670a71cd392232a8728982891519608141fb519e"
+    },
+    {
+      "path": "packages/scan-engine/lib/fallback.mjs",
+      "sha256": "567d88fe0d298360b73df80cfab5d7ef88bc10d97e36b3d31124e01bbce06f71"
+    },
+    {
+      "path": "packages/scan-engine/lib/fetcher.mjs",
+      "sha256": "a360efa64a28644c8d6f783e2ff90b43625072e29d8ac5adbc3e8f5e1722d4e9"
+    },
+    {
+      "path": "packages/scan-engine/lib/gt-shape.mjs",
+      "sha256": "2982ff88fd387b7757fd733b68e648cc97a88d78654641476c403462cee9e31a"
+    },
+    {
+      "path": "packages/scan-engine/lib/quiz.mjs",
+      "sha256": "46b427ee42dd6d897027dfe9ecb7cfc8f3fc71cce1341ad68d3ff450074b6015"
+    },
+    {
+      "path": "packages/scan-engine/lib/scoring.mjs",
+      "sha256": "95a40ac20e859b29573b28bd70eb3851c760d93e0bbf3b107ec315634526823e"
+    },
+    {
+      "path": "packages/scan-engine/lib/spec.mjs",
+      "sha256": "3bfbf3ef115baf878541aa822ef0844270d8b315e751641e5f3a9a98c38e5656"
+    },
+    {
+      "path": "packages/scan-engine/lib/taskbank.mjs",
+      "sha256": "01f2d1f605c9e8deecd867146c5fdd754a4ab8074f56ff4da5ed1fc1088ca11e"
+    },
+    {
+      "path": "packages/scan-engine/lib/tiers.mjs",
+      "sha256": "35010df26a391e59d000dafc6a5d4c9dd5bc747c8e6186fa0d6f6d2eac92fb5a"
+    },
+    {
+      "path": "packages/scan-engine/lib/validators.mjs",
+      "sha256": "964b6403c843ea9d5a0909328be5e25e60c34dd187a82e14d8f4ae2037fd08bd"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/ai.json",
+      "sha256": "b00f5e55234a37baf33c6b379e61f2daafab22fa9fec7863f09e50b15a990754"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/analytics.json",
+      "sha256": "1aa5a7d2db389bdae450e275fecf1ce9e4353bab1d5b5baa7b291abd6ce5e675"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/auth.json",
+      "sha256": "017e7a3167f3c6ef89d8126f80ab27b3c658748e3d02b421341580d473fff74e"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/cms.json",
+      "sha256": "4afcc1f8fe9d1eed290913bcbf7b87a8ea7cb899100a4cbfc8caa1b73f8ecadd"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/commerce.json",
+      "sha256": "3cd7bccbb740a8faa5426b325c9b879b1b5bf98ac56dca8800f6a6a3d66e92e7"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/communication.json",
+      "sha256": "56572b53ef81e0cdcbc288b64a3944eb71163a81523a2812fa451a878aa07c40"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/crm.json",
+      "sha256": "46767fda311bfa1573cd0c5bfac45cfdbe5cce1ed8936ac3abfd92e1072b4874"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/devtools.json",
+      "sha256": "a2a4e382a645d898b0c7d9a60b29ffcf527a5fb1b1c3dd498232950c0825a6a1"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/infrastructure.json",
+      "sha256": "3fee6dc328f37a7a8d36c131e4203b663f5f1f8f0a60b08f0827135671a9f7bd"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/paradigm-overlays.json",
+      "sha256": "72d742438ceb5359fe4a2403df04a0ec01b4e7c8af1621dfbd21b94ca9019b32"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/payments.json",
+      "sha256": "1b64a252fd132e45408b4e1518800fc24f89291aeb63596f7c2aae4907fa5f47"
+    },
+    {
+      "path": "packages/scan-engine/taskbanks/productivity.json",
+      "sha256": "d311a0528b52cc90389e5e8e1168003035b903d467c56a6158c597f39da8ca1e"
+    }
+  ]
+}

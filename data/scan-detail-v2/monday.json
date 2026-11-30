@@ -1,0 +1,90 @@
+{
+  "slug": "monday",
+  "discovery": {
+    "score": 78.9,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "53 described links",
+        "url": "https://monday.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "1221 tokens",
+        "url": "https://developer.monday.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "2 endpoints",
+        "url": "https://monday.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "pass",
+        "detail": "valid JSON"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 91.7,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "prod-recurrenceformat",
+        "type": "factual",
+        "prompt": "What format does this API use to express recurring items (e.g. RRULE, cron expression, custom object)?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 1,
+        "failed": 1,
+        "total": 2
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 2,
+        "failed": 0,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-16T06:58:36.880Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

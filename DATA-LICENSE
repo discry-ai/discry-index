@@ -1,0 +1,27 @@
+Copyright Discry LLC
+
+The following are licensed under the Creative Commons Attribution 4.0
+International Public License (CC BY 4.0):
+
+  data/                    the published Index data, scan detail and traces
+  tasks/                   the 55 public tasks
+  methodology/             the methodology text
+  scoring/holdout/*.md     the holdout policy and the instrument version note
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution. Discry requests this exact string, with the scan date taken from
+the record you used:
+
+  Discry Index, Discry LLC, https://index.discry.ai, CC BY 4.0, scan date as shown
+
+If you change the data (re-scoring, re-banding, filtering in a way that changes
+a ranking, or combining it with your own measurements), say so next to the
+attribution.
+
+Third-party documentation text quoted inside the traces is published as
+evidence for a score, is attributed to its source, and is not licensed by
+Discry LLC.
+
+Everything else in this repository is licensed under the Apache License 2.0
+(see LICENSE).

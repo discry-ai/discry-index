@@ -1,0 +1,82 @@
+{
+  "slug": "redhat",
+  "discovery": {
+    "score": 55.3,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "28 described links",
+        "url": "https://redhat.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://redhat.com/docs/openapi.json but invalid: unparseable",
+        "url": "https://redhat.com/docs/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 32.4,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "infra-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 1,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-21T13:15:56.020Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

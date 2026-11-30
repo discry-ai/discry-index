@@ -1,0 +1,81 @@
+{
+  "slug": "render",
+  "discovery": {
+    "score": 73.7,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "339 described links",
+        "url": "https://render.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "243006 tokens",
+        "url": "https://render.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "14 endpoints",
+        "url": "https://render.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "wellKnownMcp": {
+        "result": "pass",
+        "detail": "valid JSON"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"render\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 93.1,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 2,
+        "failed": 0,
+        "total": 2
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-21T13:20:34.576Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

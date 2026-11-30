@@ -1,0 +1,83 @@
+{
+  "slug": "telegram",
+  "discovery": {
+    "score": 31.6,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "missing headings, links, or descriptions",
+        "url": "https://telegram.org/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "546 tokens",
+        "url": "https://telegram.org/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "fail",
+        "detail": "no robots.txt"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://telegram.org/openapi.json but invalid: not-an-openapi-document",
+        "url": "https://telegram.org/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"telegram\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 64.7,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "comm-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 1,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-26T19:21:02.511Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

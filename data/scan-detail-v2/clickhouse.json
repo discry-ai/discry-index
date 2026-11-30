@@ -1,0 +1,81 @@
+{
+  "slug": "clickhouse",
+  "discovery": {
+    "score": 65.8,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "oversized (>50KB)",
+        "url": "https://clickhouse.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "6659427 tokens",
+        "url": "https://clickhouse.com/docs/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://clickhouse.com/docs/integrations/clickpipes/programmatic-access/openapi.md but invalid: unparseable",
+        "url": "https://clickhouse.com/docs/integrations/clickpipes/programmatic-access/openapi.md"
+      },
+      "agentsMd": {
+        "result": "partial",
+        "detail": "present but minimal (<200 chars)"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"clickhouse\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 91.3,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 2,
+        "failed": 0,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-05T15:06:49.130Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

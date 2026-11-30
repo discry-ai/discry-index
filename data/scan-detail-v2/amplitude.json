@@ -1,0 +1,91 @@
+{
+  "slug": "amplitude",
+  "discovery": {
+    "score": 60.5,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "174 described links",
+        "url": "https://amplitude.com/docs/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "4492 tokens",
+        "url": "https://amplitude.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://amplitude.com/openapi.json but invalid: unparseable",
+        "url": "https://amplitude.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 54.4,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "analytics-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      },
+      {
+        "taskId": "analytics-eventtimestamp",
+        "type": "factual",
+        "prompt": "What field name does this API use for the timestamp on an event or data point (exact field name)?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 2,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-01T20:07:46.513Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

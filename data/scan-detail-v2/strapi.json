@@ -1,0 +1,90 @@
+{
+  "slug": "strapi",
+  "discovery": {
+    "score": 73.7,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "oversized (>50KB)",
+        "url": "https://docs.strapi.io/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "569309 tokens",
+        "url": "https://docs.strapi.io/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://docs.strapi.io/cms/api/openapi.md but invalid: unparseable",
+        "url": "https://docs.strapi.io/cms/api/openapi.md"
+      },
+      "agentsMd": {
+        "result": "pass",
+        "detail": "10930 chars"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"strapi\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 86.6,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "cms-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 1,
+        "total": 1
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-25T09:32:58.531Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

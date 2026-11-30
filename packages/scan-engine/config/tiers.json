@@ -1,0 +1,69 @@
+{
+  "tiers": [
+    {
+      "id": "oss-llama31-8b",
+      "provider": "ollama",
+      "model": "llama3.1:8b",
+      "endpoint": "http://localhost:11434",
+      "weightsHash": "46e0c10c039e",
+      "numCtx": 65536,
+      "enabled": false,
+      "badgeName": "oss-ready"
+    },
+    {
+      "id": "oss-qwen25-7b",
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "endpoint": "http://localhost:11434",
+      "weightsHash": "845dbda0ea48",
+      "numCtx": 65536,
+      "enabled": false,
+      "badgeName": "oss-ready"
+    },
+    {
+      "id": "oss-llama32-3b",
+      "provider": "ollama",
+      "model": "llama3.2:3b",
+      "endpoint": "http://localhost:11434",
+      "weightsHash": "a80c4f17acd5",
+      "numCtx": 65536,
+      "enabled": false,
+      "badgeName": "oss-ready"
+    },
+    {
+      "id": "oss-qwen25-14b",
+      "provider": "ollama",
+      "model": "qwen2.5:14b",
+      "endpoint": "http://localhost:11434",
+      "weightsHash": "7cdf5a0187d5",
+      "numCtx": 65536,
+      "enabled": false,
+      "badgeName": "oss-ready"
+    },
+    {
+      "id": "haiku",
+      "provider": "claude-cli",
+      "model": "claude-haiku-4-5-20251001",
+      "enabled": true,
+      "pinned": true,
+      "badgeName": "haiku-ready"
+    },
+    {
+      "id": "sonnet",
+      "provider": "claude-cli",
+      "model": "claude-sonnet-5",
+      "enabled": true,
+      "pinned": true,
+      "badgeName": "sonnet-gated"
+    },
+    {
+      "id": "opus",
+      "provider": "claude-cli",
+      "model": "claude-opus-4-8",
+      "enabled": true,
+      "pinned": true,
+      "reference": true,
+      "badgeName": "frontier-only"
+    }
+  ]
+}

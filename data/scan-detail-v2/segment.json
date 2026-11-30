@@ -1,0 +1,52 @@
+{
+  "slug": "segment",
+  "discovery": {
+    "score": 50,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "missing headings, links, or descriptions",
+        "url": "https://segment.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "5632 tokens",
+        "url": "https://segment.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://segment.com/openapi.json but invalid: unparseable",
+        "url": "https://segment.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "partial",
+        "detail": "present, no docs pages detected"
+      },
+      "wellKnownMcp": {
+        "result": "partial",
+        "detail": "present but malformed"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": null,
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": null,
+    "runs": null,
+    "lastAssessed": "2026-08-22T14:10:31.981Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

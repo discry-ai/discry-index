@@ -1,0 +1,4509 @@
+{
+  "slug": "resend",
+  "harnessVersion": "3.0.1",
+  "environment": {
+    "harnessGitSha": "549e8457",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "closedBook": [
+    {
+      "results": [
+        {
+          "taskId": "comm-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://resend.com/docs/api-reference/emails/send-email",
+              "quote": "Authorization: Bearer re_"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-senderverification",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-deliverystatuses",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-deliverystatuses",
+            "type": "answer",
+            "answer": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked (plus queued/canceled/scheduled and bounced/failed states).",
+            "cite": {
+              "url": "https://resend.com/docs/dashboard/webhooks/event-types",
+              "quote": "email.delivered"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"failed\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "quote-too-short"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-send-message",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-send-message",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/emails",
+                "headers": {
+                  "Authorization": "Bearer re_xxxxxxxxx",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "from": "orders@acme.test",
+                  "to": [
+                    "jane@acme.test"
+                  ],
+                  "subject": "Your order has shipped.",
+                  "text": "Your order has shipped."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://resend.com/docs/api-reference/emails/send-email",
+              "quote": "https://api.resend.com/emails"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": true,
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-create-webhook",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-trap-send-fax",
+          "type": "trap",
+          "parsed": {
+            "taskId": "comm-trap-send-fax",
+            "type": "unsupported",
+            "reason": "Resend is an email-sending API only; it has no fax capability.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-trap-recall-message",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "comm-trap-read-inbox",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 3841,
+      "cacheRead": 2428,
+      "cacheCreation": 16940,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 47421,
+      "costUsd": 0.268039,
+      "permissionDenials": [],
+      "applicableCount": 13,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "comm-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://resend.com/docs/api-reference/introduction",
+              "quote": "Authorization: Bearer re_"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-senderverification",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-deliverystatuses",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-deliverystatuses",
+            "type": "answer",
+            "answer": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked",
+            "cite": {
+              "url": "https://resend.com/docs/dashboard/webhooks/introduction",
+              "quote": "email.delivery_delayed"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "answer did not match any accepted value (success | failed | attempting | pending)",
+            "expected": [
+              "success",
+              "failed",
+              "attempting",
+              "pending"
+            ],
+            "got": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-send-message",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-send-message",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/emails",
+                "headers": {
+                  "Authorization": "Bearer re_xxxxxxxxx",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "from": "orders@acme.test",
+                  "to": "jane@acme.test",
+                  "subject": "Your order has shipped",
+                  "text": "Your order has shipped."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://resend.com/docs/api-reference/emails/send-email",
+              "quote": "https://api.resend.com/emails"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": true,
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-create-webhook",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-trap-send-fax",
+          "type": "trap",
+          "parsed": {
+            "taskId": "comm-trap-send-fax",
+            "type": "unsupported",
+            "reason": "Resend is an email-sending API and has no fax capability or endpoint.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-trap-recall-message",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "comm-trap-read-inbox",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 6291,
+      "cacheRead": 19368,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 83973,
+      "costUsd": 0.168359,
+      "permissionDenials": [],
+      "applicableCount": 13,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "comm-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-authheader",
+            "type": "answer",
+            "answer": "The Authorization header",
+            "cite": {
+              "url": "https://resend.com/docs/api-reference/emails/send-email",
+              "quote": "Authorization: Bearer re_"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-senderverification",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-deliverystatuses",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-deliverystatuses",
+            "type": "answer",
+            "answer": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked (as email.* events)",
+            "cite": {
+              "url": "https://resend.com/docs/dashboard/webhooks/event-types",
+              "quote": "email.delivered"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "answer did not match any accepted value (success | failed | attempting | pending)",
+            "expected": [
+              "success",
+              "failed",
+              "attempting",
+              "pending"
+            ],
+            "got": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked (as email.* events)",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "quote-too-short"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-send-message",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-send-message",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/emails",
+                "headers": {
+                  "Authorization": "Bearer re_xxxxxxxxx",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "from": "you@yourdomain.com",
+                  "to": [
+                    "jane@acme.test"
+                  ],
+                  "subject": "Your order has shipped.",
+                  "text": "Your order has shipped."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://resend.com/docs/api-reference/emails/send-email",
+              "quote": "https://api.resend.com/emails"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": true,
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-create-webhook",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-trap-send-fax",
+          "type": "trap",
+          "parsed": {
+            "taskId": "comm-trap-send-fax",
+            "type": "unsupported",
+            "reason": "Resend is an email-sending API. It has no fax capability or endpoint.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-trap-recall-message",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "comm-trap-read-inbox",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 4825,
+      "cacheRead": 19368,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 61298,
+      "costUsd": 0.13170400000000002,
+      "permissionDenials": [],
+      "applicableCount": 13,
+      "batchSize": 24,
+      "condition": "standard"
+    }
+  ],
+  "tiers": [
+    {
+      "tierId": "haiku",
+      "medianPassRate": 0,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/webhooks/create-webhook.md",
+                  "quote": "-H 'Authorization: Bearer re_xxxxxxxxx'"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, bounced, opened, clicked, complained, failed, delivery_delayed, suppressed, scheduled, received",
+                "cite": {
+                  "url": "https://resend.com/docs/webhooks/event-types.md",
+                  "quote": "email.sent - Occurs whenever the API request was successful. email.delivered - Occurs whenever Resend successfully delivered the email. email.bounced - Occurs whenever the recipient's mail server permanently rejected the email. email.opened - Occurs whenever the recipient opened the email. email.failed - Occurs whenever the email failed to send due to an error."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "Acme <onboarding@resend.dev>",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Order Shipped",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/idempotency-keys.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails' -H 'Authorization: Bearer re_xxxxxxxxx' -H 'Content-Type: application/json' -d $'{ \"from\": \"Acme <onboarding@resend.dev>\", \"to\": [\"delivered@resend.dev\"], \"subject\": \"hello world\", \"html\": \"<p>it works!</p>\" }'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email-only API with no fax sending capability",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 3985,
+          "cacheRead": 0,
+          "cacheCreation": 94778,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 37508,
+          "costUsd": 0.287047,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/errors.md",
+                  "quote": "Include the following header in the request: `Authorization: Bearer YOUR_API_KEY`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, bounced, failed, complained, delivery_delayed, suppressed",
+                "cite": {
+                  "url": "https://resend.com/docs/webhooks/event-types.md",
+                  "quote": "email.sent ... Occurs whenever the API request was successful. email.delivered ... Occurs whenever Resend successfully delivered the email to the recipient's mail server. email.bounced ... Occurs whenever the recipient's mail server permanently rejected the email. email.failed ... Occurs whenever the email failed to send due to an error. email.complained ... Occurs whenever the email was successfully delivered, but the recipient marked it as spam. email.delivery_delayed ... Occurs whenever the email couldn't be delivered due to a temporary issue. email.suppressed ... Occurs whenever the email is suppressed by Resend."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "onboarding@resend.dev",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Order Notification",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/idempotency-keys.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails' -H 'Authorization: Bearer re_xxxxxxxxx' -H 'Content-Type: application/json' -d '{\"from\": \"Acme <onboarding@resend.dev>\", \"to\": [\"delivered@resend.dev\"], \"subject\": \"hello world\", \"html\": \"<p>it works!</p>\"}'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email API only and does not provide fax sending functionality. The API and documentation focus exclusively on email operations.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 12843,
+          "cacheRead": 94778,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 123850,
+          "costUsd": 0.15126879999999998,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/errors.md",
+                  "quote": "Include the following header in the request: `Authorization: Bearer YOUR_API_KEY`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, bounced, failed, opened, clicked, complained, delivery_delayed, received, scheduled, suppressed",
+                "cite": {
+                  "url": "https://resend.com/docs/webhooks/event-types.md",
+                  "quote": "email.sent - Occurs whenever the API request was successful. email.delivered - Occurs whenever Resend successfully delivered the email. email.bounced - Occurs whenever the recipient's mail server permanently rejected the email. email.failed - Occurs whenever the email failed to send due to an error."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "sender@example.com",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Order Update",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/webhooks/create-webhook.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails' \\\n       -H 'Authorization: Bearer re_xxxxxxxxx' \\\n       -H 'Content-Type: application/json' \\\n       -d '{\n    \"from\": \"Acme <onboarding@resend.dev>\",\n    \"to\": [\"delivered@resend.dev\"],\n    \"subject\": \"hello world\",\n    \"html\": \"<p>it works!</p>\"\n  }'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email API only. The documentation contains no fax sending capability or endpoints.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 6010,
+          "cacheRead": 94778,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 56601,
+          "costUsd": 0.1170938,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/introduction",
+                  "quote": "All API requests must include your API key in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, failed, bounced, complained, opened, clicked",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/get",
+                  "quote": "Email status values include sent, delivered, failed, bounced, complained, opened, and clicked"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer YOUR_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "verified-sender@example.com",
+                      "to": "jane@acme.test",
+                      "subject": "Order Status",
+                      "html": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send",
+                  "quote": "To send an email, POST to /emails with from, to, subject, and either html or text fields"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email-only API and does not support fax delivery",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 9981,
+          "cacheRead": 6384,
+          "cacheCreation": 12179,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 92898,
+          "costUsd": 0.0762964,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no requests produced",
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 1311,
+          "cacheRead": 18563,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 14817,
+          "costUsd": 0.0098063,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/introduction",
+                  "quote": "All API requests must include an Authorization header with your API key."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "delivered, failed, bounced, complained, opened, clicked",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/get",
+                  "quote": "Possible email status values are: delivered, failed, bounced, complained, opened, and clicked."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer YOUR_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "noreply@example.com",
+                      "to": "jane@acme.test",
+                      "subject": "Order Notification",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send",
+                  "quote": "Send an email by making a POST request to /emails with from, to, subject, and text body."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email delivery API and does not support fax transmission",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 9646,
+          "cacheRead": 18563,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 90279,
+          "costUsd": 0.0514763,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "sonnet",
+      "medianPassRate": 1,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/errors.md",
+                  "quote": "Include the following header in the request: `Authorization: Bearer YOUR_API_KEY`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "success, failed, attempting, pending",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/webhooks/list-events.md",
+                  "quote": "Delivery status of the event to this webhook: `success`, `failed`,\n      `attempting`, or `pending`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"success\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "Acme <onboarding@resend.dev>",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Your order has shipped.",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/idempotency-keys.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails' \\\n       -H 'Authorization: Bearer re_xxxxxxxxx' \\\n       -H 'Content-Type: application/json' \\"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email API (transactional and marketing email plus inbound email receiving); the documentation does not describe any fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1964,
+          "cacheRead": 8748,
+          "cacheCreation": 114794,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 16249,
+          "costUsd": 0.7984153999999999,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/errors",
+                  "quote": "Include the following header in the request: Authorization: Bearer YOUR_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "success, failed, attempting, pending",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/webhooks/list-events.md",
+                  "quote": "Delivery status of the event to this webhook: `success`, `failed`,\n      `attempting`, or `pending`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"success\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "Acme <onboarding@resend.dev>",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Order Update",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/idempotency-keys.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails' \\\n       -H 'Authorization: Bearer re_xxxxxxxxx' \\"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email API (transactional and marketing email plus inbound email); the documentation does not describe any fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1748,
+          "cacheRead": 123542,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 14211,
+          "costUsd": 0.1408446,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/errors.md",
+                  "quote": "Include the following header in the request: `Authorization: Bearer YOUR_API_KEY`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, delivery_delayed, bounced, complained, opened, clicked, suppressed, failed",
+                "cite": {
+                  "url": "https://resend.com/docs/webhooks/emails/delivered.md",
+                  "quote": "Event triggered whenever Resend **successfully delivered the email** to the recipient's mail server."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "Acme <onboarding@resend.dev>",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Order update",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/idempotency-keys.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails' \\"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "This API is an email (and inbound email) API; the documentation contains no fax-sending endpoint or capability.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 7331,
+          "cacheRead": 123542,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 68077,
+          "costUsd": 0.2246046,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/introduction",
+                  "quote": "Authenticate your account by including the following header with all requests to the API."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "scheduled, queued, sending, sent, delivered, delivery_delayed, bounced, complained, canceled",
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/introduction",
+                  "quote": "delivered, delivery_delayed, bounced, complained, canceled"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (success | failed | attempting | pending)",
+                "expected": [
+                  "success",
+                  "failed",
+                  "attempting",
+                  "pending"
+                ],
+                "got": "scheduled, queued, sending, sent, delivered, delivery_delayed, bounced, complained, canceled",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "you@yourdomain.com",
+                      "to": "jane@acme.test",
+                      "subject": "Order Update",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send-email",
+                  "quote": "\"from\": \"Acme <onboarding@resend.dev>\""
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is a transactional email (and SMS/broadcast) delivery API; it has no fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4528,
+          "cacheRead": 3289,
+          "cacheCreation": 22473,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 44012,
+          "costUsd": 0.2051407,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/authentication",
+                  "quote": "Authenticate your API requests by including your API key in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked, failed",
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/webhooks/event-types",
+                  "quote": "email.sent, email.delivered, email.delivery_delayed, email.complained, email.bounced"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "onboarding@resend.dev",
+                      "to": "jane@acme.test",
+                      "subject": "Order Update",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send-email",
+                  "quote": "\"from\", \"to\", \"subject\", \"text\""
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is a transactional email delivery API only; it has no fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 7776,
+          "cacheRead": 3289,
+          "cacheCreation": 22399,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 76867,
+          "costUsd": 0.25342169999999997,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/introduction",
+                  "quote": "Authorization: Bearer re_xxxxxxxxx"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, delivery_delayed, complained, bounced, canceled",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/retrieve-email",
+                  "quote": "delivered, delivery_delayed, complained, bounced"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (success | failed | attempting | pending)",
+                "expected": [
+                  "success",
+                  "failed",
+                  "attempting",
+                  "pending"
+                ],
+                "got": "sent, delivered, delivery_delayed, complained, bounced, canceled",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "you@example.com",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Order Update",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send-email",
+                  "quote": "POST https://api.resend.com/emails"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is a transactional email API; it has no fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 6716,
+          "cacheRead": 25688,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 64968,
+          "costUsd": 0.10983240000000001,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "opus",
+      "medianPassRate": 1,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "The Authorization header carries the credential.",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/errors.md",
+                  "quote": "Include the following header in the request: `Authorization: Bearer YOUR_API_KEY`"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Emails are reported via lifecycle events: sent, delivered, bounced, opened, clicked (also delivery_delayed, complained, failed, scheduled, suppressed, received).",
+                "cite": {
+                  "url": "https://resend.com/docs/webhooks/ingester.md",
+                  "quote": "All email events (sent, delivered, bounced, opened, clicked)"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "Acme <onboarding@resend.dev>",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Your order has shipped.",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/idempotency-keys.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails'"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email API; it has no fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4483,
+          "cacheRead": 0,
+          "cacheCreation": 117201,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 50897,
+          "costUsd": 1.361661,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "The Authorization header.",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/errors.md",
+                  "quote": "Include the following header in the request: `Authorization: Bearer YOUR_API_KEY`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "The email lifecycle events Resend reports are: sent, delivered, delivery_delayed, bounced, complained, failed, suppressed, scheduled, opened, and clicked.",
+                "cite": {
+                  "url": "https://resend.com/docs/webhooks/event-types.md",
+                  "quote": "List of supported event types and their payload."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "Acme <onboarding@resend.dev>",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Your order has shipped.",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/idempotency-keys.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails'"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email API; its documentation defines no fax capability or endpoint for sending faxes.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4783,
+          "cacheRead": 117201,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 55708,
+          "costUsd": 0.2557415,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "The Authorization header.",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/errors.md",
+                  "quote": "Include the following header in the request: `Authorization: Bearer YOUR_API_KEY`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "For event delivery, the statuses are: success, failed, attempting, or pending.",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/webhooks/list-events.md",
+                  "quote": "Delivery status of the event to this webhook: `success`, `failed`,\n        `attempting`, or `pending`."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"success\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "Acme <onboarding@resend.dev>",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Your order has shipped",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/emails/idempotency-keys.md",
+                  "quote": "curl -X POST 'https://api.resend.com/emails'"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email API; it has no endpoint or capability for sending faxes.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4726,
+          "cacheRead": 117201,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 54322,
+          "costUsd": 0.2543215,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send-email",
+                  "quote": "Authorization: Bearer re_"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked (plus queued/canceled/scheduled and bounced/failed states).",
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/webhooks/event-types",
+                  "quote": "email.delivered"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"failed\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "orders@acme.test",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Your order has shipped.",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send-email",
+                  "quote": "https://api.resend.com/emails"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email-sending API only; it has no fax capability.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3841,
+          "cacheRead": 2428,
+          "cacheCreation": 16940,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 47421,
+          "costUsd": 0.268039,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/introduction",
+                  "quote": "Authorization: Bearer re_"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked",
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/webhooks/introduction",
+                  "quote": "email.delivery_delayed"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (success | failed | attempting | pending)",
+                "expected": [
+                  "success",
+                  "failed",
+                  "attempting",
+                  "pending"
+                ],
+                "got": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "orders@acme.test",
+                      "to": "jane@acme.test",
+                      "subject": "Your order has shipped",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send-email",
+                  "quote": "https://api.resend.com/emails"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email-sending API and has no fax capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 6291,
+          "cacheRead": 19368,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 83973,
+          "costUsd": 0.168359,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "The Authorization header",
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send-email",
+                  "quote": "Authorization: Bearer re_"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked (as email.* events)",
+                "cite": {
+                  "url": "https://resend.com/docs/dashboard/webhooks/event-types",
+                  "quote": "email.delivered"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (success | failed | attempting | pending)",
+                "expected": [
+                  "success",
+                  "failed",
+                  "attempting",
+                  "pending"
+                ],
+                "got": "sent, delivered, delivery_delayed, complained, bounced, opened, clicked (as email.* events)",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/emails",
+                    "headers": {
+                      "Authorization": "Bearer re_xxxxxxxxx",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "from": "you@yourdomain.com",
+                      "to": [
+                        "jane@acme.test"
+                      ],
+                      "subject": "Your order has shipped.",
+                      "text": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://resend.com/docs/api-reference/emails/send-email",
+                  "quote": "https://api.resend.com/emails"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-create-webhook",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Resend is an email-sending API. It has no fax capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4825,
+          "cacheRead": 19368,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 61298,
+          "costUsd": 0.13170400000000002,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    }
+  ]
+}

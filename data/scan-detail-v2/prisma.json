@@ -1,0 +1,83 @@
+{
+  "slug": "prisma",
+  "discovery": {
+    "score": 73.7,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "12 described links",
+        "url": "https://prisma.io/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "1729 tokens",
+        "url": "https://prisma.io/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "fail",
+        "detail": "no publicly accessible spec found",
+        "url": null
+      },
+      "agentsMd": {
+        "result": "pass",
+        "detail": "11105 chars"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "pass",
+        "detail": "valid JSON"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"prisma\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 35.8,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "devtools-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 1,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-20T20:28:45.720Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

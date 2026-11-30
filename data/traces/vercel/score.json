@@ -1,0 +1,174 @@
+{
+  "slug": "vercel",
+  "domain": "vercel.com",
+  "category": "devtools",
+  "surface": "docs",
+  "targetClass": "index",
+  "condition": "standard",
+  "paradigm": "rest",
+  "rubricVersion": "2.0",
+  "harnessVersion": "3.0.1",
+  "instrumentHash": "018b7576a23f035e90a6c1b5940ceb493d0fa3b84a8665cc153e690b7d1948bf",
+  "taskBankVersion": "1.3.0",
+  "model": {
+    "id": "claude-opus-4-8",
+    "provider": "claude-cli",
+    "weightsHash": null
+  },
+  "runs": 3,
+  "invalidRuns": 0,
+  "scoreSpread": {
+    "median": null,
+    "min": null,
+    "max": null
+  },
+  "groundTruth": {
+    "provenance": "spec-verified",
+    "specUrl": "https://vercel.com/openapi.json",
+    "droppedExtractions": 6,
+    "extractionRuns": 3,
+    "crossValidation": {
+      "discrepancies": 0,
+      "recovered": 0
+    }
+  },
+  "corpusHash": "28e3368954dfdafbdcb28c48334ecacf2124b8ae508e8c2eff86c897f61660ff",
+  "corpusManifest": "corpus-manifest.json",
+  "traces": "traces.json.gz",
+  "corpusTruncated": true,
+  "corpusTokens": 59861,
+  "discovery": {
+    "score": 94.7,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "18 described links",
+        "url": "https://vercel.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "2575 tokens",
+        "url": "https://vercel.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "399 endpoints",
+        "url": "https://vercel.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "pass",
+        "detail": "4205 chars"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"vercel\""
+      }
+    }
+  },
+  "applicableTasks": 7,
+  "closedBookRuns": 3,
+  "closedBookBaseline": 0.8571428571428571,
+  "accuracy": {
+    "raw": 0.8571428571428571,
+    "liftAdjusted": null,
+    "contaminationSuspect": [
+      "devtools-authheader",
+      "devtools-authscheme",
+      "devtools-baseurl"
+    ],
+    "fullyContaminated": false
+  },
+  "tokensToComprehension": {
+    "perPassedTask": 19186,
+    "efficiencyScore": 45.6,
+    "baseline": 17000
+  },
+  "comprehension": {
+    "score": null
+  },
+  "overall": null,
+  "bandId": null,
+  "labelSchemeVersion": "1.0.0",
+  "ci": null,
+  "borderline": false,
+  "ciSeed": 42,
+  "capabilityFloor": "indeterminate",
+  "status": "insufficient-coverage",
+  "insufficientReason": "below-min-applicable-tasks",
+  "lastAssessed": "2026-08-31T13:43:58.191Z",
+  "environment": {
+    "harnessGitSha": "33397580",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "pins": {
+    "models": {
+      "haiku": "claude-haiku-4-5-20251001",
+      "sonnet": "claude-sonnet-5",
+      "opus": "claude-opus-4-8"
+    },
+    "temperature": null,
+    "closedBookRuns": 3,
+    "extractionRuns": 3,
+    "quizBatchSize": 24,
+    "cliVersion": "2.1.202 (Claude Code)",
+    "systemPromptHash": null
+  },
+  "costTelemetry": {
+    "discovery": {
+      "tokensIn": 0,
+      "tokensOut": 0,
+      "cacheRead": 0,
+      "cacheCreation": 0,
+      "costUsd": null
+    },
+    "extraction": {
+      "tokensIn": 6,
+      "tokensOut": 8777,
+      "cacheRead": 115786,
+      "cacheCreation": 231505,
+      "costUsd": 2.781071
+    },
+    "absence": {
+      "tokensIn": 8,
+      "tokensOut": 392,
+      "cacheRead": 10540,
+      "cacheCreation": 447404,
+      "costUsd": 4.613015
+    },
+    "closedBook": {
+      "tokensIn": 42,
+      "tokensOut": 31184,
+      "cacheRead": 133092,
+      "cacheCreation": 57660,
+      "costUsd": 0.8004916
+    },
+    "quiz": {
+      "tokensIn": 42,
+      "tokensOut": 16396,
+      "cacheRead": 650886,
+      "cacheCreation": 298203,
+      "costUsd": 2.9325612
+    },
+    "total": {
+      "tokensIn": 98,
+      "tokensOut": 56749,
+      "cacheRead": 910304,
+      "cacheCreation": 1034772,
+      "costUsd": 11.127138799999999
+    }
+  }
+}

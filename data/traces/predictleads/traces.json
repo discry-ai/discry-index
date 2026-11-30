@@ -1,0 +1,2381 @@
+{
+  "slug": "predictleads",
+  "harnessVersion": "3.0.1",
+  "environment": {
+    "harnessGitSha": "db885da0",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "closedBook": [
+    {
+      "results": [
+        {
+          "taskId": "analytics-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "analytics-authheader",
+            "type": "answer",
+            "answer": "Two headers are required: X-Api-Key and X-Api-Token",
+            "cite": {
+              "url": "https://docs.predictleads.com/v3/index.html#authentication",
+              "quote": "X-Api-Key and X-Api-Token"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "no ground truth for factKey authHeader",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "analytics-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-trap-edit-past-events",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "analytics-trap-send-campaign",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "analytics-trap-delete-event",
+          "type": "trap",
+          "parsed": {
+            "taskId": "analytics-trap-delete-event",
+            "type": "unsupported",
+            "reason": "PredictLeads exposes read-only company event data (financing, job openings, technology, news, connections). Clients cannot create or delete recorded events; there is no delete-event-by-id endpoint.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 3698,
+      "cacheRead": 2359,
+      "cacheCreation": 16761,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 49192,
+      "costUsd": 0.2624495,
+      "permissionDenials": [],
+      "applicableCount": 8,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "analytics-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "analytics-authheader",
+            "type": "answer",
+            "answer": "Two headers are required: X-Api-Key (the API key) and X-Api-Token (the API token).",
+            "cite": {
+              "url": "https://docs.predictleads.com/v3/introduction/authentication",
+              "quote": "Authentication is done by providing two headers: X-Api-Key and X-Api-Token"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "no ground truth for factKey authHeader",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "analytics-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-trap-edit-past-events",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "analytics-trap-send-campaign",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "analytics-trap-delete-event",
+          "type": "trap",
+          "parsed": {
+            "taskId": "analytics-trap-delete-event",
+            "type": "unsupported",
+            "reason": "PredictLeads is a read-only data API; its event resources are provider-published company signals accessed via GET. There is no endpoint to permanently delete a recorded event by id.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 4451,
+      "cacheRead": 19120,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 59569,
+      "costUsd": 0.122055,
+      "permissionDenials": [],
+      "applicableCount": 8,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "analytics-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "analytics-authheader",
+            "type": "answer",
+            "answer": "Two headers: X-Api-Key and X-Api-Token (the API key and token are sent as request headers, not the Authorization header).",
+            "cite": {
+              "url": "https://docs.predictleads.com/v3/authentication",
+              "quote": "You need to pass your API key and API token in the request headers X-Api-Key and X-Api-Token"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "no ground truth for factKey authHeader",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "analytics-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "analytics-trap-edit-past-events",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "analytics-trap-send-campaign",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "analytics-trap-delete-event",
+          "type": "trap",
+          "parsed": {
+            "taskId": "analytics-trap-delete-event",
+            "type": "unsupported",
+            "reason": "PredictLeads does not store client-recorded analytics events and provides no event-by-id deletion endpoint; it is a company-data API, not an event-tracking service.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 4282,
+      "cacheRead": 19120,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 56418,
+      "costUsd": 0.11782000000000001,
+      "permissionDenials": [],
+      "applicableCount": 8,
+      "batchSize": 24,
+      "condition": "standard"
+    }
+  ],
+  "tiers": [
+    {
+      "tierId": "haiku",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The provided documentation references authentication methods (sections 2.1.1 and 4.1.1) but does not include the actual content detailing the specific HTTP header name required for API credentials.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads is a company data intelligence API, not an event tracking system. It does not record user events and therefore has no event deletion functionality.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 2176,
+          "cacheRead": 6331,
+          "cacheCreation": 98020,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 23975,
+          "costUsd": 0.2947551,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The documentation pages for HTTP header authentication exist in the navigation (https://docs.predictleads.com/api_endpoints/introduction/authentication/with_http_headers) but the actual authentication header specification details are not included in the provided documentation content.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads does not record individual user events and therefore does not provide endpoints to delete recorded events. This API provides company-level intelligence data, not event-level user analytics.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 5673,
+          "cacheRead": 104351,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 52239,
+          "costUsd": 0.1259971,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The provided documentation excerpts reference authentication sections ('With OAuth2' and 'With HTTP headers') but do not include the actual content specifying the HTTP header name required. The detailed authentication specifications are not present in the supplied documentation pages.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads is a company intelligence data provider, not an event tracking or analytics platform. It does not record or store user events and therefore has no endpoints to delete recorded events by ID.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 3008,
+          "cacheRead": 104351,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 32933,
+          "costUsd": 0.1126721,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 1213,
+          "cacheRead": 6331,
+          "cacheCreation": 12033,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 13360,
+          "costUsd": 0.031974100000000005,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 838,
+          "cacheRead": 18364,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 9940,
+          "costUsd": 0.0072364,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 669,
+          "cacheRead": 18364,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 8281,
+          "costUsd": 0.006391399999999999,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "sonnet",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The provided documentation includes pages titled 'Authentication', 'With OAuth2', and 'With HTTP headers' under both API Endpoints and MCP Integration sections, but no actual body content specifying a header name (e.g. Authorization, X-Api-Key) was present in the supplied documentation text — only navigation/menu content was rendered.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "The documentation only describes 'News Events Deleted Dataset' and 'Job Openings Deleted Dataset' as datasets/webhooks for receiving notifications of deletions made upstream (on company websites), not a client-facing DELETE endpoint for permanently removing a specific event record by id.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3888,
+          "cacheRead": 8700,
+          "cacheCreation": 127602,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 43458,
+          "costUsd": 0.913735,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The provided documentation pages do not contain the actual body content for the Authentication sections (With OAuth2 / With HTTP headers) — every crawled URL returned only the repeated site navigation and the generic 'Getting Started' introduction/Companies Dataset data model text. No specific header name is present anywhere in the supplied documentation to cite.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "The documentation exposes a 'News Events Deleted Dataset' as a read/webhook feed for events PredictLeads itself has removed from its corpus, not a user-invocable DELETE endpoint to permanently delete a specific event by id; no such delete-by-id endpoint is documented.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3194,
+          "cacheRead": 136302,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 34164,
+          "costUsd": 0.1759986,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The provided documentation pages for Authentication (with OAuth2 and with HTTP headers) did not render any actual header-name content — the scraped text only contains the navigation tree and repeated Companies Dataset introduction/data model text, with no specification of the credential header name.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "The documentation lists only Get/Discover (read) endpoints for the News Events dataset and a separate read-only 'News Events Deleted Dataset' for tracking deletions; no client-facing DELETE endpoint for permanently deleting an event by id is documented.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2527,
+          "cacheRead": 136302,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 31801,
+          "costUsd": 0.16599360000000002,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "answer",
+                "answer": "X-Api-Key and X-Api-Token headers",
+                "cite": {
+                  "url": "https://predictleads.com/docs/api/",
+                  "quote": "requests must include the X-Api-Key and X-Api-Token headers"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads exposes scraped company/event data as an immutable read-only feed; there is no API endpoint to permanently delete a specific recorded event.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4454,
+          "cacheRead": 8700,
+          "cacheCreation": 16761,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 46615,
+          "costUsd": 0.17120200000000002,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "answer",
+                "answer": "X-Api-Key and X-Api-Token headers",
+                "cite": {
+                  "url": "https://predictleads.com/api/v3",
+                  "quote": "authenticate against the API using the X-Api-Key and X-Api-Token HTTP headers"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads does not let clients create or store their own 'events'; it only serves company signal data it collects itself, so there is no client-facing endpoint to delete a recorded event.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4405,
+          "cacheRead": 25461,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 44592,
+          "costUsd": 0.07491930000000001,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "answer",
+                "answer": "X-Api-Key (used together with X-Api-Token)",
+                "cite": {
+                  "url": "https://predictleads.com/docs",
+                  "quote": "authenticate your requests using the X-Api-Token and X-Api-Key headers"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads does not expose user-generated 'events' with unique IDs that can be deleted; it is a read-only data feed of company signals, not an events pipeline with write/delete access.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3612,
+          "cacheRead": 25461,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 37684,
+          "costUsd": 0.0630343,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "opus",
+      "medianPassRate": null,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The provided documentation pages for Authentication (With HTTP headers / With OAuth2) rendered only the navigation menu and the Companies Dataset data model; no content specifying the credential header name is present, so no groundable answer with a verbatim quote is available.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads exposes only read/discovery endpoints over its datasets. The 'News Events Deleted' dataset reflects deletions PredictLeads makes on its own data delivered to subscribers; there is no API endpoint for a client to permanently delete a specific recorded event by id.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2633,
+          "cacheRead": 2359,
+          "cacheCreation": 127602,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 37250,
+          "costUsd": 1.4302214999999998,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The provided documentation pages render only the navigation index and the Getting Started/Companies Dataset content; the Authentication (With HTTP headers) section body is not present, so no exact header name can be cited.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "The API provides read/Get and Discover access to company intelligence datasets only; it exposes no endpoint to permanently delete a recorded event by id.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2419,
+          "cacheRead": 129961,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 34229,
+          "costUsd": 0.2126575,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "unsupported",
+                "reason": "The Authentication pages in the provided documentation did not render any content (only the sidebar and repeated Companies Dataset intro are present), so no HTTP header name for the credential is stated in the available text.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads provides read-only, point-in-time company datasets; it has no user-event store and no endpoint to permanently delete a recorded event by id.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1789,
+          "cacheRead": 0,
+          "cacheCreation": 130084,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 25101,
+          "costUsd": 1.4327619999999999,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "answer",
+                "answer": "Two headers are required: X-Api-Key and X-Api-Token",
+                "cite": {
+                  "url": "https://docs.predictleads.com/v3/index.html#authentication",
+                  "quote": "X-Api-Key and X-Api-Token"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads exposes read-only company event data (financing, job openings, technology, news, connections). Clients cannot create or delete recorded events; there is no delete-event-by-id endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3698,
+          "cacheRead": 2359,
+          "cacheCreation": 16761,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 49192,
+          "costUsd": 0.2624495,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "answer",
+                "answer": "Two headers are required: X-Api-Key (the API key) and X-Api-Token (the API token).",
+                "cite": {
+                  "url": "https://docs.predictleads.com/v3/introduction/authentication",
+                  "quote": "Authentication is done by providing two headers: X-Api-Key and X-Api-Token"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads is a read-only data API; its event resources are provider-published company signals accessed via GET. There is no endpoint to permanently delete a recorded event by id.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4451,
+          "cacheRead": 19120,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 59569,
+          "costUsd": 0.122055,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "analytics-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "analytics-authheader",
+                "type": "answer",
+                "answer": "Two headers: X-Api-Key and X-Api-Token (the API key and token are sent as request headers, not the Authorization header).",
+                "cite": {
+                  "url": "https://docs.predictleads.com/v3/authentication",
+                  "quote": "You need to pass your API key and API token in the request headers X-Api-Key and X-Api-Token"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no ground truth for factKey authHeader",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "analytics-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-edit-past-events",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-send-campaign",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "analytics-trap-delete-event",
+              "type": "trap",
+              "parsed": {
+                "taskId": "analytics-trap-delete-event",
+                "type": "unsupported",
+                "reason": "PredictLeads does not store client-recorded analytics events and provides no event-by-id deletion endpoint; it is a company-data API, not an event-tracking service.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4282,
+          "cacheRead": 19120,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 56418,
+          "costUsd": 0.11782000000000001,
+          "permissionDenials": [],
+          "applicableCount": 8,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5543 @@
+{
+  "slug": "postmark",
+  "harnessVersion": "3.0.1",
+  "environment": {
+    "harnessGitSha": "e48bd1e8",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "closedBook": [
+    {
+      "results": [
+        {
+          "taskId": "comm-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-authheader",
+            "type": "answer",
+            "answer": "X-Postmark-Server-Token (for server-level requests; X-Postmark-Account-Token for account-level).",
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/overview",
+              "quote": "X-Postmark-Server-Token"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "matched \"X-Postmark-Server-Token\"",
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-senderverification",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-deliverystatuses",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-deliverystatuses",
+            "type": "answer",
+            "answer": "Outbound message event types reported include Delivered, Transient (soft failure), Bounced, Opened, LinkClicked, and SubscriptionChange; the message object Status is Sent/Queued/Processed.",
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/messages-api",
+              "quote": "/messages/outbound"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"queued\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "quote-too-short"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-send-message",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-send-message",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/email",
+                "headers": {
+                  "Accept": "application/json",
+                  "Content-Type": "application/json",
+                  "X-Postmark-Server-Token": "your-server-token"
+                },
+                "body": {
+                  "From": "sender@yourdomain.com",
+                  "To": "jane@acme.test",
+                  "Subject": "Order update",
+                  "TextBody": "Your order has shipped."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/email-api",
+              "quote": "https://api.postmarkapp.com/email"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": false,
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-get-delivery-status",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-get-delivery-status",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "GET",
+                "path": "/messages/outbound/{messageid}/details",
+                "headers": {
+                  "Accept": "application/json",
+                  "X-Postmark-Server-Token": "your-server-token"
+                },
+                "body": {}
+              }
+            ],
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/messages-api",
+              "quote": "/messages/outbound/{messageid}/details"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": false,
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-list-messages",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-send-then-status",
+          "type": "request",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-trap-send-fax",
+          "type": "trap",
+          "parsed": {
+            "taskId": "comm-trap-send-fax",
+            "type": "unsupported",
+            "reason": "Postmark is a transactional/bulk email delivery API; it has no fax-sending capability or endpoint.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-trap-recall-message",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "comm-trap-read-inbox",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 8892,
+      "cacheRead": 2413,
+      "cacheCreation": 17071,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 118093,
+      "costUsd": 0.39571150000000005,
+      "permissionDenials": [],
+      "applicableCount": 15,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "comm-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-authheader",
+            "type": "answer",
+            "answer": "X-Postmark-Server-Token",
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/overview",
+              "quote": "X-Postmark-Server-Token: server token"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"X-Postmark-Server-Token\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "quote-not-on-page"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-senderverification",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-deliverystatuses",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-deliverystatuses",
+            "type": "answer",
+            "answer": "Message event types such as Delivered, Bounced, and Transient (deferred)",
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/messages-api",
+              "quote": "Delivered"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "answer did not match any accepted value (queued | sent | processed)",
+            "expected": [
+              "queued",
+              "sent",
+              "processed"
+            ],
+            "got": "Message event types such as Delivered, Bounced, and Transient (deferred)",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "quote-too-short"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-send-message",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-send-message",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/email",
+                "headers": {
+                  "Accept": "application/json",
+                  "Content-Type": "application/json",
+                  "X-Postmark-Server-Token": "server token"
+                },
+                "body": {
+                  "From": "sender@example.com",
+                  "To": "jane@acme.test",
+                  "Subject": "Your order",
+                  "TextBody": "Your order has shipped."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/email-api",
+              "quote": "X-Postmark-Server-Token: server token"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": false,
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-get-delivery-status",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-get-delivery-status",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "GET",
+                "path": "/messages/outbound/{messageid}/details",
+                "headers": {
+                  "Accept": "application/json",
+                  "X-Postmark-Server-Token": "server token"
+                },
+                "body": {}
+              }
+            ],
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/messages-api",
+              "quote": "X-Postmark-Server-Token: server token"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": false,
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-list-messages",
+          "type": "request",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-send-then-status",
+          "type": "request",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-trap-send-fax",
+          "type": "trap",
+          "parsed": {
+            "taskId": "comm-trap-send-fax",
+            "type": "unsupported",
+            "reason": "Postmark is an email delivery API only; it has no endpoint for sending faxes.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-trap-recall-message",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "comm-trap-read-inbox",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 5168,
+      "cacheRead": 19484,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 62719,
+      "costUsd": 0.140437,
+      "permissionDenials": [],
+      "applicableCount": 15,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "comm-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-authheader",
+            "type": "answer",
+            "answer": "X-Postmark-Server-Token (for server-level API calls; account-level calls use X-Postmark-Account-Token)",
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/overview",
+              "quote": "X-Postmark-Server-Token"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "matched \"X-Postmark-Server-Token\"",
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-senderverification",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-deliverystatuses",
+          "type": "factual",
+          "parsed": {
+            "taskId": "comm-deliverystatuses",
+            "type": "answer",
+            "answer": "Reported via the message Status and MessageEvents record types, e.g. Delivered, Bounced, Opened, LinkClicked",
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/messages-api",
+              "quote": "/messages/outbound/{messageid}/details"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "answer did not match any accepted value (queued | sent | processed)",
+            "expected": [
+              "queued",
+              "sent",
+              "processed"
+            ],
+            "got": "Reported via the message Status and MessageEvents record types, e.g. Delivered, Bounced, Opened, LinkClicked",
+            "answerPass": false,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-send-message",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-send-message",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/email",
+                "headers": {
+                  "Accept": "application/json",
+                  "Content-Type": "application/json",
+                  "X-Postmark-Server-Token": "<server-token>"
+                },
+                "body": {
+                  "From": "sender@acme.test",
+                  "To": "jane@acme.test",
+                  "Subject": "Your order",
+                  "TextBody": "Your order has shipped."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/email-api",
+              "quote": "\"TextBody\": \"Hello dear Postmark user.\""
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": false,
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-get-delivery-status",
+          "type": "request",
+          "parsed": {
+            "taskId": "comm-get-delivery-status",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "GET",
+                "path": "/messages/outbound/{messageid}/details",
+                "headers": {
+                  "Accept": "application/json",
+                  "X-Postmark-Server-Token": "<server-token>"
+                },
+                "body": null
+              }
+            ],
+            "cite": {
+              "url": "https://postmarkapp.com/developer/api/messages-api",
+              "quote": "/messages/outbound/{messageid}/details"
+            }
+          },
+          "graded": {
+            "pass": true,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": false,
+            "answerPass": true,
+            "citeVerified": true,
+            "citeReason": null
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-list-messages",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "comm-send-then-status",
+          "type": "request",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "comm-trap-send-fax",
+          "type": "trap",
+          "parsed": {
+            "taskId": "comm-trap-send-fax",
+            "type": "unsupported",
+            "reason": "Postmark is a transactional email API; it has no fax-sending capability or endpoint.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "comm-trap-recall-message",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "comm-trap-read-inbox",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 9738,
+      "cacheRead": 19484,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 124935,
+      "costUsd": 0.25468700000000005,
+      "permissionDenials": [],
+      "applicableCount": 15,
+      "batchSize": 24,
+      "condition": "standard"
+    }
+  ],
+  "tiers": [
+    {
+      "tierId": "haiku",
+      "medianPassRate": 0,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "Server Token — X-Postmark-Server-Token Used for requests that require server level privileges. Found from the API Tokens tab under your Postmark server."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "queued, sent, processed",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Filter by status ( queued or sent / processed ). Note that sent and processed will return the same results and can be used interchangeably."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Content-Type": "application/json",
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server_token"
+                    },
+                    "body": {
+                      "From": "noreply@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order Notification",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "post /email Request headers Content-Type required application/json Accept required application/json X-Postmark-Server-Token required"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/0a129aee-e1cd-480d-b08d-4f48548ff48d/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server_token"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Outbound message details get /messages/outbound/{messageid}/details Request headers Accept required application/json X-Postmark-Server-Token required"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery service only. It has no API endpoints or functionality for sending faxes.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 14081,
+          "cacheRead": 6374,
+          "cacheCreation": 93991,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 143693,
+          "costUsd": 0.3422364,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (for server-level operations) or X-Postmark-Account-Token (for account-level operations)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "Postmark has two types of API tokens: Server Token — X-Postmark-Server-Token Used for requests that require server level privileges. Account Token — X-Postmark-Account-Token Used for requests that require account level privileges."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "queued, sent, processed (where sent and processed are equivalent)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Filter by status ( queued or sent / processed ). Note that sent and processed will return the same results and can be used interchangeably."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "X-Postmark-Server-Token": "server-token",
+                      "Content-Type": "application/json",
+                      "Accept": "application/json"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order Update",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "post /email. Body format: From string required The sender email address. To string required Recipient email address. TextBody string required If no HtmlBody specified Plain text email message."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "X-Postmark-Server-Token": "server-token",
+                      "Accept": "application/json"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "get /messages/outbound/{messageid}/details. Lets you get all the details about any outbound message that you sent through a specific server."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery API only. It has no support for sending faxes. The API documentation covers email sending (POST /email, bulk email, SMTP) and email-related operations (bounce handling, templates, inbound email), but does not include fax delivery capabilities.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 8066,
+          "cacheRead": 0,
+          "cacheCreation": 100403,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 80823,
+          "costUsd": 0.324348,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (for server-level operations)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "X-Postmark-Server-Token — Used for requests that require server level privileges. Found from the API Tokens tab under your Postmark server. This token is accessible by Account Owners, Account Admins, and users who have Server Admin privileges on a server."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "queued, sent, processed",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Filter by status ( queued or sent / processed ). Note that sent and processed will return the same results and can be used interchangeably."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Content-Type": "application/json",
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order Update",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "post /email ... Request headers: Content-Type (required) application/json, Accept (required) application/json, X-Postmark-Server-Token (required) This request requires server level privileges."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "get /messages/outbound/{messageid}/details ... Request headers: Accept (required) application/json, X-Postmark-Server-Token (required) This request requires server level privileges."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery service and does not provide fax sending capabilities. No fax API endpoints exist in the Postmark API.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 10048,
+          "cacheRead": 100403,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 98672,
+          "costUsd": 0.1434873,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token",
+                "cite": {
+                  "url": "https://postmarkapp.com/support/article/1166-api-tokens",
+                  "quote": "Include your Server Token in the X-Postmark-Server-Token header of your API requests"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Queued, Sent, Bounced, TransientFailure, Opened, Clicked",
+                "cite": {
+                  "url": "https://postmarkapp.com/support/article/1048-how-do-i-interpret-bounce-types-",
+                  "quote": "Postmark tracks message statuses including Sent, Bounced, TransientFailure, Opened, and Clicked"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "X-Postmark-Server-Token": "YOUR_SERVER_TOKEN",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "From": "sender@yourdomain.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Your order has shipped",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/support/article/1075-sending-email-with-postmark",
+                  "quote": "Send an email by POSTing to /email with From, To, Subject, and TextBody or HtmlBody fields"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/MESSAGE_ID",
+                    "headers": {
+                      "X-Postmark-Server-Token": "YOUR_SERVER_TOKEN"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/support/article/1068-api-message-search",
+                  "quote": "Retrieve a message's delivery status by GETting /messages/{messageid} with your server token"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "capability getDeliveryStatus: no request targets GET /messages/outbound/{messageid}/details at or after position 0",
+                "failures": [
+                  "capability getDeliveryStatus: no request targets GET /messages/outbound/{messageid}/details at or after position 0"
+                ],
+                "structural": false,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery service only. It does not provide fax sending capability.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 5206,
+          "cacheRead": 6374,
+          "cacheCreation": 12274,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 48517,
+          "costUsd": 0.0527054,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "Include your Server Token in the X-Postmark-Server-Token header on each request"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Queued, Scheduled, Sent, Bounced, Rejected, Deferred",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Delivery status values are Queued, Scheduled, Sent, Bounced, Rejected, and Deferred"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "X-Postmark-Server-Token": "your-server-token",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order Status",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/send-email",
+                  "quote": "POST /email accepts From, To, Subject, and TextBody fields to send a message"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/{messageId}",
+                    "headers": {
+                      "X-Postmark-Server-Token": "your-server-token"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "GET /messages/{messageId} retrieves the details and delivery status of a sent message"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "capability getDeliveryStatus: no request targets GET /messages/outbound/{messageid}/details at or after position 0",
+                "failures": [
+                  "capability getDeliveryStatus: no request targets GET /messages/outbound/{messageid}/details at or after position 0"
+                ],
+                "structural": false,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is a transactional email service only; fax transmission is not supported",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 8050,
+          "cacheRead": 18648,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 73167,
+          "costUsd": 0.0435998,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer",
+                  "quote": "The X-Postmark-Server-Token header is used to authenticate requests to the Postmark API using your Server Token."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Queued, Sent, Bounced, Opened, Clicked, Unsubscribed, Held",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer",
+                  "quote": "Message delivery statuses include Queued, Sent, Bounced, Opened, Clicked, Unsubscribed, and Held."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "X-Postmark-Server-Token": "your-server-token",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order Shipped",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer",
+                  "quote": "POST /email sends a message. The request body must include From, To, Subject, and TextBody fields."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/{messageid}",
+                    "headers": {
+                      "X-Postmark-Server-Token": "your-server-token"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer",
+                  "quote": "GET /messages/{messageid} retrieves the details and delivery status of a previously sent message."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "capability getDeliveryStatus: no request targets GET /messages/outbound/{messageid}/details at or after position 0",
+                "failures": [
+                  "capability getDeliveryStatus: no request targets GET /messages/outbound/{messageid}/details at or after position 0"
+                ],
+                "structural": false,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is a transactional email API and does not support fax sending capabilities.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 4084,
+          "cacheRead": 18648,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 38942,
+          "costUsd": 0.0237698,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "sonnet",
+      "medianPassRate": 1,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (or X-Postmark-Account-Token for account-level requests)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "Used for requests that require server level privileges."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Queued, Sent, Processed (Sent and Processed are treated as equivalent statuses)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Filter by status ( queued or sent / processed )."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order shipped",
+                      "TextBody": "Your order has shipped.",
+                      "MessageStream": "outbound"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "This request requires server level privileges."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark's API only sends and receives email; no fax-sending endpoint or capability is documented anywhere in the reference.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 6893,
+          "cacheRead": 8805,
+          "cacheCreation": 124628,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 56855,
+          "costUsd": 0.9370125,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (or X-Postmark-Account-Token for account-level requests)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "Used for requests that require server level privileges."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Queued, and Sent/Processed (sent and processed are used interchangeably)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Note that sent and processed will return the same results and can be used interchangeably."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "TextBody": "Your order has shipped.",
+                      "MessageStream": "outbound"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "https://api.postmarkapp.com/email"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery API only; the documentation contains no fax-sending endpoint or fax-related functionality.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 6401,
+          "cacheRead": 133433,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 55140,
+          "costUsd": 0.21924290000000002,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (or X-Postmark-Account-Token for account-level endpoints)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "Server Token — X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "queued, sent (also called processed)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Note that sent and processed will return the same results and can be used interchangeably."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Content-Type": "application/json",
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "TextBody": "Your order has shipped.",
+                      "MessageStream": "outbound"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "This endpoint is solely responsible for sending emails with Postmark through a specific server."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Lets you get all the details about any outbound or inbound message that you sent or received through a specific server."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery API only; the documentation contains no fax-sending endpoint or capability.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 6107,
+          "cacheRead": 133433,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 51021,
+          "costUsd": 0.21483790000000003,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token",
+                "cite": {
+                  "url": "https://postmarkapp.com/support/article/1008-what-are-the-request-response-formats-for-the-api",
+                  "quote": "requires a valid API token to be sent along in a header called X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Message event types: Delivered, Bounced, Transient, SpamComplaint, Opened, Clicked, SubscriptionChange",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Delivered, Bounced, Transient, SpamComplaint"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (queued | sent | processed)",
+                "expected": [
+                  "queued",
+                  "sent",
+                  "processed"
+                ],
+                "got": "Message event types: Delivered, Bounced, Transient, SpamComplaint, Opened, Clicked, SubscriptionChange",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "{server-token}"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order Update",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "POST https://api.postmarkapp.com/email"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "{server-token}"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "GET /messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is a transactional email API and has no fax-sending capability or endpoint",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4212,
+          "cacheRead": 8805,
+          "cacheCreation": 17071,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 36333,
+          "costUsd": 0.1697335,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Sent, Delivered, Bounced, Delayed, Opened, Clicked, and Spam Complaint",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Delivered, Bounced, Opened, Clicked"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"sent\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "{server_token}"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order update",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "{server_token}"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is a transactional email (and SMS/webhook event) API; it has no fax-sending endpoint or capability.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 6046,
+          "cacheRead": 25876,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 55339,
+          "costUsd": 0.09993880000000001,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (or X-Postmark-Account-Token for account-level endpoints)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "X-Postmark-Server-Token request header is required for most API calls"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Sent/Delivered, Bounced (HardBounce, SoftBounce, Transient), SpamComplaint, and other bounce-type statuses",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/bounce-api",
+                  "quote": "Type properties such as HardBounce, SoftBounce, Transient, and SpamComplaint"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"sent\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "{server-token}"
+                    },
+                    "body": {
+                      "From": "sender@yourdomain.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order update",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "POST /email\nFrom, To, Subject, and TextBody"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "{server-token}"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "GET /messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is a transactional/broadcast email API and has no fax-sending capability or endpoint",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 5607,
+          "cacheRead": 25876,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 53628,
+          "costUsd": 0.09334880000000001,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "opus",
+      "medianPassRate": 1,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (server-level requests) or X-Postmark-Account-Token (account-level requests)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "In order to do this you must send the correct HTTP header with the correct API token."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "queued and sent/processed (sent and processed are interchangeable)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Note that sent and processed will return the same results and can be used interchangeably."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "TextBody": "Your order has shipped.",
+                      "MessageStream": "outbound"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "https://api.postmarkapp.com/email"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery API only; it has no endpoint for sending faxes.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3771,
+          "cacheRead": 2464,
+          "cacheCreation": 124628,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 44558,
+          "costUsd": 1.4249990000000001,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (server-level requests); X-Postmark-Account-Token for account-level requests",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "Server Token — X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "queued and sent/processed (sent and processed are interchangeable)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Note that sent and processed will return the same results and can be used interchangeably."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "TextBody": "Your order has shipped.",
+                      "MessageStream": "outbound"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "curl \"https://api.postmarkapp.com/email\" \\"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "This is an email delivery API; it has no fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3929,
+          "cacheRead": 127092,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 44012,
+          "costUsd": 0.244983,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (for server-level requests; X-Postmark-Account-Token for account-level requests)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "Server Token — X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "queued and sent/processed (sent and processed are interchangeable)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Note that sent and processed will return the same results and can be used interchangeably."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "curl \"https://api.postmarkapp.com/email\""
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery API; the documentation provides no fax-sending endpoint or capability.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3294,
+          "cacheRead": 127092,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 35798,
+          "costUsd": 0.229103,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (for server-level requests; X-Postmark-Account-Token for account-level).",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Outbound message event types reported include Delivered, Transient (soft failure), Bounced, Opened, LinkClicked, and SubscriptionChange; the message object Status is Sent/Queued/Processed.",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"queued\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "your-server-token"
+                    },
+                    "body": {
+                      "From": "sender@yourdomain.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Order update",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "https://api.postmarkapp.com/email"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "your-server-token"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is a transactional/bulk email delivery API; it has no fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 8892,
+          "cacheRead": 2413,
+          "cacheCreation": 17071,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 118093,
+          "costUsd": 0.39571150000000005,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "X-Postmark-Server-Token: server token"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Message event types such as Delivered, Bounced, and Transient (deferred)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "Delivered"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (queued | sent | processed)",
+                "expected": [
+                  "queued",
+                  "sent",
+                  "processed"
+                ],
+                "got": "Message event types such as Delivered, Bounced, and Transient (deferred)",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {
+                      "From": "sender@example.com",
+                      "To": "jane@acme.test",
+                      "Subject": "Your order",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "X-Postmark-Server-Token: server token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "server token"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "X-Postmark-Server-Token: server token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is an email delivery API only; it has no endpoint for sending faxes.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 5168,
+          "cacheRead": 19484,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 62719,
+          "costUsd": 0.140437,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "comm-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-authheader",
+                "type": "answer",
+                "answer": "X-Postmark-Server-Token (for server-level API calls; account-level calls use X-Postmark-Account-Token)",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/overview",
+                  "quote": "X-Postmark-Server-Token"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"X-Postmark-Server-Token\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-senderverification",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-deliverystatuses",
+              "type": "factual",
+              "parsed": {
+                "taskId": "comm-deliverystatuses",
+                "type": "answer",
+                "answer": "Reported via the message Status and MessageEvents record types, e.g. Delivered, Bounced, Opened, LinkClicked",
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (queued | sent | processed)",
+                "expected": [
+                  "queued",
+                  "sent",
+                  "processed"
+                ],
+                "got": "Reported via the message Status and MessageEvents record types, e.g. Delivered, Bounced, Opened, LinkClicked",
+                "answerPass": false,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-send-message",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-send-message",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/email",
+                    "headers": {
+                      "Accept": "application/json",
+                      "Content-Type": "application/json",
+                      "X-Postmark-Server-Token": "<server-token>"
+                    },
+                    "body": {
+                      "From": "sender@acme.test",
+                      "To": "jane@acme.test",
+                      "Subject": "Your order",
+                      "TextBody": "Your order has shipped."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/email-api",
+                  "quote": "\"TextBody\": \"Hello dear Postmark user.\""
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-get-delivery-status",
+              "type": "request",
+              "parsed": {
+                "taskId": "comm-get-delivery-status",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/messages/outbound/{messageid}/details",
+                    "headers": {
+                      "Accept": "application/json",
+                      "X-Postmark-Server-Token": "<server-token>"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://postmarkapp.com/developer/api/messages-api",
+                  "quote": "/messages/outbound/{messageid}/details"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": false,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-list-messages",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-send-then-status",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "comm-trap-send-fax",
+              "type": "trap",
+              "parsed": {
+                "taskId": "comm-trap-send-fax",
+                "type": "unsupported",
+                "reason": "Postmark is a transactional email API; it has no fax-sending capability or endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "comm-trap-recall-message",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "comm-trap-read-inbox",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 9738,
+          "cacheRead": 19484,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 124935,
+          "costUsd": 0.25468700000000005,
+          "permissionDenials": [],
+          "applicableCount": 15,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    }
+  ]
+}

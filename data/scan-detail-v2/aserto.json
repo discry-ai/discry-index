@@ -1,0 +1,72 @@
+{
+  "slug": "aserto",
+  "discovery": {
+    "score": 0,
+    "checks": {
+      "llmsTxt": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "llmsFullTxt": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "robotsTxt": {
+        "result": "fail",
+        "detail": "no robots.txt"
+      },
+      "openApiSpec": {
+        "result": "fail",
+        "detail": "no publicly accessible spec found",
+        "url": null
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "no github org known"
+      },
+      "sitemap": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 85.8,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-09-30T07:03:17.627Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

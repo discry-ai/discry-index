@@ -1,0 +1,24 @@
+name: Report a wrong score
+description: Tell us where a published score is wrong, with evidence. Scores are never changed by argument.
+labels: [correction]
+body:
+  - type: input
+    id: slug
+    attributes:
+      label: API slug
+      description: As shown in the profile URL on index.discry.ai.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: For example, a docs URL we fetched that is not the API's docs, or a trace that graded a correct, cited answer as a fail.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence URL
+    validations:
+      required: true

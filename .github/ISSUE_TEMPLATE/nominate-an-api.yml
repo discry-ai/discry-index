@@ -1,0 +1,24 @@
+name: Nominate an API
+description: Suggest an API for the next scan batch.
+labels: [nomination]
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      placeholder: example.com
+    validations:
+      required: true
+  - type: input
+    id: docs-url
+    attributes:
+      label: Public docs URL
+      placeholder: https://docs.example.com
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this API
+    validations:
+      required: false

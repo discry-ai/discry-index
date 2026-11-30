@@ -1,0 +1,52 @@
+{
+  "slug": "getclockwise",
+  "discovery": {
+    "score": 44.7,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "missing headings, links, or descriptions",
+        "url": "https://getclockwise.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "1388 tokens",
+        "url": "https://getclockwise.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://getclockwise.com/openapi.json but invalid: unparseable",
+        "url": "https://getclockwise.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "wellKnownMcp": {
+        "result": "partial",
+        "detail": "present but malformed"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": null,
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": null,
+    "runs": null,
+    "lastAssessed": "2026-08-09T21:39:18.479Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

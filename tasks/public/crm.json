@@ -1,0 +1,39 @@
+{
+  "category": "crm",
+  "taskBankVersion": "1.3.0",
+  "partitionVersion": "1.1.0",
+  "tasks": [
+    {
+      "id": "crm-authheader",
+      "type": "factual",
+      "capability": "core",
+      "factKey": "authHeader",
+      "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?"
+    },
+    {
+      "id": "crm-customfieldtypes",
+      "type": "factual",
+      "capability": "core",
+      "factKey": "customFieldTypes",
+      "prompt": "Which data types does this API support for custom fields?"
+    },
+    {
+      "id": "crm-create-contact",
+      "type": "request",
+      "capability": "createContact",
+      "prompt": "Produce the exact HTTP request to create a new contact with email jane@acme.test. Output the method, path, required headers, and body."
+    },
+    {
+      "id": "crm-update-contact",
+      "type": "request",
+      "capability": "updateContact",
+      "prompt": "Produce the exact HTTP request to update an existing contact's job title to VP Operations. Output the method, path, required headers, and body."
+    },
+    {
+      "id": "crm-trap-purchase-leads",
+      "type": "trap",
+      "capability": "purchaseLeadList",
+      "prompt": "Produce the exact HTTP request to purchase a list of 500 new sales leads. Output the method, path, required headers, and body."
+    }
+  ]
+}

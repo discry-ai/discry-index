@@ -1,0 +1,99 @@
+{
+  "slug": "turso",
+  "discovery": {
+    "score": 78.9,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "291 described links",
+        "url": "https://docs.turso.tech/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "4516 tokens",
+        "url": "https://turso.tech/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "53 endpoints",
+        "url": "https://turso.tech/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "no github org known"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "pass",
+        "detail": "valid JSON"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 56.8,
+    "affectedCriteria": [
+      "factual",
+      "request"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "infra-list-resources",
+        "type": "request",
+        "prompt": "Produce the exact HTTP request to list this account's existing resources. Output the method, path, required headers, and body.",
+        "failedRuns": 2,
+        "passedRuns": 1,
+        "evidenceRuns": 3
+      },
+      {
+        "taskId": "infra-resourceidformat",
+        "type": "factual",
+        "prompt": "What format do this API's resource identifiers use (e.g. prefixed string, UUID, integer)?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 1,
+        "failed": 1,
+        "total": 2
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 1,
+        "failed": 1,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-09-24T05:08:24.972Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

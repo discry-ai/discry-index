@@ -1,0 +1,180 @@
+{
+  "slug": "luno",
+  "domain": "luno.com",
+  "category": "payments",
+  "surface": "docs",
+  "targetClass": "index",
+  "condition": "standard",
+  "paradigm": "rest",
+  "rubricVersion": "2.0",
+  "harnessVersion": "3.0.1",
+  "instrumentHash": "018b7576a23f035e90a6c1b5940ceb493d0fa3b84a8665cc153e690b7d1948bf",
+  "taskBankVersion": "1.3.0",
+  "model": {
+    "id": "claude-opus-4-8",
+    "provider": "claude-cli",
+    "weightsHash": null
+  },
+  "runs": 3,
+  "invalidRuns": 0,
+  "scoreSpread": {
+    "median": 56.9,
+    "min": 56.9,
+    "max": 56.9
+  },
+  "groundTruth": {
+    "provenance": "docs-attested",
+    "specUrl": null,
+    "droppedExtractions": 0,
+    "extractionRuns": 3,
+    "crossValidation": {
+      "discrepancies": 0,
+      "recovered": 0
+    }
+  },
+  "corpusHash": "7f329fd919ce47b92569bece88693d97588304df5385bcd32994bc300237c142",
+  "corpusManifest": "corpus-manifest.json",
+  "traces": "traces.json.gz",
+  "corpusTruncated": true,
+  "corpusTokens": 59116,
+  "discovery": {
+    "score": 36.8,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "39 described links",
+        "url": "https://luno.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "fail",
+        "detail": "no publicly accessible spec found",
+        "url": null
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "partial",
+        "detail": "present, no docs pages detected"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "applicableTasks": 10,
+  "closedBookRuns": 3,
+  "closedBookBaseline": 0.7,
+  "accuracy": {
+    "raw": 0.7,
+    "liftAdjusted": 0.6666666666666666,
+    "contaminationSuspect": [
+      "pay-baseurl"
+    ],
+    "fullyContaminated": false
+  },
+  "tokensToComprehension": {
+    "perPassedTask": 14962,
+    "efficiencyScore": 54.6,
+    "baseline": 17000
+  },
+  "comprehension": {
+    "score": 65.5
+  },
+  "overall": 56.9,
+  "bandId": "T2",
+  "labelSchemeVersion": "1.0.0",
+  "ci": {
+    "comprehension": [
+      35.46,
+      95.46
+    ],
+    "overall": [
+      35.9,
+      77.9
+    ]
+  },
+  "borderline": true,
+  "ciSeed": 42,
+  "capabilityFloor": "sonnet-gated",
+  "status": "scored",
+  "insufficientReason": null,
+  "lastAssessed": "2026-08-14T04:09:23.118Z",
+  "environment": {
+    "harnessGitSha": "b348321d",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "pins": {
+    "models": {
+      "haiku": "claude-haiku-4-5-20251001",
+      "sonnet": "claude-sonnet-5",
+      "opus": "claude-opus-4-8"
+    },
+    "temperature": null,
+    "closedBookRuns": 3,
+    "extractionRuns": 3,
+    "quizBatchSize": 24,
+    "cliVersion": "2.1.202 (Claude Code)",
+    "systemPromptHash": null
+  },
+  "costTelemetry": {
+    "discovery": {
+      "tokensIn": 0,
+      "tokensOut": 0,
+      "cacheRead": 0,
+      "cacheCreation": 0,
+      "costUsd": null
+    },
+    "extraction": {
+      "tokensIn": 6,
+      "tokensOut": 12428,
+      "cacheRead": 107419,
+      "cacheCreation": 207460,
+      "costUsd": 2.6057675000000007
+    },
+    "absence": {
+      "tokensIn": 10,
+      "tokensOut": 344,
+      "cacheRead": 12480,
+      "cacheCreation": 506893,
+      "costUsd": 5.193266
+    },
+    "closedBook": {
+      "tokensIn": 42,
+      "tokensOut": 30050,
+      "cacheRead": 122161,
+      "cacheCreation": 67996,
+      "costUsd": 0.8931569
+    },
+    "quiz": {
+      "tokensIn": 42,
+      "tokensOut": 57395,
+      "cacheRead": 525916,
+      "cacheCreation": 338996,
+      "costUsd": 3.3056548
+    },
+    "total": {
+      "tokensIn": 100,
+      "tokensOut": 100217,
+      "cacheRead": 767976,
+      "cacheCreation": 1121345,
+      "costUsd": 11.9978452
+    }
+  }
+}

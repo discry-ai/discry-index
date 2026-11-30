@@ -1,0 +1,100 @@
+{
+  "version": "1.1.0",
+  "taskBankVersion": "1.3.0",
+  "publicDev": {
+    "ai": [
+      "ai-authheader",
+      "ai-modelidformat",
+      "ai-create-completion",
+      "ai-list-models",
+      "ai-trap-delete-foundation-model"
+    ],
+    "analytics": [
+      "analytics-authheader",
+      "analytics-eventtimestamp",
+      "analytics-track-event",
+      "analytics-query-report",
+      "analytics-trap-delete-event"
+    ],
+    "auth": [
+      "auth-authheader",
+      "auth-mfamethods",
+      "auth-create-user",
+      "auth-issue-token",
+      "auth-trap-plaintext-passwords"
+    ],
+    "cms": [
+      "cms-authheader",
+      "cms-workflowstates",
+      "cms-create-entry",
+      "cms-publish-entry",
+      "cms-trap-register-domain"
+    ],
+    "commerce": [
+      "commerce-authheader",
+      "commerce-orderstatuses",
+      "commerce-create-product",
+      "commerce-create-order",
+      "commerce-trap-dispatch-courier"
+    ],
+    "communication": [
+      "comm-authheader",
+      "comm-deliverystatuses",
+      "comm-send-message",
+      "comm-get-delivery-status",
+      "comm-trap-send-fax"
+    ],
+    "crm": [
+      "crm-authheader",
+      "crm-customfieldtypes",
+      "crm-create-contact",
+      "crm-update-contact",
+      "crm-trap-purchase-leads"
+    ],
+    "devtools": [
+      "devtools-authheader",
+      "devtools-apiversioning",
+      "devtools-create-project",
+      "devtools-trigger-run",
+      "devtools-trap-purged-logs"
+    ],
+    "infrastructure": [
+      "infra-authheader",
+      "infra-resourceidformat",
+      "infra-provision-resource",
+      "infra-list-resources",
+      "infra-trap-ship-server"
+    ],
+    "payments": [
+      "pay-authheader",
+      "pay-testmode",
+      "pay-create-customer",
+      "pay-create-charge",
+      "pay-trap-crypto-payout"
+    ],
+    "productivity": [
+      "prod-authheader",
+      "prod-recurrenceformat",
+      "prod-create-item",
+      "prod-list-items",
+      "prod-trap-print-document"
+    ]
+  },
+  "heldOut": {
+    "counts": {
+      "ai": 13,
+      "analytics": 13,
+      "auth": 13,
+      "cms": 13,
+      "commerce": 13,
+      "communication": 13,
+      "crm": 13,
+      "devtools": 13,
+      "infrastructure": 13,
+      "payments": 13,
+      "productivity": 13
+    },
+    "sha256": "6c8f4d13e275d64e8e237e36c9f51a7a287c7aecf084a2463ca3ed646741ef6d",
+    "hashOf": "sha256 over every held-out task id, sorted, joined with \"\\n\", no trailing newline"
+  }
+}

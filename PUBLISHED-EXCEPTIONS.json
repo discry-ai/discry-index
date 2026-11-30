@@ -1,0 +1,12 @@
+{
+  "note": "Locked files published with a change. scripts/verify-lock.mjs checks each one against publishedSha256 instead of the lock. For these files, the match to the lock rests on Discry LLC's statement, the same footing as the held-out task banks.",
+  "exceptions": [
+    {
+      "path": "packages/scan-engine/lib/tiers.mjs",
+      "lockedSha256": "35010df26a391e59d000dafc6a5d4c9dd5bc747c8e6186fa0d6f6d2eac92fb5a",
+      "publishedSha256": "71e71c6cbc8291f7dbf2953e1caadb573c19f36bc091db05b03f9fe087d7cc7a",
+      "change": "Line 12 only: the default value of CLAUDE_BIN, a path on the maintainer's scan machine, is replaced with '/path/to/claude'. The DISCRY_CLAUDE_BIN environment variable still overrides it.",
+      "reason": "The original value is a local file path that names a person's account on that machine. It has no effect on how a scan is scored."
+    }
+  ]
+}

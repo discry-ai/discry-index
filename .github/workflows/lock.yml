@@ -1,0 +1,22 @@
+name: lock
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify the published instrument against the lock
+        run: node scripts/verify-lock.mjs
+      - name: Test the lock check
+        run: node --test 'scripts/*.test.mjs'

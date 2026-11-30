@@ -1,0 +1,77 @@
+{
+  "slug": "privy",
+  "discovery": {
+    "score": 65.8,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "oversized (>50KB)",
+        "url": "https://docs.privy.io/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "1145970 tokens",
+        "url": "https://docs.privy.io/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "203 endpoints",
+        "url": "https://api.staging.privy.io/v1/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "no github org known"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 48.5,
+    "affectedCriteria": [
+      "factual",
+      "request"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "pay-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 1,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-09-24T13:26:42.802Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

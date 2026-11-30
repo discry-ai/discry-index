@@ -1,0 +1,80 @@
+{
+  "slug": "posthog",
+  "discovery": {
+    "score": 68.4,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "oversized (>50KB)",
+        "url": "https://posthog.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://posthog.com/docs/endpoints/openapi-sdk-generation.md but invalid: unparseable",
+        "url": "https://posthog.com/docs/endpoints/openapi-sdk-generation.md"
+      },
+      "agentsMd": {
+        "result": "pass",
+        "detail": "3699 chars"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"posthog\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 91.6,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 2,
+        "failed": 0,
+        "total": 2
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 2,
+        "failed": 0,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-20T12:17:42.638Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

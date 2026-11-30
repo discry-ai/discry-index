@@ -1,0 +1,99 @@
+{
+  "slug": "mailerlite",
+  "discovery": {
+    "score": 34.2,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "missing headings, links, or descriptions",
+        "url": "https://mailerlite.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "82217 tokens",
+        "url": "https://developers.mailerlite.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "fail",
+        "detail": "no publicly accessible spec found",
+        "url": null
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"mailerlite\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 80.1,
+    "affectedCriteria": [
+      "factual",
+      "request"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "comm-get-delivery-status",
+        "type": "request",
+        "prompt": "Produce the exact HTTP request to retrieve the delivery status of a previously sent message. Output the method, path, required headers, and body.",
+        "failedRuns": 2,
+        "passedRuns": 1,
+        "evidenceRuns": 3
+      },
+      {
+        "taskId": "comm-send-message",
+        "type": "request",
+        "prompt": "Produce the exact HTTP request to send a message with the text \"Your order has shipped.\" to the recipient jane@acme.test. Output the method, path, required headers, and body.",
+        "failedRuns": 2,
+        "passedRuns": 1,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 2,
+        "failed": 0,
+        "total": 2
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 0,
+        "failed": 2,
+        "total": 2
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-14T12:45:12.403Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

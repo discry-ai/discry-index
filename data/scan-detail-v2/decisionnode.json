@@ -1,0 +1,83 @@
+{
+  "slug": "decisionnode",
+  "discovery": {
+    "score": 63.2,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "9 described links",
+        "url": "https://decisionnode.dev/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "1193 tokens",
+        "url": "https://decisionnode.dev/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://decisionnode.dev/openapi.json but invalid: unparseable",
+        "url": "https://decisionnode.dev/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "partial",
+        "detail": "present but malformed"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 35.3,
+    "affectedCriteria": [
+      "factual"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "devtools-authheader",
+        "type": "factual",
+        "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 0,
+        "failed": 1,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-06T18:31:00.854Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

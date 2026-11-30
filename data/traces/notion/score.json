@@ -1,0 +1,181 @@
+{
+  "slug": "notion",
+  "domain": "notion.com",
+  "category": "productivity",
+  "surface": "docs",
+  "targetClass": "index",
+  "condition": "standard",
+  "paradigm": "rest",
+  "rubricVersion": "2.0",
+  "harnessVersion": "3.0.1",
+  "instrumentHash": "018b7576a23f035e90a6c1b5940ceb493d0fa3b84a8665cc153e690b7d1948bf",
+  "taskBankVersion": "1.3.0",
+  "model": {
+    "id": "claude-opus-4-8",
+    "provider": "claude-cli",
+    "weightsHash": null
+  },
+  "runs": 3,
+  "invalidRuns": 0,
+  "scoreSpread": {
+    "median": 83.6,
+    "min": 83.6,
+    "max": 83.6
+  },
+  "groundTruth": {
+    "provenance": "spec-verified",
+    "specUrl": "https://developers.notion.com/openapi-undocumented.json",
+    "droppedExtractions": 5,
+    "extractionRuns": 3,
+    "crossValidation": {
+      "discrepancies": 13,
+      "recovered": 0
+    }
+  },
+  "corpusHash": "7c9a349d2bed416e9df741a9c7da3ef13357f06d8e983acab9abe2aa38b79a75",
+  "corpusManifest": "corpus-manifest.json",
+  "traces": "traces.json.gz",
+  "corpusTruncated": true,
+  "corpusTokens": 59881,
+  "discovery": {
+    "score": 78.9,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "48 described links",
+        "url": "https://notion.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "421787 tokens",
+        "url": "https://developers.notion.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "71 endpoints",
+        "url": "https://developers.notion.com/openapi-undocumented.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "partial",
+        "detail": "present, no docs pages detected"
+      },
+      "wellKnownMcp": {
+        "result": "pass",
+        "detail": "valid JSON"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"notion\""
+      }
+    }
+  },
+  "applicableTasks": 16,
+  "closedBookRuns": 3,
+  "closedBookBaseline": 0.8125,
+  "accuracy": {
+    "raw": 0.875,
+    "liftAdjusted": 0.8666666666666667,
+    "contaminationSuspect": [
+      "prod-baseurl"
+    ],
+    "fullyContaminated": false
+  },
+  "tokensToComprehension": {
+    "perPassedTask": 8280,
+    "efficiencyScore": 75.9,
+    "baseline": 17000
+  },
+  "comprehension": {
+    "score": 85.6
+  },
+  "overall": 83.6,
+  "bandId": "T4",
+  "labelSchemeVersion": "1.0.0",
+  "ci": {
+    "comprehension": [
+      67.59,
+      97.59
+    ],
+    "overall": [
+      71,
+      92
+    ]
+  },
+  "borderline": true,
+  "ciSeed": 42,
+  "capabilityFloor": "sonnet-gated",
+  "status": "scored",
+  "insufficientReason": null,
+  "lastAssessed": "2026-08-17T00:04:35.268Z",
+  "environment": {
+    "harnessGitSha": "8418be79",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "pins": {
+    "models": {
+      "haiku": "claude-haiku-4-5-20251001",
+      "sonnet": "claude-sonnet-5",
+      "opus": "claude-opus-4-8"
+    },
+    "temperature": null,
+    "closedBookRuns": 3,
+    "extractionRuns": 3,
+    "quizBatchSize": 24,
+    "cliVersion": "2.1.202 (Claude Code)",
+    "systemPromptHash": null
+  },
+  "costTelemetry": {
+    "discovery": {
+      "tokensIn": 0,
+      "tokensOut": 0,
+      "cacheRead": 0,
+      "cacheCreation": 0,
+      "costUsd": null
+    },
+    "extraction": {
+      "tokensIn": 6,
+      "tokensOut": 23958,
+      "cacheRead": 231912,
+      "cacheCreation": 115956,
+      "costUsd": 2.100219
+    },
+    "absence": {
+      "tokensIn": 8,
+      "tokensOut": 136,
+      "cacheRead": 9640,
+      "cacheCreation": 449536,
+      "costUsd": 4.578016
+    },
+    "closedBook": {
+      "tokensIn": 42,
+      "tokensOut": 46849,
+      "cacheRead": 128690,
+      "cacheCreation": 63651,
+      "costUsd": 1.3517202000000004
+    },
+    "quiz": {
+      "tokensIn": 42,
+      "tokensOut": 100191,
+      "cacheRead": 562766,
+      "cacheCreation": 428876,
+      "costUsd": 5.4341046
+    },
+    "total": {
+      "tokensIn": 98,
+      "tokensOut": 171134,
+      "cacheRead": 933008,
+      "cacheCreation": 1058019,
+      "costUsd": 13.464059800000001
+    }
+  }
+}

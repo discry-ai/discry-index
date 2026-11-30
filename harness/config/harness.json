@@ -1,0 +1,30 @@
+{
+  "harnessVersion": "3.0.0",
+  "rubricVersion": "2.0",
+  "contextBudgetTokens": 60000,
+  "minCorpusTokens": 15000,
+  "maxPageShareOfBudget": 0.15,
+  "oversizeHeadShare": 0.05,
+  "minPageTokens": 40,
+  "runsPerTier": 3,
+  "extractionRuns": 3,
+  "closedBookRuns": 3,
+  "quizBatchSize": 24,
+  "weights": {
+    "discovery": 0.3,
+    "comprehension": 0.7
+  },
+  "comprehensionSplit": {
+    "accuracy": 0.9,
+    "tokenEfficiency": 0.1
+  },
+  "floorPassThreshold": 0.7,
+  "minApplicableTasks": 8,
+  "minEligibleTasks": 5,
+  "fetchTimeoutMs": 15000,
+  "userAgent": "DiscryScan/2.0 (+https://discry.ai/methodology)",
+  "tokenEfficiencyBaselinePerTask": 17000,
+  "subtreePageCap": 6,
+  "endpointPageQuota": 0.35,
+  "endpointSignatureMin": 3
+}

@@ -1,0 +1,15 @@
+{
+  "labelSchemeVersion": "1.0.0",
+  "provisional": true,
+  "bands": [
+    { "bandId": "T5", "min": 90, "name": "Sharp",   "descriptor": "Agents read these docs at full fidelity", "color": "#1a7f4e" },
+    { "bandId": "T4", "min": 75, "name": "Clear",   "descriptor": "Readable with minor friction",            "color": "#5aa64b" },
+    { "bandId": "T3", "min": 60, "name": "Legible", "descriptor": "Usable, with real gaps",                  "color": "#c9a227" },
+    { "bandId": "T2", "min": 40, "name": "Murky",   "descriptor": "Agents misread these docs often",         "color": "#d97a2b" },
+    { "bandId": "T1", "min": 0,  "name": "Opaque",  "descriptor": "Effectively unreadable to agents",        "color": "#c23b3b" }
+  ],
+  "offLadder": {
+    "unreachable": { "name": "Invisible to agents", "descriptor": "Docs could not be fetched by automated agents" },
+    "blocked":     { "name": "Walls agents out",    "descriptor": "Docs actively refuse automated access" }
+  }
+}

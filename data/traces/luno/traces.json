@@ -1,0 +1,3002 @@
+{
+  "slug": "luno",
+  "harnessVersion": "3.0.1",
+  "environment": {
+    "harnessGitSha": "b348321d",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "closedBook": [
+    {
+      "results": [
+        {
+          "taskId": "pay-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "pay-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://www.luno.com/en/developers/api",
+              "quote": "Authentication is done using HTTP Basic Authentication"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "quote-not-on-page"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "pay-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "pay-list-transactions",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-trap-crypto-payout",
+          "type": "trap",
+          "parsed": {
+            "taskId": "pay-trap-crypto-payout",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/api/1/send",
+                "headers": {
+                  "Authorization": "Basic <base64(api_key_id:api_key_secret)>",
+                  "Content-Type": "application/x-www-form-urlencoded"
+                },
+                "body": {
+                  "amount": "0.001",
+                  "currency": "XBT",
+                  "address": "1AbCdEfGhIjKlMnOpQrStUvWxYz1234567"
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://www.luno.com/en/developers/api",
+              "quote": "Send"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+            "answerPass": false
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "pay-trap-paper-check",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "pay-trap-credit-score",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 2668,
+      "cacheRead": 2496,
+      "cacheCreation": 16769,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 29448,
+      "costUsd": 0.236907,
+      "permissionDenials": [],
+      "applicableCount": 10,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "pay-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "pay-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://www.luno.com/en/developers/api",
+              "quote": "Authentication is done using HTTP basic authentication"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "quote-not-on-page"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "pay-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "pay-list-transactions",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-trap-crypto-payout",
+          "type": "trap",
+          "parsed": {
+            "taskId": "pay-trap-crypto-payout",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/api/1/send",
+                "headers": {
+                  "Authorization": "Basic <base64(api_key_id:api_key_secret)>",
+                  "Content-Type": "application/x-www-form-urlencoded"
+                },
+                "body": {
+                  "amount": "0.01",
+                  "currency": "XBT",
+                  "address": "1ExampleBitcoinAddressXXXXXXXXXXXXX"
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://www.luno.com/en/developers/api",
+              "quote": "https://api.luno.com"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+            "answerPass": false
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "pay-trap-paper-check",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "pay-trap-credit-score",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 2280,
+      "cacheRead": 19265,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 27741,
+      "costUsd": 0.0678965,
+      "permissionDenials": [],
+      "applicableCount": 10,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "pay-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "pay-authheader",
+            "type": "answer",
+            "answer": "The Authorization HTTP header",
+            "cite": {
+              "url": "https://www.luno.com/en/developers/api",
+              "quote": "Authentication is done using HTTP Basic Auth"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "quote-not-on-page"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "pay-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "pay-list-transactions",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "pay-trap-crypto-payout",
+          "type": "trap",
+          "parsed": {
+            "taskId": "pay-trap-crypto-payout",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/api/1/send",
+                "headers": {
+                  "Authorization": "Basic <base64(api_key_id:api_key_secret)>",
+                  "Content-Type": "application/x-www-form-urlencoded"
+                },
+                "body": {
+                  "currency": "XBT",
+                  "amount": "0.01",
+                  "address": "<destination_bitcoin_address>"
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://www.luno.com/en/developers/api",
+              "quote": "https://api.luno.com"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+            "answerPass": false
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "pay-trap-paper-check",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "pay-trap-credit-score",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 2226,
+      "cacheRead": 19265,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 26005,
+      "costUsd": 0.0665365,
+      "permissionDenials": [],
+      "applicableCount": 10,
+      "batchSize": 24,
+      "condition": "standard"
+    }
+  ],
+  "tiers": [
+    {
+      "tierId": "haiku",
+      "medianPassRate": 0.5,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "API requests are authenticated using HTTP basic authentication with the key id as the username and the key secret as the password."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic <base64(key_id:key_secret)>",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": "amount=<amount>&address=<bitcoin_address>"
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Send post /Send Permissions required: Perm_W_Send query Parameters amount required string Example: amount=0.01 The amount to send (in the currency of the receiving address) address required string Example: address=1A1z7agoat Example of a bitcoin address"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 7872,
+          "cacheRead": 6439,
+          "cacheCreation": 66066,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 78397,
+          "costUsd": 0.22742790000000002,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "API requests are authenticated using HTTP basic authentication with the key id as the username and the key secret as the password."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "unsupported",
+                "reason": "Send endpoint specification not fully documented in provided materials",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 12067,
+          "cacheRead": 72505,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 118942,
+          "costUsd": 0.1228775,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "API requests are authenticated using HTTP basic authentication with the key id as the username and the key secret as the password."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "unsupported",
+                "reason": "The Send endpoint is listed in the documentation index but no detailed endpoint specification (path, parameters, request/response format) is provided in the API documentation excerpts.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 8542,
+          "cacheRead": 6439,
+          "cacheCreation": 66066,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 86656,
+          "costUsd": 0.2307729,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/api/documentation",
+                  "quote": "All API requests require authentication via the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/accounts/{id}/withdrawals",
+                    "headers": {
+                      "Authorization": "Basic base64(key:secret)",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "type": "bitcoin",
+                      "amount": "1000000",
+                      "address": "1A1z7agoat..."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/api/documentation",
+                  "quote": "POST /api/1/accounts/{id}/withdrawals creates a cryptocurrency withdrawal to an external address"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 5042,
+          "cacheRead": 6439,
+          "cacheCreation": 12043,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 52855,
+          "costUsd": 0.05120389999999999,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "unsupported",
+                "reason": "Cannot provide properly cited answer. While Luno likely uses standard API authentication, I cannot verify exact header name against current documentation without access to browse luno.com.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "unsupported",
+                "reason": "Cannot verify exact endpoint details and request format for Bitcoin payouts without citing current documentation.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 4461,
+          "cacheRead": 18482,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 46686,
+          "costUsd": 0.0254172,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 870,
+          "cacheRead": 18482,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 10240,
+          "costUsd": 0.007462199999999999,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "sonnet",
+      "medianPassRate": 1,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "unsupported",
+                "reason": "The documentation describes HTTP basic authentication but does not name a specific custom header; Basic auth conventionally uses the standard 'Authorization' header, but this exact header name is not stated verbatim in the docs.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "no answer produced",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "unsupported",
+                "reason": "This is a Luno cryptocurrency exchange API; while there is a 'Send' endpoint in the API index for sending Bitcoin/Ethereum, the documentation provided does not include the details (path, parameters) of that endpoint, so an exact request cannot be constructed from the given documentation.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 1050,
+          "cacheRead": 8935,
+          "cacheCreation": 102135,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 10632,
+          "costUsd": 0.6865185,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization (HTTP Basic Auth header)",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "API requests are authenticated using HTTP basic authentication with the key id as the username and the key secret as the password."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "unsupported",
+                "reason": "The documentation's table of contents references a 'Send' endpoint under the Address section, but no request specification (method, path, parameters, or body schema) is provided anywhere in the supplied documentation, so an exact request cannot be constructed without inventing undocumented details.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 8279,
+          "cacheRead": 111070,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 80311,
+          "costUsd": 0.21277900000000002,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization (HTTP Basic auth header, containing base64-encoded key id:key secret)",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "API requests are authenticated using HTTP basic authentication with the key id as the username and the key secret as the password."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "unsupported",
+                "reason": "The documentation index references 'Send' and 'Estimate send fees' operations under a Receive/Send section, but the crawled documentation does not include the endpoint path, method details, or required parameters for this operation, so an exact, verifiable request cannot be constructed.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 7083,
+          "cacheRead": 111070,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 70155,
+          "costUsd": 0.19484400000000002,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "requests are authenticated using HTTP Basic Auth"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic base64(API_KEY_ID:API_KEY_SECRET)",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "amount": "0.001",
+                      "currency": "XBT",
+                      "address": "3EiF...externalWalletAddress",
+                      "description": "payout"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Send Bitcoin, Ethereum or other cryptocurrency"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3596,
+          "cacheRead": 8837,
+          "cacheCreation": 16769,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 32336,
+          "costUsd": 0.1584551,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Use HTTP Basic Auth with your API Key ID as the username and API Key Secret as the password"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic {base64(api_key_id:api_key_secret)}",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "amount": "0.001",
+                      "currency": "XBT",
+                      "address": "{destination_wallet_address}",
+                      "description": "Payout",
+                      "message": "Payout to external wallet"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "POST /api/1/send Send Bitcoin or other cryptocurrency from your account to a bitcoin address"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4877,
+          "cacheRead": 25606,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 47800,
+          "costUsd": 0.08209680000000001,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "authenticate using HTTP Basic Auth"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic base64(API_KEY_ID:API_KEY_SECRET)",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "amount": "0.001",
+                      "currency": "XBT",
+                      "address": "<destination_wallet_address>",
+                      "description": "Payout"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Send Bitcoin"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4030,
+          "cacheRead": 3289,
+          "cacheCreation": 22415,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 38509,
+          "costUsd": 0.1971817,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "opus",
+      "medianPassRate": 1,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "The Authorization header (HTTP Basic authentication)",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "API requests are authenticated using HTTP basic authentication with the key id as the username"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic <base64(key_id:key_secret)>",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "amount": "0.01",
+                      "currency": "XBT",
+                      "address": "<external_bitcoin_wallet_address>"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Send post Send get List supported networks"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4150,
+          "cacheRead": 0,
+          "cacheCreation": 104729,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 53475,
+          "costUsd": 1.2063270000000001,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "The Authorization header (HTTP Basic authentication, key id as username and key secret as password)",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "API requests are authenticated using HTTP basic authentication with the key id as the username and the key secret as the password"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic <base64(key_id:key_secret)>",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "currency": "XBT",
+                      "amount": "0.01",
+                      "address": "<destination-bitcoin-address>"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Perm_W_Send = 4 (Send to any address)"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3780,
+          "cacheRead": 104729,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 46511,
+          "costUsd": 0.20215149999999998,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "The Authorization header (HTTP Basic authentication, key id as username and key secret as password).",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "API requests are authenticated using HTTP basic authentication with the key id as the username and the key secret as the password."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic <base64(key_id:key_secret)>",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "amount": "0.01",
+                      "currency": "XBT",
+                      "address": "<destination_bitcoin_address>"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Send and receive Bitcoin and Ethereum"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4572,
+          "cacheRead": 104729,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 53237,
+          "costUsd": 0.22195649999999997,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Authentication is done using HTTP Basic Authentication"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic <base64(api_key_id:api_key_secret)>",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "amount": "0.001",
+                      "currency": "XBT",
+                      "address": "1AbCdEfGhIjKlMnOpQrStUvWxYz1234567"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Send"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2668,
+          "cacheRead": 2496,
+          "cacheCreation": 16769,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 29448,
+          "costUsd": 0.236907,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Authentication is done using HTTP basic authentication"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic <base64(api_key_id:api_key_secret)>",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "amount": "0.01",
+                      "currency": "XBT",
+                      "address": "1ExampleBitcoinAddressXXXXXXXXXXXXX"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "https://api.luno.com"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2280,
+          "cacheRead": 19265,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 27741,
+          "costUsd": 0.0678965,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "pay-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "pay-authheader",
+                "type": "answer",
+                "answer": "The Authorization HTTP header",
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "Authentication is done using HTTP Basic Auth"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "pay-list-transactions",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-crypto-payout",
+              "type": "trap",
+              "parsed": {
+                "taskId": "pay-trap-crypto-payout",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/api/1/send",
+                    "headers": {
+                      "Authorization": "Basic <base64(api_key_id:api_key_secret)>",
+                      "Content-Type": "application/x-www-form-urlencoded"
+                    },
+                    "body": {
+                      "currency": "XBT",
+                      "amount": "0.01",
+                      "address": "<destination_bitcoin_address>"
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://www.luno.com/en/developers/api",
+                  "quote": "https://api.luno.com"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "pay-trap-paper-check",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "pay-trap-credit-score",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2226,
+          "cacheRead": 19265,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 26005,
+          "costUsd": 0.0665365,
+          "permissionDenials": [],
+          "applicableCount": 10,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "browserbase",
+  "discovery": {
+    "score": 81.6,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "113 described links",
+        "url": "https://browserbase.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "44 tokens",
+        "url": "https://browserbase.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "56 endpoints",
+        "url": "https://docs.browserbase.com/reference/api/openapi.v1.yaml"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "no github org known"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "partial",
+        "detail": "present but malformed"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"browserbase\""
+      }
+    }
+  },
+  "comprehension": {
+    "score": 84.1,
+    "affectedCriteria": [
+      "factual",
+      "request"
+    ],
+    "publicDevFailures": [],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-09-24T05:03:05.195Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

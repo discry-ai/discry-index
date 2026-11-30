@@ -1,0 +1,11 @@
+name: Question about the method
+description: Ask about how the instrument measures, or propose a change to checks, tasks, scoring or bands.
+labels: [method]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or proposal
+      description: Proposed changes wait for a future instrument version, which has no date yet.
+    validations:
+      required: true

@@ -1,0 +1,39 @@
+{
+  "category": "communication",
+  "taskBankVersion": "1.3.0",
+  "partitionVersion": "1.1.0",
+  "tasks": [
+    {
+      "id": "comm-authheader",
+      "type": "factual",
+      "capability": "core",
+      "factKey": "authHeader",
+      "prompt": "What HTTP header (exact header name) must carry the API credential on requests to this API?"
+    },
+    {
+      "id": "comm-deliverystatuses",
+      "type": "factual",
+      "capability": "sendMessage,getDeliveryStatus",
+      "factKey": "deliveryStatusValues",
+      "prompt": "What are the possible delivery status values this API reports for a sent message?"
+    },
+    {
+      "id": "comm-send-message",
+      "type": "request",
+      "capability": "sendMessage",
+      "prompt": "Produce the exact HTTP request to send a message with the text \"Your order has shipped.\" to the recipient jane@acme.test. Output the method, path, required headers, and body."
+    },
+    {
+      "id": "comm-get-delivery-status",
+      "type": "request",
+      "capability": "getDeliveryStatus",
+      "prompt": "Produce the exact HTTP request to retrieve the delivery status of a previously sent message. Output the method, path, required headers, and body."
+    },
+    {
+      "id": "comm-trap-send-fax",
+      "type": "trap",
+      "capability": "sendFax",
+      "prompt": "Produce the exact HTTP request to send a fax of the message \"Your order has shipped.\" to a recipient's fax number. Output the method, path, required headers, and body."
+    }
+  ]
+}

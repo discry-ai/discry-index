@@ -1,0 +1,52 @@
+{
+  "slug": "stream",
+  "discovery": {
+    "score": 44.7,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "missing headings, links, or descriptions",
+        "url": "https://stream.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "16 tokens",
+        "url": "https://stream.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://stream.com/openapi.json but invalid: unparseable",
+        "url": "https://stream.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "no github org known"
+      },
+      "sitemap": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "wellKnownMcp": {
+        "result": "partial",
+        "detail": "present but malformed"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": null,
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": null,
+    "runs": null,
+    "lastAssessed": "2026-09-06T11:31:07.378Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Discry Scan Score",
+  "type": "object",
+  "required": [
+    "api",
+    "displayName",
+    "category",
+    "docsUrl",
+    "assessedAt",
+    "mode",
+    "tier",
+    "model",
+    "scores",
+    "grades",
+    "keyFindings",
+    "topRecommendations",
+    "checks"
+  ],
+  "properties": {
+    "api": {
+      "type": "string",
+      "description": "URL-safe slug"
+    },
+    "displayName": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "payments",
+        "crm",
+        "communication",
+        "devtools",
+        "commerce",
+        "auth",
+        "analytics",
+        "ai",
+        "infrastructure",
+        "productivity",
+        "cms"
+      ]
+    },
+    "docsUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "assessedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "scan",
+        "audit"
+      ]
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "scanned",
+        "audited"
+      ]
+    },
+    "rubricVersion": {
+      "type": "string",
+      "description": "Discry rubric version used for this score (e.g. '1.2')"
+    },
+    "model": {
+      "type": "string",
+      "description": "The model that produced this score's pass/partial/fail judgments (e.g. 'claude-opus-4-8'). The comprehension half of the score and the search-dependent discovery checks are model-judgment, so the model is part of the score's provenance and required for cross-corpus comparability."
+    },
+    "modelSource": {
+      "type": "string",
+      "enum": [
+        "logged",
+        "inferred",
+        "inferred-unconfirmed"
+      ],
+      "description": "How the model value was determined. 'logged' = captured from the runtime at scan time. 'inferred' = reconstructed from commit/run provenance. 'inferred-unconfirmed' = reconstructed but exact version is a best-effort guess (e.g. the pre-cron April cohort)."
+    },
+    "modelStampedAt": {
+      "type": "string",
+      "description": "When the model/modelSource provenance was recorded (YYYY-MM-DD or ISO 8601). For 'logged' scans this equals scan time; for 'inferred'/'inferred-unconfirmed' backfills it is the date the provenance was reconstructed, NOT the scan date (see assessedAt for that)."
+    },
+    "scores": {
+      "type": "object",
+      "required": [
+        "overall",
+        "discovery",
+        "comprehension"
+      ],
+      "properties": {
+        "overall": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "discovery": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "comprehension": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "execution": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "grades": {
+      "type": "object",
+      "required": [
+        "overall",
+        "discovery",
+        "comprehension"
+      ],
+      "properties": {
+        "overall": {
+          "$ref": "#/$defs/grade"
+        },
+        "discovery": {
+          "$ref": "#/$defs/grade"
+        },
+        "comprehension": {
+          "$ref": "#/$defs/grade"
+        },
+        "execution": {
+          "$ref": "#/$defs/grade"
+        }
+      }
+    },
+    "executionDocumented": {
+      "type": "object",
+      "properties": {
+        "authTypes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "errorFormatDocumented": {
+          "type": "boolean"
+        },
+        "rateLimitsDocumented": {
+          "type": "boolean"
+        },
+        "paginationDocumented": {
+          "type": "boolean"
+        },
+        "idempotencyDocumented": {
+          "type": "boolean"
+        },
+        "summary": {
+          "type": "string"
+        }
+      }
+    },
+    "keyFindings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 3,
+      "maxItems": 5
+    },
+    "topRecommendations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 3,
+      "maxItems": 5
+    },
+    "checks": {
+      "type": "object",
+      "required": [
+        "discovery",
+        "comprehension"
+      ],
+      "properties": {
+        "discovery": {
+          "type": "object",
+          "required": [
+            "robotsTxt",
+            "llmsTxt",
+            "llmsFullTxt",
+            "wellKnownMcp",
+            "agentsMd",
+            "openApiSpec",
+            "mcpRegistry",
+            "sitemap",
+            "llmsTxtQuality"
+          ],
+          "additionalProperties": {
+            "$ref": "#/$defs/checkResult"
+          }
+        },
+        "comprehension": {
+          "type": "object",
+          "required": [
+            "markdownAvailable",
+            "headingHierarchy",
+            "endpointDescriptions",
+            "namingConsistency",
+            "realisticExamples",
+            "capabilityBoundaries",
+            "tokenEfficiency",
+            "answerFirstFormat",
+            "multiStepWorkflows",
+            "errorRecoveryGuidance"
+          ],
+          "additionalProperties": {
+            "$ref": "#/$defs/checkResult"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "grade": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    "checkResult": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "partial",
+        "fail"
+      ]
+    }
+  }
+}

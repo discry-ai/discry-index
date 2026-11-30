@@ -1,0 +1,52 @@
+{
+  "slug": "stabilityai",
+  "discovery": {
+    "score": 28.9,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "missing headings, links, or descriptions",
+        "url": "https://stabilityai.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "1617 tokens",
+        "url": "https://stabilityai.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "fail",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://stabilityai.com/openapi.json but invalid: unparseable",
+        "url": "https://stabilityai.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "no github org known"
+      },
+      "sitemap": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "wellKnownMcp": {
+        "result": "partial",
+        "detail": "present but malformed"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": null,
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": null,
+    "runs": null,
+    "lastAssessed": "2026-09-06T07:51:45.138Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

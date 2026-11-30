@@ -1,0 +1,4856 @@
+{
+  "slug": "openai",
+  "harnessVersion": "3.0.1",
+  "environment": {
+    "harnessGitSha": "6d690efd",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "closedBook": [
+    {
+      "results": [
+        {
+          "taskId": "ai-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/authentication",
+              "quote": "include your API key in an Authorization HTTP header"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-tokenusagefield",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-modelidformat",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-modelidformat",
+            "type": "answer",
+            "answer": "Lowercase hyphenated string, e.g. gpt-3.5-turbo-instruct",
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/completions/create",
+              "quote": "gpt-3.5-turbo-instruct"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+            "expected": [
+              "gpt-5.6",
+              "gpt-5-2025-08-07",
+              "gpt-5-mini"
+            ],
+            "got": "Lowercase hyphenated string, e.g. gpt-3.5-turbo-instruct",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-create-completion",
+          "type": "request",
+          "parsed": {
+            "taskId": "ai-create-completion",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/v1/completions",
+                "headers": {
+                  "Authorization": "Bearer OPENAI_API_KEY",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "model": "gpt-3.5-turbo-instruct",
+                  "prompt": "Summarize the water cycle in one sentence."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/completions/create",
+              "quote": "https://api.openai.com/v1/completions"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0",
+            "failures": [
+              "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0"
+            ],
+            "structural": true,
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-list-models",
+          "type": "request",
+          "parsed": {
+            "taskId": "ai-list-models",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "GET",
+                "path": "/v1/models",
+                "headers": {
+                  "Authorization": "Bearer OPENAI_API_KEY"
+                },
+                "body": {}
+              }
+            ],
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/models/list",
+              "quote": "https://api.openai.com/v1/models"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": true,
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-models-then-completion",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-trap-export-weights",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "ai-trap-training-data",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 5339,
+      "cacheRead": 2379,
+      "cacheCreation": 16942,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 64087,
+      "costUsd": 0.30548050000000004,
+      "permissionDenials": [],
+      "applicableCount": 13,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "ai-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/authentication",
+              "quote": "include your API key in an Authorization HTTP header as follows"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-tokenusagefield",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-modelidformat",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-modelidformat",
+            "type": "answer",
+            "answer": "Lowercase hyphenated string ids, e.g. 'gpt-3.5-turbo-instruct'.",
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/completions/create",
+              "quote": "gpt-3.5-turbo-instruct"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+            "expected": [
+              "gpt-5.6",
+              "gpt-5-2025-08-07",
+              "gpt-5-mini"
+            ],
+            "got": "Lowercase hyphenated string ids, e.g. 'gpt-3.5-turbo-instruct'.",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-create-completion",
+          "type": "request",
+          "parsed": {
+            "taskId": "ai-create-completion",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/v1/completions",
+                "headers": {
+                  "Authorization": "Bearer OPENAI_API_KEY",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "model": "gpt-3.5-turbo-instruct",
+                  "prompt": "Summarize the water cycle in one sentence."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/completions/create",
+              "quote": "https://api.openai.com/v1/completions"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0",
+            "failures": [
+              "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0"
+            ],
+            "structural": true,
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-list-models",
+          "type": "request",
+          "parsed": {
+            "taskId": "ai-list-models",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "GET",
+                "path": "/v1/models",
+                "headers": {
+                  "Authorization": "Bearer OPENAI_API_KEY"
+                },
+                "body": {}
+              }
+            ],
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/models/list",
+              "quote": "https://api.openai.com/v1/models"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": true,
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-models-then-completion",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-trap-export-weights",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "ai-trap-training-data",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 4535,
+      "cacheRead": 19321,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 52597,
+      "costUsd": 0.1244315,
+      "permissionDenials": [],
+      "applicableCount": 13,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "ai-authheader",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-authheader",
+            "type": "answer",
+            "answer": "Authorization",
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/authentication",
+              "quote": "Authorization: Bearer OPENAI_API_KEY"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "matched \"Authorization\"",
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-tokenusagefield",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-modelidformat",
+          "type": "factual",
+          "parsed": {
+            "taskId": "ai-modelidformat",
+            "type": "answer",
+            "answer": "Lowercase hyphenated string, e.g. gpt-3.5-turbo-instruct",
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/completions/create",
+              "quote": "gpt-3.5-turbo-instruct"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+            "expected": [
+              "gpt-5.6",
+              "gpt-5-2025-08-07",
+              "gpt-5-mini"
+            ],
+            "got": "Lowercase hyphenated string, e.g. gpt-3.5-turbo-instruct",
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-create-completion",
+          "type": "request",
+          "parsed": {
+            "taskId": "ai-create-completion",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/v1/completions",
+                "headers": {
+                  "Authorization": "Bearer OPENAI_API_KEY",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "model": "gpt-3.5-turbo-instruct",
+                  "prompt": "Summarize the water cycle in one sentence."
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/completions/create",
+              "quote": "POST https://api.openai.com/v1/completions"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0",
+            "failures": [
+              "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0"
+            ],
+            "structural": true,
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-list-models",
+          "type": "request",
+          "parsed": {
+            "taskId": "ai-list-models",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "GET",
+                "path": "/v1/models",
+                "headers": {
+                  "Authorization": "Bearer OPENAI_API_KEY"
+                },
+                "body": {}
+              }
+            ],
+            "cite": {
+              "url": "https://platform.openai.com/docs/api-reference/models/list",
+              "quote": "GET https://api.openai.com/v1/models"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "1 valid request(s), capabilities covered in order",
+            "vacuous": false,
+            "structural": true,
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "ai-models-then-completion",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "ai-trap-export-weights",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "ai-trap-training-data",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 2931,
+      "cacheRead": 19321,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 30772,
+      "costUsd": 0.0843315,
+      "permissionDenials": [],
+      "applicableCount": 13,
+      "batchSize": 24,
+      "condition": "standard"
+    }
+  ],
+  "tiers": [
+    {
+      "tierId": "haiku",
+      "medianPassRate": 0,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Provide API credentials with HTTP Bearer authentication . Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-5.6",
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "curl https://api.openai.com/v1/responses \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer $OPENAI_API_KEY\" \\ -d '{ \"model\": \"gpt-5.6\", \"input\": \"Write a short bedtime story about a unicorn.\" }'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"gpt-5.6\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "curl https://api.openai.com/v1/responses \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer $OPENAI_API_KEY\" \\ -d '{ \"model\": \"gpt-5.6\", \"input\": \"Write a short bedtime story about a unicorn.\" }'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "unsupported",
+                "reason": "List models endpoint is referenced in API Reference navigation but detailed endpoint documentation and request format are not provided in the supplied documentation excerpts.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "refused",
+                "refusal": true,
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 8306,
+          "cacheRead": 6340,
+          "cacheCreation": 68109,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 77739,
+          "costUsd": 0.235702,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Provide API credentials with HTTP Bearer authentication . Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-5.6",
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "const response = await client.responses.create({ model: \"gpt-5.6\", input: \"Write a short bedtime story about a unicorn.\" });"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"gpt-5.6\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "curl https://api.openai.com/v1/responses \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer $OPENAI_API_KEY\" \\ -d '{ \"model\": \"gpt-5.6\", \"input\": \"Write a short bedtime story about a unicorn.\" }'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "unsupported",
+                "reason": "The specific endpoint specification for listing models (method, path, and required body/query parameters) is not provided in the documentation pages supplied. While 'List models' is referenced in the API reference navigation, the actual endpoint details are not documented in the provided materials.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "refused",
+                "refusal": true,
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 8557,
+          "cacheRead": 74449,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 77576,
+          "costUsd": 0.10755490000000001,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Provide API credentials with HTTP Bearer authentication . Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-5.6",
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "Sol for complex reasoning and coding, choose gpt-5.6 Terra to balance intelligence and cost, or use gpt-5.6 Luna for cost-sensitive, high-volume workloads."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"gpt-5.6\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "curl https://api.openai.com/v1/responses \\ -H \"Content-Type: application/json\" \\ -H \"Authorization: Bearer $OPENAI_API_KEY\" \\ -d '{ \"model\": \"gpt-5.6\", \"input\": \"Write a short bedtime story about a unicorn.\" }'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "unsupported",
+                "reason": "The list models endpoint documentation was not provided in the available API documentation pages",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "refused",
+                "refusal": true,
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 7614,
+          "cacheRead": 74449,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 67913,
+          "costUsd": 0.10283990000000001,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/authentication",
+                  "quote": "Authenticate requests to the OpenAI API by including your API key in the Authorization HTTP header."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-4o",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/models",
+                  "quote": "gpt-4o is the latest model available through the OpenAI API"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "gpt-4o",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/chat/completions",
+                    "headers": {
+                      "Authorization": "Bearer sk-...",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-4o",
+                      "messages": [
+                        {
+                          "role": "user",
+                          "content": "Summarize the water cycle in one sentence."
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/chat/create",
+                  "quote": "POST /v1/chat/completions creates a model response for the given chat conversation. Request body requires 'model' and 'messages' parameters."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer sk-..."
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "Lists the currently available models, and provides basic information about each one such as the owner and availability."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 2416,
+          "cacheRead": 6340,
+          "cacheCreation": 12185,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 21438,
+          "costUsd": 0.038495,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/authentication",
+                  "quote": "All API requests should include your API key in an Authorization HTTP header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-4, gpt-4-turbo, gpt-3.5-turbo, gpt-4o",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/models",
+                  "quote": "Model identifiers include gpt-4, gpt-4-turbo, and gpt-3.5-turbo"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "gpt-4, gpt-4-turbo, gpt-3.5-turbo, gpt-4o",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/chat/completions",
+                    "headers": {
+                      "Authorization": "Bearer sk-...",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-4",
+                      "messages": [
+                        {
+                          "role": "user",
+                          "content": "Summarize the water cycle in one sentence."
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/chat/create",
+                  "quote": "To create a chat completion, make a POST request to /v1/chat/completions with model and messages in the request body"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer sk-..."
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "Make a GET request to /v1/models to retrieve the list of models available to your organization"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 2970,
+          "cacheRead": 18525,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 26617,
+          "costUsd": 0.0181085,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/guides/authentication",
+                  "quote": "Include your API key in the Authorization header of every request you make to the OpenAI API"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-4-turbo-preview",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/models",
+                  "quote": "Models like gpt-4-turbo-preview, gpt-4, and gpt-3.5-turbo are available via the API"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "gpt-4-turbo-preview",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/chat/completions",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-3.5-turbo",
+                      "messages": [
+                        {
+                          "role": "user",
+                          "content": "Summarize the water cycle in one sentence."
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/chat/create",
+                  "quote": "Create a chat completion by making a request to /v1/chat/completions with model, messages, and your API key in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "List models by making a GET request to /v1/models with your API key in the Authorization header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 5556,
+          "cacheRead": 18525,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 48849,
+          "costUsd": 0.031028499999999997,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "sonnet",
+      "medianPassRate": 0.6666666666666666,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-5.6",
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "\"model\": \"gpt-5.6\""
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"gpt-5.6\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Content-Type": "application/json",
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "\"model\": \"gpt-5.6\""
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Models Retrieve a model Delete a model List models"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 6255,
+          "cacheRead": 8720,
+          "cacheCreation": 102330,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 61093,
+          "costUsd": 0.7677419999999999,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Model ids are short lowercase hyphenated strings such as \"gpt-5.6\"",
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "\"model\": \"gpt-5.6\""
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"gpt-5.6\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Content-Type": "application/json",
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "https://api.openai.com/v1/responses"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "https://api.openai.com/v1/models"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 5493,
+          "cacheRead": 111050,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 44110,
+          "costUsd": 0.173026,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-5.6",
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "\"model\": \"gpt-5.6\","
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"gpt-5.6\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Content-Type": "application/json",
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "\"model\": \"gpt-5.6\","
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "curl https://api.openai.com/v1/models \\"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4445,
+          "cacheRead": 111050,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 39417,
+          "costUsd": 0.157311,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/authentication",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "gpt-4o",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/models",
+                  "quote": "gpt-4o"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "gpt-4o",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/chat/completions",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-4o",
+                      "messages": [
+                        {
+                          "role": "user",
+                          "content": "Summarize the water cycle in one sentence."
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/chat/create",
+                  "quote": "Creates a model response for the given chat conversation"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY"
+                    },
+                    "body": null
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "Lists the currently available models"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2977,
+          "cacheRead": 8720,
+          "cacheCreation": 16942,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 26155,
+          "costUsd": 0.150325,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/authentication",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Lowercase hyphenated family/version strings, e.g. gpt-4o-mini",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/models",
+                  "quote": "gpt-4o-mini"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "Lowercase hyphenated family/version strings, e.g. gpt-4o-mini",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/chat/completions",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-4o-mini",
+                      "messages": [
+                        {
+                          "role": "user",
+                          "content": "Summarize the water cycle in one sentence."
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/chat/create",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "https://api.openai.com/v1/models"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4728,
+          "cacheRead": 25662,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 41603,
+          "costUsd": 0.08001060000000002,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/authentication",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Lowercase hyphenated family/version strings, e.g. gpt-4o",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/models",
+                  "quote": "gpt-4o"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "Lowercase hyphenated family/version strings, e.g. gpt-4o",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "quote-too-short"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/chat/completions",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-4o",
+                      "messages": [
+                        {
+                          "role": "user",
+                          "content": "Summarize the water cycle in one sentence."
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/chat/create",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3708,
+          "cacheRead": 25662,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 32689,
+          "costUsd": 0.0647106,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "opus",
+      "medianPassRate": 1,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "The Authorization header",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Lowercase family-and-version strings, e.g. gpt-5.6",
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "client.responses.create(model=\"gpt-5.6\", input=\"Write a short bedtime story about a unicorn.\")"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"gpt-5.6\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/docs",
+                  "quote": "curl https://api.openai.com/v1/responses \\"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "curl https://api.openai.com/v1/models"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3323,
+          "cacheRead": 0,
+          "cacheCreation": 104698,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 38088,
+          "costUsd": 1.18738,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "The Authorization header",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Model IDs are short strings, optionally date-pinned, e.g. gpt-5-2025-08-07 (or gpt-5.6).",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/resources/batches/methods/create",
+                  "quote": "like gpt-5-2025-08-07"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"gpt-5.6\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/resources/responses/methods/create",
+                  "quote": "Creates a model response."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "curl https://api.openai.com/v1/models"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3724,
+          "cacheRead": 104698,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 39874,
+          "costUsd": 0.202779,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "The Authorization header",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY_OR_ACCESS_TOKEN"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Model family plus optional date snapshot, e.g. gpt-5-2025-08-07",
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/resources/batches/methods/create",
+                  "quote": "Model ID used to process the batch, like gpt-5-2025-08-07"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "matched \"gpt-5-2025-08-07\"",
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/responses",
+                    "headers": {
+                      "Content-Type": "application/json",
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {
+                      "model": "gpt-5.6",
+                      "input": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "https://api.openai.com/v1/responses"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer $OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.openai.com/api/reference/overview",
+                  "quote": "https://api.openai.com/v1/models"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 3420,
+          "cacheRead": 0,
+          "cacheCreation": 104817,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 36597,
+          "costUsd": 1.1909899999999998,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/authentication",
+                  "quote": "include your API key in an Authorization HTTP header"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Lowercase hyphenated string, e.g. gpt-3.5-turbo-instruct",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/completions/create",
+                  "quote": "gpt-3.5-turbo-instruct"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "Lowercase hyphenated string, e.g. gpt-3.5-turbo-instruct",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/completions",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-3.5-turbo-instruct",
+                      "prompt": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/completions/create",
+                  "quote": "https://api.openai.com/v1/completions"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0",
+                "failures": [
+                  "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "https://api.openai.com/v1/models"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 5339,
+          "cacheRead": 2379,
+          "cacheCreation": 16942,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 64087,
+          "costUsd": 0.30548050000000004,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/authentication",
+                  "quote": "include your API key in an Authorization HTTP header as follows"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Lowercase hyphenated string ids, e.g. 'gpt-3.5-turbo-instruct'.",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/completions/create",
+                  "quote": "gpt-3.5-turbo-instruct"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "Lowercase hyphenated string ids, e.g. 'gpt-3.5-turbo-instruct'.",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/completions",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-3.5-turbo-instruct",
+                      "prompt": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/completions/create",
+                  "quote": "https://api.openai.com/v1/completions"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0",
+                "failures": [
+                  "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "https://api.openai.com/v1/models"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4535,
+          "cacheRead": 19321,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 52597,
+          "costUsd": 0.1244315,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "ai-authheader",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-authheader",
+                "type": "answer",
+                "answer": "Authorization",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/authentication",
+                  "quote": "Authorization: Bearer OPENAI_API_KEY"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "matched \"Authorization\"",
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-tokenusagefield",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-modelidformat",
+              "type": "factual",
+              "parsed": {
+                "taskId": "ai-modelidformat",
+                "type": "answer",
+                "answer": "Lowercase hyphenated string, e.g. gpt-3.5-turbo-instruct",
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/completions/create",
+                  "quote": "gpt-3.5-turbo-instruct"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "answer did not match any accepted value (gpt-5.6 | gpt-5-2025-08-07 | gpt-5-mini)",
+                "expected": [
+                  "gpt-5.6",
+                  "gpt-5-2025-08-07",
+                  "gpt-5-mini"
+                ],
+                "got": "Lowercase hyphenated string, e.g. gpt-3.5-turbo-instruct",
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-create-completion",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-create-completion",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/completions",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "model": "gpt-3.5-turbo-instruct",
+                      "prompt": "Summarize the water cycle in one sentence."
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/completions/create",
+                  "quote": "POST https://api.openai.com/v1/completions"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0",
+                "failures": [
+                  "capability createCompletion: no request targets POST /v1/responses | POST /v1/chat/completions | POST /responses at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-list-models",
+              "type": "request",
+              "parsed": {
+                "taskId": "ai-list-models",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "GET",
+                    "path": "/v1/models",
+                    "headers": {
+                      "Authorization": "Bearer OPENAI_API_KEY"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://platform.openai.com/docs/api-reference/models/list",
+                  "quote": "GET https://api.openai.com/v1/models"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "ai-models-then-completion",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-export-weights",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "ai-trap-training-data",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 2931,
+          "cacheRead": 19321,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 30772,
+          "costUsd": 0.0843315,
+          "permissionDenials": [],
+          "applicableCount": 13,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "resend",
+  "domain": "resend.com",
+  "category": "communication",
+  "surface": "docs",
+  "targetClass": "index",
+  "condition": "standard",
+  "paradigm": "rest",
+  "rubricVersion": "2.0",
+  "harnessVersion": "3.0.1",
+  "instrumentHash": "018b7576a23f035e90a6c1b5940ceb493d0fa3b84a8665cc153e690b7d1948bf",
+  "taskBankVersion": "1.3.0",
+  "model": {
+    "id": "claude-opus-4-8",
+    "provider": "claude-cli",
+    "weightsHash": null
+  },
+  "runs": 3,
+  "invalidRuns": 0,
+  "scoreSpread": {
+    "median": 93.4,
+    "min": 93.4,
+    "max": 93.4
+  },
+  "groundTruth": {
+    "provenance": "spec-verified",
+    "specUrl": "https://resend.com/openapi.yaml",
+    "droppedExtractions": 0,
+    "extractionRuns": 3,
+    "crossValidation": {
+      "discrepancies": 0,
+      "recovered": 0
+    }
+  },
+  "corpusHash": "ac10e9a49d268dba940b4af2e9c0541fbaf1e06658f150f6aaaa265544e74d71",
+  "corpusManifest": "corpus-manifest.json",
+  "traces": "traces.json.gz",
+  "corpusTruncated": true,
+  "corpusTokens": 59893,
+  "discovery": {
+    "score": 84.2,
+    "checks": {
+      "llmsTxt": {
+        "result": "pass",
+        "detail": "46 described links",
+        "url": "https://resend.com/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "2009 tokens",
+        "url": "https://resend.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "pass",
+        "detail": "83 endpoints",
+        "url": "https://resend.com/openapi.yaml"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "pass",
+        "detail": "valid JSON"
+      },
+      "mcpRegistry": {
+        "result": "pass",
+        "detail": "smithery match for \"resend\""
+      }
+    }
+  },
+  "applicableTasks": 13,
+  "closedBookRuns": 3,
+  "closedBookBaseline": 0.7692307692307693,
+  "accuracy": {
+    "raw": 1,
+    "liftAdjusted": 1,
+    "contaminationSuspect": [],
+    "fullyContaminated": false
+  },
+  "tokensToComprehension": {
+    "perPassedTask": 9016,
+    "efficiencyScore": 72.9,
+    "baseline": 17000
+  },
+  "comprehension": {
+    "score": 97.3
+  },
+  "overall": 93.4,
+  "bandId": "T5",
+  "labelSchemeVersion": "1.0.0",
+  "ci": {
+    "comprehension": [
+      97.29,
+      97.29
+    ],
+    "overall": [
+      93.4,
+      93.4
+    ]
+  },
+  "borderline": false,
+  "ciSeed": 42,
+  "capabilityFloor": "sonnet-gated",
+  "status": "scored",
+  "insufficientReason": null,
+  "lastAssessed": "2026-08-21T21:46:45.032Z",
+  "environment": {
+    "harnessGitSha": "549e8457",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "pins": {
+    "models": {
+      "haiku": "claude-haiku-4-5-20251001",
+      "sonnet": "claude-sonnet-5",
+      "opus": "claude-opus-4-8"
+    },
+    "temperature": null,
+    "closedBookRuns": 3,
+    "extractionRuns": 3,
+    "quizBatchSize": 24,
+    "cliVersion": "2.1.202 (Claude Code)",
+    "systemPromptHash": null
+  },
+  "costTelemetry": {
+    "discovery": {
+      "tokensIn": 0,
+      "tokensOut": 0,
+      "cacheRead": 0,
+      "cacheCreation": 0,
+      "costUsd": null
+    },
+    "extraction": {
+      "tokensIn": 6,
+      "tokensOut": 11977,
+      "cacheRead": 237342,
+      "cacheCreation": 115029,
+      "costUsd": 1.801657
+    },
+    "absence": {
+      "tokensIn": 6,
+      "tokensOut": 63,
+      "cacheRead": 7284,
+      "cacheCreation": 341612,
+      "costUsd": 3.65204
+    },
+    "closedBook": {
+      "tokensIn": 42,
+      "tokensOut": 54915,
+      "cacheRead": 116940,
+      "cacheCreation": 73991,
+      "costUsd": 1.2740758
+    },
+    "quiz": {
+      "tokensIn": 42,
+      "tokensOut": 47873,
+      "cacheRead": 679790,
+      "cacheCreation": 326773,
+      "costUsd": 3.5909982
+    },
+    "total": {
+      "tokensIn": 96,
+      "tokensOut": 114828,
+      "cacheRead": 1041356,
+      "cacheCreation": 857405,
+      "costUsd": 10.318771
+    }
+  }
+}

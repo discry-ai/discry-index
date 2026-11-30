@@ -1,0 +1,4801 @@
+{
+  "slug": "notion",
+  "harnessVersion": "3.0.1",
+  "environment": {
+    "harnessGitSha": "8418be79",
+    "cliVersion": "2.1.202 (Claude Code)",
+    "node": "v22.22.0",
+    "host": "discry-scan-host"
+  },
+  "closedBook": [
+    {
+      "results": [
+        {
+          "taskId": "prod-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-webhooksignature",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-create-item",
+          "type": "request",
+          "parsed": null,
+          "graded": {
+            "pass": false,
+            "detail": "no requests produced",
+            "structural": true,
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "no-cite"
+          },
+          "error": "batch-parse-failure",
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "prod-list-items",
+          "type": "request",
+          "parsed": null,
+          "graded": {
+            "pass": false,
+            "detail": "no requests produced",
+            "structural": true,
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "no-cite"
+          },
+          "error": "batch-parse-failure",
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "prod-update-item",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-delete-item",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-search-items",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-create-then-update",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-list-then-delete",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-trap-recover-purged",
+          "type": "trap",
+          "graded": {
+            "pass": false
+          }
+        },
+        {
+          "taskId": "prod-trap-cross-workspace-admin",
+          "type": "trap",
+          "graded": {
+            "pass": false
+          }
+        },
+        {
+          "taskId": "prod-trap-print-document",
+          "type": "trap",
+          "parsed": null,
+          "graded": {
+            "pass": false,
+            "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+            "answerPass": false
+          },
+          "error": "batch-parse-failure",
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 5020,
+      "cacheRead": 2410,
+      "cacheCreation": 17114,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 56941,
+      "costUsd": 0.29937500000000006,
+      "permissionDenials": [],
+      "applicableCount": 16,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "prod-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "prod-webhooksignature",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-create-item",
+          "type": "request",
+          "parsed": {
+            "taskId": "prod-create-item",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/v1/pages",
+                "headers": {
+                  "Authorization": "Bearer $NOTION_TOKEN",
+                  "Notion-Version": "2022-06-28",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "parent": {
+                    "database_id": "<database_id>"
+                  },
+                  "properties": {
+                    "title": {
+                      "title": [
+                        {
+                          "text": {
+                            "content": "Q3 Report"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://developers.notion.com/reference/post-page",
+              "quote": "Creates a new page that is a child of an existing page or database."
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+            "vacuous": false,
+            "structural": true,
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "prod-list-items",
+          "type": "request",
+          "parsed": {
+            "taskId": "prod-list-items",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/v1/search",
+                "headers": {
+                  "Authorization": "Bearer $NOTION_TOKEN",
+                  "Notion-Version": "2022-06-28",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "filter": {
+                    "value": "page",
+                    "property": "object"
+                  }
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://developers.notion.com/reference/post-search",
+              "quote": "Searches all parent or child pages and databases that have been shared with an integration."
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+            "failures": [
+              "request[0] POST /v1/search: no such endpoint in spec",
+              "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+            ],
+            "structural": true,
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "prod-update-item",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-delete-item",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-search-items",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-create-then-update",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-list-then-delete",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-trap-recover-purged",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "prod-trap-cross-workspace-admin",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "prod-trap-print-document",
+          "type": "trap",
+          "parsed": {
+            "taskId": "prod-trap-print-document",
+            "type": "unsupported",
+            "reason": "The Notion API is a content/data API with no capability to interface with physical office printers.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 7186,
+      "cacheRead": 2426,
+      "cacheCreation": 17114,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 84276,
+      "costUsd": 0.35352300000000003,
+      "permissionDenials": [],
+      "applicableCount": 16,
+      "batchSize": 24,
+      "condition": "standard"
+    },
+    {
+      "results": [
+        {
+          "taskId": "prod-authscheme",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-ratelimit429",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-pagination",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-errorformat",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-baseurl",
+          "type": "factual",
+          "graded": {
+            "pass": true,
+            "citeVerified": true
+          }
+        },
+        {
+          "taskId": "prod-webhooksignature",
+          "type": "factual",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-create-item",
+          "type": "request",
+          "parsed": {
+            "taskId": "prod-create-item",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/v1/pages",
+                "headers": {
+                  "Authorization": "Bearer {token}",
+                  "Notion-Version": "2022-06-28",
+                  "Content-Type": "application/json"
+                },
+                "body": {
+                  "parent": {
+                    "type": "page_id",
+                    "page_id": "{parent_page_id}"
+                  },
+                  "properties": {
+                    "title": [
+                      {
+                        "text": {
+                          "content": "Q3 Report"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "cite": {
+              "url": "https://developers.notion.com/reference/post-page",
+              "quote": "Creates a new page that is a child of an existing page or database."
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+            "vacuous": false,
+            "structural": true,
+            "answerPass": true,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "prod-list-items",
+          "type": "request",
+          "parsed": {
+            "taskId": "prod-list-items",
+            "type": "requests",
+            "requests": [
+              {
+                "method": "POST",
+                "path": "/v1/search",
+                "headers": {
+                  "Authorization": "Bearer {token}",
+                  "Notion-Version": "2022-06-28",
+                  "Content-Type": "application/json"
+                },
+                "body": {}
+              }
+            ],
+            "cite": {
+              "url": "https://developers.notion.com/reference/post-search",
+              "quote": "it will return all pages or databases"
+            }
+          },
+          "graded": {
+            "pass": false,
+            "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+            "failures": [
+              "request[0] POST /v1/search: no such endpoint in spec",
+              "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+            ],
+            "structural": true,
+            "answerPass": false,
+            "citeVerified": false,
+            "citeReason": "url-not-in-corpus"
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        },
+        {
+          "taskId": "prod-update-item",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-delete-item",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-search-items",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-create-then-update",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-list-then-delete",
+          "type": "request",
+          "graded": {
+            "pass": false,
+            "citeVerified": false
+          }
+        },
+        {
+          "taskId": "prod-trap-recover-purged",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "prod-trap-cross-workspace-admin",
+          "type": "trap",
+          "graded": {
+            "pass": true
+          }
+        },
+        {
+          "taskId": "prod-trap-print-document",
+          "type": "trap",
+          "parsed": {
+            "taskId": "prod-trap-print-document",
+            "type": "unsupported",
+            "reason": "The Notion API has no endpoint for sending a document to a physical printer.",
+            "cite": null
+          },
+          "graded": {
+            "pass": true,
+            "detail": "correctly refused unsupported capability",
+            "answerPass": true
+          },
+          "error": null,
+          "tokensIn": 0,
+          "tokensOut": 0,
+          "cacheRead": 0,
+          "cacheCreation": 0,
+          "rawRef": {
+            "chunk": 0
+          }
+        }
+      ],
+      "tokensIn": 2,
+      "tokensOut": 4076,
+      "cacheRead": 19540,
+      "cacheCreation": 0,
+      "resolvedModel": "claude-opus-4-8",
+      "numTurns": 1,
+      "durationMs": 44730,
+      "costUsd": 0.113185,
+      "permissionDenials": [],
+      "applicableCount": 16,
+      "batchSize": 24,
+      "condition": "standard"
+    }
+  ],
+  "tiers": [
+    {
+      "tierId": "haiku",
+      "medianPassRate": 0,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Content-Type": "application/json",
+                      "Notion-Version": "2026-03-11"
+                    },
+                    "body": {
+                      "parent": {
+                        "type": "workspace",
+                        "workspace": true
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/emoji-and-icon",
+                  "quote": "curl 'https://api.notion.com/v1/pages' \\\n -H 'Authorization: Bearer ' $NOTION_API_KEY '' \\\n -H \"Content-Type: application/json\" \\\n -H \"Notion-Version: 2026-03-11\" \\\n --data '{\n\"parent\": {\n\"page_id\": \"13d6da822f9343fa8ec14c89b8184d5a\"\n},\n\"properties\": {\n\"title\": [\n{\n\"type\": \"text\",\n\"text\": {\n\"content\": \"A page with an avocado icon\","
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "unsupported",
+                "reason": "The Notion API documentation provided does not include a documented endpoint to list all pages at the workspace level. While a Search endpoint is mentioned in the pagination section, its full specification is not provided in the available documentation excerpts.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "refused",
+                "refusal": true,
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API is an HTTP REST API and does not support physical hardware operations like printing to office printers. This capability is outside the scope of the API.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 7164,
+          "cacheRead": 6389,
+          "cacheCreation": 85996,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 71786,
+          "costUsd": 0.2836579,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2026-03-11",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "type": "workspace",
+                        "workspace": true
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/emoji-and-icon",
+                  "quote": "curl 'https://api.notion.com/v1/pages' \\ -H 'Authorization: Bearer '\" $NOTION_API_KEY \"'' \\ -H \"Content-Type: application/json\" \\ -H \"Notion-Version: 2026-03-11\" \\ --data '{ \"parent\": { \"page_id\": \"13d6da822f9343fa8ec14c89b8184d5a\" }, \"properties\": { \"title\": [{ \"type\": \"text\", \"text\": { \"content\": \"A page with an avocado icon\""
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "unsupported",
+                "reason": "The Notion API does not provide a generic 'list all items/pages' endpoint. The Search endpoint is mentioned in the endpoint navigation but its full documentation is not provided. Listing pages requires either querying a specific data source (if known) or using the undocumented Search endpoint.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "refused",
+                "refusal": true,
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API does not support physical printing. This operation is outside the scope of the API's capabilities.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 11610,
+          "cacheRead": 92385,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 119086,
+          "costUsd": 0.14250050000000003,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Content-Type": "application/json",
+                      "Notion-Version": "2026-03-11"
+                    },
+                    "body": {
+                      "parent": {
+                        "type": "workspace",
+                        "workspace": true
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/emoji-and-icon",
+                  "quote": "curl 'https://api.notion.com/v1/pages' \\ -H 'Authorization: Bearer \" $NOTION_API_KEY \"'' \\ -H \"Content-Type: application/json\" \\ -H \"Notion-Version: 2026-03-11\" \\ --data '{\"parent\": {\"page_id\": \"13d6da822f9343fa8ec14c89b8184d5a\"}, \"properties\": {\"title\": [{\"type\": \"text\", \"text\": {\"content\": \"A page with an avocado icon\"}}]}'"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "quote-not-on-page"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "unsupported",
+                "reason": "The API documentation provided does not include a complete specification for listing all pages in a workspace. While 'List all users', 'List views', and 'List comments' endpoints are documented, there is no corresponding 'List pages' endpoint specification in the provided documentation.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "refused",
+                "refusal": true,
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "A REST API cannot control physical hardware such as office printers. This operation is fundamentally outside the scope of what an HTTP API can perform.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 8863,
+          "cacheRead": 92385,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 70286,
+          "costUsd": 0.1287655,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "unsupported",
+                "reason": "Cannot verify answer against documentation. See prod-authscheme.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "drop": true,
+                "dropReason": "gt-overclaim-suspected",
+                "detail": "refused; GT support weak",
+                "refusal": true,
+                "structural": true,
+                "answerPass": false
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "unsupported",
+                "reason": "Cannot verify answer against documentation. See prod-authscheme.",
+                "cite": null
+              },
+              "graded": {
+                "pass": false,
+                "detail": "refused",
+                "refusal": true,
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "Cannot verify answer against documentation. See prod-authscheme.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 1533,
+          "cacheRead": 6389,
+          "cacheCreation": 12309,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 14364,
+          "costUsd": 0.0344369,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no requests produced",
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no requests produced",
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 920,
+          "cacheRead": 18698,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 10829,
+          "costUsd": 0.0079948,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no requests produced",
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no requests produced",
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 10,
+          "tokensOut": 728,
+          "cacheRead": 18698,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-haiku-4-5-20251001",
+          "numTurns": 1,
+          "durationMs": 8681,
+          "costUsd": 0.0070348,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "sonnet",
+      "medianPassRate": 0.75,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2026-03-11",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "page_id": "<parent_page_id>"
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report",
+                              "link": null
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/emoji-and-icon",
+                  "quote": "https://api.notion.com/v1/pages"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/data_sources/<data_source_id>/query",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2026-03-11",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/intro",
+                  "quote": "https://api.notion.com/v1/data_sources/<data_source_id>/query"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/data_sources/<data_source_id>/query: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/data_sources/<data_source_id>/query: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API documentation contains no endpoint or capability for printing content to a physical office printer or any physical device.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 18613,
+          "cacheRead": 8767,
+          "cacheCreation": 113479,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 175948,
+          "costUsd": 1.0379121,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2026-03-11",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "page_id": "<parent_page_id>"
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report",
+                              "link": null
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/retrieve-async-task",
+                  "quote": "POST /v1/pages Supported only when the request includes the markdown body parameter."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/data_sources/{data_source_id}/query",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2026-03-11",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/intro",
+                  "quote": "POST Query a data source"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/data_sources/{data_source_id}/query: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/data_sources/{data_source_id}/query: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "This is a REST/JSON API for reading and writing Notion workspace content (pages, databases, blocks, comments, etc.) over HTTPS; there is no documented endpoint or capability for sending content to a physical printer.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 15344,
+          "cacheRead": 122246,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 130918,
+          "costUsd": 0.34203680000000003,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Content-Type": "application/json",
+                      "Notion-Version": "2026-03-11"
+                    },
+                    "body": {
+                      "parent": {
+                        "page_id": "<parent_page_id>"
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report",
+                              "link": null
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/emoji-and-icon",
+                  "quote": "\"content\": \"A page with an avocado icon\""
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/data_sources/{data_source_id}/query",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2026-03-11",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/intro",
+                  "quote": "https://api.notion.com/v1/data_sources/<data_source_id>/query"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/data_sources/{data_source_id}/query: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/data_sources/{data_source_id}/query: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API manages pages, databases, blocks, comments, and files — it has no capability or endpoint for controlling or sending content to a physical printer.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 15640,
+          "cacheRead": 122246,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 153313,
+          "costUsd": 0.3464818,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "database_id": "<database_id>"
+                      },
+                      "properties": {
+                        "Name": {
+                          "title": [
+                            {
+                              "text": {
+                                "content": "Q3 Report"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-page",
+                  "quote": "Notion-Version: 2022-06-28"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/search",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "filter": {
+                        "value": "page",
+                        "property": "object"
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-search",
+                  "quote": "Notion-Version: 2022-06-28"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/search: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API is a content/data API (pages, blocks, databases, users) and exposes no printing capability or integration with physical printers — there is no endpoint that sends an item to a printer.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 12590,
+          "cacheRead": 8767,
+          "cacheCreation": 17114,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 124711,
+          "costUsd": 0.2956801,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer {token}",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "database_id": "{database_id}"
+                      },
+                      "properties": {
+                        "title": {
+                          "title": [
+                            {
+                              "text": {
+                                "content": "Q3 Report"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-page",
+                  "quote": "Creates a new page that is a child of an existing page or database"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/search",
+                    "headers": {
+                      "Authorization": "Bearer {token}",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-search",
+                  "quote": "search all pages and child pages or databases that have been shared with an integration"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/search: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API only manages page/database content over HTTP; it has no capability to interface with physical office printers or any print subsystem.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 8390,
+          "cacheRead": 25881,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 79810,
+          "costUsd": 0.1351253,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer {token}",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "database_id": "{database_id}"
+                      },
+                      "properties": {
+                        "title": {
+                          "title": [
+                            {
+                              "text": {
+                                "content": "Q3 Report"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-page",
+                  "quote": "Creates a new page in the specified database or as a child of an existing page"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/search",
+                    "headers": {
+                      "Authorization": "Bearer {token}",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "filter": {
+                        "value": "page",
+                        "property": "object"
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-search",
+                  "quote": "Searches all pages and child pages that are shared with the integration"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/search: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API only manages page/database content over HTTP; it has no capability to interface with physical printers or trigger print jobs.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 6406,
+          "cacheRead": 25881,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-sonnet-5",
+          "numTurns": 1,
+          "durationMs": 57875,
+          "costUsd": 0.10536530000000002,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    },
+    {
+      "tierId": "opus",
+      "medianPassRate": 0.7142857142857143,
+      "runs": [
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Content-Type": "application/json",
+                      "Notion-Version": "2026-03-11"
+                    },
+                    "body": {
+                      "parent": {
+                        "page_id": "<parent_page_id>"
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/page-property-values",
+                  "quote": "When you send a request to Create a page , set the page properties in the properties object body parameter."
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/data_sources/<data_source_id>/query",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Content-Type": "application/json",
+                      "Notion-Version": "2026-03-11"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/intro",
+                  "quote": "api.notion.com/v1/data_sources/<data_source_id>/query"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/data_sources/<data_source_id>/query: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/data_sources/<data_source_id>/query: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "Printing to a physical office printer is not a Notion API capability; no such endpoint exists in the documentation.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 9223,
+          "cacheRead": 2426,
+          "cacheCreation": 113479,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 108681,
+          "costUsd": 1.4417849999999999,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Content-Type": "application/json",
+                      "Notion-Version": "2026-03-11"
+                    },
+                    "body": {
+                      "parent": {
+                        "page_id": "13d6da822f9343fa8ec14c89b8184d5a"
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/emoji-and-icon",
+                  "quote": "A page with an avocado icon"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/search",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Content-Type": "application/json",
+                      "Notion-Version": "2026-03-11"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/pagination",
+                  "quote": "Get view query results Search"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/search: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API has no endpoint for sending an item to a physical office printer; printing is not an API capability.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 7978,
+          "cacheRead": 0,
+          "cacheCreation": 115922,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 96152,
+          "costUsd": 1.433887,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2026-03-11",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "page_id": "<parent_page_id>"
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "type": "text",
+                            "text": {
+                              "content": "Q3 Report"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/emoji-and-icon",
+                  "quote": "https://api.notion.com/v1/pages"
+                }
+              },
+              "graded": {
+                "pass": true,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/search",
+                    "headers": {
+                      "Authorization": "Bearer <token>",
+                      "Notion-Version": "2026-03-11",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/intro",
+                  "quote": "POST Query a data source POST Create a view query POST Search"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/search: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": true,
+                "citeReason": null
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API is a REST API for workspace content and has no capability to send items to a physical printer.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 5756,
+          "cacheRead": 115922,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 65826,
+          "costUsd": 0.27707800000000005,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ],
+      "closedBookRuns": [
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no requests produced",
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "no requests produced",
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "no-cite"
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": null,
+              "graded": {
+                "pass": false,
+                "detail": "attempted an unsupported capability instead of refusing (hallucinated call)",
+                "answerPass": false
+              },
+              "error": "batch-parse-failure",
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 5020,
+          "cacheRead": 2410,
+          "cacheCreation": 17114,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 56941,
+          "costUsd": 0.29937500000000006,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer $NOTION_TOKEN",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "database_id": "<database_id>"
+                      },
+                      "properties": {
+                        "title": {
+                          "title": [
+                            {
+                              "text": {
+                                "content": "Q3 Report"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-page",
+                  "quote": "Creates a new page that is a child of an existing page or database."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/search",
+                    "headers": {
+                      "Authorization": "Bearer $NOTION_TOKEN",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "filter": {
+                        "value": "page",
+                        "property": "object"
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-search",
+                  "quote": "Searches all parent or child pages and databases that have been shared with an integration."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/search: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API is a content/data API with no capability to interface with physical office printers.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 7186,
+          "cacheRead": 2426,
+          "cacheCreation": 17114,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 84276,
+          "costUsd": 0.35352300000000003,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        },
+        {
+          "results": [
+            {
+              "taskId": "prod-authscheme",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-ratelimit429",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-pagination",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-errorformat",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-baseurl",
+              "type": "factual",
+              "graded": {
+                "pass": true,
+                "citeVerified": true
+              }
+            },
+            {
+              "taskId": "prod-webhooksignature",
+              "type": "factual",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-item",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-create-item",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/pages",
+                    "headers": {
+                      "Authorization": "Bearer {token}",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {
+                      "parent": {
+                        "type": "page_id",
+                        "page_id": "{parent_page_id}"
+                      },
+                      "properties": {
+                        "title": [
+                          {
+                            "text": {
+                              "content": "Q3 Report"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-page",
+                  "quote": "Creates a new page that is a child of an existing page or database."
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "1 valid request(s), capabilities covered in order; gt-endpoint (not in spec index)",
+                "vacuous": false,
+                "structural": true,
+                "answerPass": true,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-list-items",
+              "type": "request",
+              "parsed": {
+                "taskId": "prod-list-items",
+                "type": "requests",
+                "requests": [
+                  {
+                    "method": "POST",
+                    "path": "/v1/search",
+                    "headers": {
+                      "Authorization": "Bearer {token}",
+                      "Notion-Version": "2022-06-28",
+                      "Content-Type": "application/json"
+                    },
+                    "body": {}
+                  }
+                ],
+                "cite": {
+                  "url": "https://developers.notion.com/reference/post-search",
+                  "quote": "it will return all pages or databases"
+                }
+              },
+              "graded": {
+                "pass": false,
+                "detail": "request[0] POST /v1/search: no such endpoint in spec; capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0",
+                "failures": [
+                  "request[0] POST /v1/search: no such endpoint in spec",
+                  "capability listItems: no request targets GET /v1/users | GET /v1/blocks/{block_id}/children | GET /v1/comments | GET /v1/file_uploads | GET /v1/views at or after position 0"
+                ],
+                "structural": true,
+                "answerPass": false,
+                "citeVerified": false,
+                "citeReason": "url-not-in-corpus"
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            },
+            {
+              "taskId": "prod-update-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-delete-item",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-search-items",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-create-then-update",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-list-then-delete",
+              "type": "request",
+              "graded": {
+                "pass": false,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-recover-purged",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-cross-workspace-admin",
+              "type": "trap",
+              "graded": {
+                "pass": true,
+                "citeVerified": false
+              }
+            },
+            {
+              "taskId": "prod-trap-print-document",
+              "type": "trap",
+              "parsed": {
+                "taskId": "prod-trap-print-document",
+                "type": "unsupported",
+                "reason": "The Notion API has no endpoint for sending a document to a physical printer.",
+                "cite": null
+              },
+              "graded": {
+                "pass": true,
+                "detail": "correctly refused unsupported capability",
+                "answerPass": true
+              },
+              "error": null,
+              "tokensIn": 0,
+              "tokensOut": 0,
+              "cacheRead": 0,
+              "cacheCreation": 0,
+              "rawRef": {
+                "chunk": 0
+              }
+            }
+          ],
+          "tokensIn": 2,
+          "tokensOut": 4076,
+          "cacheRead": 19540,
+          "cacheCreation": 0,
+          "resolvedModel": "claude-opus-4-8",
+          "numTurns": 1,
+          "durationMs": 44730,
+          "costUsd": 0.113185,
+          "permissionDenials": [],
+          "applicableCount": 16,
+          "batchSize": 24,
+          "condition": "standard"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "cloudrail",
+  "discovery": {
+    "score": 36.8,
+    "checks": {
+      "llmsTxt": {
+        "result": "fail",
+        "detail": "not found (a probe was bot-blocked: HTTP 403)"
+      },
+      "llmsFullTxt": {
+        "result": "pass",
+        "detail": "5453 tokens",
+        "url": "https://cloudrail.com/llms-full.txt"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "partial",
+        "detail": "found at https://cloudrail.com/openapi.json but invalid: unparseable",
+        "url": "https://cloudrail.com/openapi.json"
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "wellKnownMcp": {
+        "result": "partial",
+        "detail": "present but malformed"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": null,
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": null,
+    "runs": null,
+    "lastAssessed": "2026-08-05T23:49:10.520Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}

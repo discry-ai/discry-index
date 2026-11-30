@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://discry.ai/schemas/scan-report-0.1.json",
+  "title": "Discry ScanReport",
+  "description": "The shared scanner→fix-generator contract (spec 2026-07-06 §3). Derived mechanically from the four v2 scan artifacts (score.json, traces.json, ground-truth.json, corpus-manifest.json) by derive-scan-report.mjs. Cross-field rules that JSON Schema cannot express (traceability, null-safety, pre-lock grade suppression) live in validate.mjs and CONTRACT.md.",
+  "type": "object",
+  "required": ["contractVersion", "meta", "score", "signals", "fixables", "verification"],
+  "additionalProperties": false,
+  "properties": {
+    "contractVersion": { "const": "0.1" },
+    "meta": {
+      "type": "object",
+      "required": ["slug", "domain", "category", "harnessVersion", "rubricVersion", "taskBankVersion", "corpusHash", "environment", "profile", "scannedAt", "scanId", "status", "insufficientReason", "preLock"],
+      "additionalProperties": false,
+      "properties": {
+        "slug": { "type": "string", "minLength": 1 },
+        "domain": { "type": "string", "minLength": 1 },
+        "category": { "type": "string", "minLength": 1 },
+        "harnessVersion": { "type": "string" },
+        "rubricVersion": { "type": "string" },
+        "taskBankVersion": { "type": "string" },
+        "corpusHash": { "type": ["string", "null"] },
+        "environment": { "enum": ["cli", "api"] },
+        "profile": { "enum": ["product", "index"] },
+        "scannedAt": { "type": "string", "format": "date-time" },
+        "scanId": { "type": "string", "minLength": 1 },
+        "status": { "enum": ["scored", "insufficient-coverage"] },
+        "insufficientReason": {
+          "enum": [null, "corpus-starved", "below-min-applicable-tasks", "no-applicable-tasks", "fully-contaminated", "no-reference-runs", "insufficient"]
+        },
+        "preLock": {
+          "type": "boolean",
+          "description": "True when harnessVersion is a -dev build or grade bands are unlocked (pre Task 16). Product layers MUST NOT render grades while true."
+        }
+      }
+    },
+    "score": {
+      "type": "object",
+      "required": ["overall", "grade", "discovery", "comprehension", "capabilityFloor", "closedBookBaseline", "liftAdjusted", "errorBars"],
+      "additionalProperties": false,
+      "properties": {
+        "overall": { "type": ["number", "null"] },
+        "grade": { "type": ["string", "null"] },
+        "discovery": { "type": ["number", "null"] },
+        "comprehension": { "type": ["number", "null"] },
+        "capabilityFloor": { "type": ["string", "null"] },
+        "closedBookBaseline": { "type": ["number", "null"] },
+        "liftAdjusted": { "type": ["number", "null"] },
+        "errorBars": {
+          "type": ["object", "null"],
+          "description": "Inherited from the published Index sample; never invented per-scan.",
+          "required": ["source", "harnessVersion"],
+          "properties": {
+            "source": { "const": "index-sample" },
+            "harnessVersion": { "type": "string" }
+          }
+        }
+      }
+    },
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["signalId", "source", "refs"],
+        "additionalProperties": false,
+        "properties": {
+          "signalId": { "type": "string", "pattern": "^[a-z][a-zA-Z0-9.\\-_]+$" },
+          "source": {
+            "enum": ["discovery-check", "factual-fail", "request-fail", "request-inapplicable", "trap-fabrication", "corpus-flag", "extraction-drop", "contamination-flag", "scan-gate"]
+          },
+          "refs": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "checkId": { "type": "string" },
+              "taskId": { "type": "string" },
+              "factKey": { "type": "string" },
+              "capability": { "type": "string" },
+              "url": { "type": "string" }
+            }
+          },
+          "result": { "enum": ["fail", "partial"] },
+          "evidence": { "type": ["string", "object"] },
+          "meaning": { "type": "string" },
+          "weight": { "enum": ["high", "medium", "low"] }
+        }
+      }
+    },
+    "fixables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["fixId", "artifactType", "signalIds", "title", "expectedEffect", "generatable", "placeholders"],
+        "additionalProperties": false,
+        "properties": {
+          "fixId": { "type": "string", "pattern": "^fix\\.[a-z][a-zA-Z0-9.\\-_]+$" },
+          "artifactType": {
+            "enum": ["llms-txt", "agents-md", "reference-section", "docs-patch", "openapi-stub", "mcp-manifest", "crawlability"]
+          },
+          "signalIds": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "expectedEffect": {
+            "type": "object",
+            "required": ["checkIds", "taskIds"],
+            "additionalProperties": false,
+            "properties": {
+              "checkIds": { "type": "array", "items": { "type": "string" } },
+              "taskIds": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "generatable": { "type": "boolean" },
+          "placeholders": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "required": ["baselineScanId", "flips"],
+      "additionalProperties": false,
+      "properties": {
+        "baselineScanId": { "type": ["string", "null"] },
+        "flips": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "required": ["fixId", "outcome"],
+            "properties": {
+              "fixId": { "type": "string" },
+              "outcome": { "enum": ["verified", "not-yet", "regressed"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

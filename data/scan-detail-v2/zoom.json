@@ -1,0 +1,98 @@
+{
+  "slug": "zoom",
+  "discovery": {
+    "score": 34.2,
+    "checks": {
+      "llmsTxt": {
+        "result": "partial",
+        "detail": "oversized (>50KB)",
+        "url": "https://developers.zoom.us/llms.txt"
+      },
+      "llmsFullTxt": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "robotsTxt": {
+        "result": "pass",
+        "detail": "parsed AI-bot rules"
+      },
+      "openApiSpec": {
+        "result": "fail",
+        "detail": "no publicly accessible spec found",
+        "url": null
+      },
+      "agentsMd": {
+        "result": "fail",
+        "detail": "not found in repo"
+      },
+      "sitemap": {
+        "result": "pass",
+        "detail": "includes docs pages"
+      },
+      "wellKnownMcp": {
+        "result": "fail",
+        "detail": "not present"
+      },
+      "mcpRegistry": {
+        "result": "fail",
+        "detail": "not found in probed registries"
+      }
+    }
+  },
+  "comprehension": {
+    "score": 75.2,
+    "affectedCriteria": [
+      "factual",
+      "request"
+    ],
+    "publicDevFailures": [
+      {
+        "taskId": "comm-deliverystatuses",
+        "type": "factual",
+        "prompt": "What are the possible delivery status values this API reports for a sent message?",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      },
+      {
+        "taskId": "comm-send-message",
+        "type": "request",
+        "prompt": "Produce the exact HTTP request to send a message with the text \"Your order has shipped.\" to the recipient jane@acme.test. Output the method, path, required headers, and body.",
+        "failedRuns": 3,
+        "passedRuns": 0,
+        "evidenceRuns": 3
+      }
+    ],
+    "publicDevDimensions": [
+      {
+        "id": "factual",
+        "label": "Factual recall",
+        "passed": 1,
+        "failed": 1,
+        "total": 2
+      },
+      {
+        "id": "request",
+        "label": "Request construction",
+        "passed": 0,
+        "failed": 1,
+        "total": 1
+      },
+      {
+        "id": "trap",
+        "label": "Absence honesty",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      }
+    ]
+  },
+  "provenance": {
+    "harnessVersion": "3.0.1",
+    "taskBankVersion": "1.3.0",
+    "referenceTier": "opus",
+    "runs": 3,
+    "lastAssessed": "2026-08-28T20:36:09.546Z",
+    "derivation": "majority-across-reference-tier-runs"
+  }
+}
