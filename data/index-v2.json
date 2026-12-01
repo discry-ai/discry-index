@@ -1127,7 +1127,7 @@
     "versionStory": {
       "policy": "single-version-launch-full-2.5-rescan",
       "harnessVersions": {
-        "3.0.0": 451
+        "3.0.1": 451
       },
       "taskBankVersions": {
         "1.3.0": 451
