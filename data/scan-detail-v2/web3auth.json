@@ -1,7 +1,7 @@
 {
   "slug": "web3auth",
   "discovery": {
-    "score": 60.5,
+    "score": 55.3,
     "checks": {
       "llmsTxt": {
         "result": "partial",
@@ -10,7 +10,7 @@
       },
       "llmsFullTxt": {
         "result": "pass",
-        "detail": "260 tokens",
+        "detail": "252 tokens",
         "url": "https://web3auth.io/llms-full.txt"
       },
       "robotsTxt": {
@@ -35,13 +35,13 @@
         "detail": "present but malformed"
       },
       "mcpRegistry": {
-        "result": "pass",
-        "detail": "smithery match for \"web3auth\""
+        "result": "fail",
+        "detail": "not found in probed registries"
       }
     }
   },
   "comprehension": {
-    "score": 32,
+    "score": 0,
     "affectedCriteria": [
       "factual"
     ],
@@ -85,7 +85,7 @@
     "taskBankVersion": "1.3.0",
     "referenceTier": "opus",
     "runs": 3,
-    "lastAssessed": "2026-08-28T18:24:37.133Z",
+    "lastAssessed": "2026-12-03T18:01:48.914Z",
     "derivation": "majority-across-reference-tier-runs"
   }
 }

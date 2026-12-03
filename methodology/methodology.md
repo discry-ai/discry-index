@@ -8,7 +8,7 @@ Canonical: https://index.discry.ai/methodology · Markdown mirror: https://index
 
 AI agents are becoming a primary consumer of APIs. When a developer asks an agent to build something, the agent reads public documentation, works out which API it can operate, and quietly picks one. There is no sales call and no evaluation spreadsheet. There is just your documentation, read by a model, in seconds.
 
-The Discry Score measures how ready your API is for that moment. It looks only at your public documentation: the pages, specs, and entry-point files an agent actually fetches. What an agent can find and understand there is what decides whether it chooses you.
+The Discry Score measures how ready your API is for that moment. It looks only at your public documentation: the pages, specs, and entry-point files an agent actually fetches. What an agent can discover and understand there is what decides whether it chooses you.
 
 There are two ways to lose that moment, and they happen in order. The first is that the agent never finds a usable version of your docs at all. There may be no machine-readable entry point, or the pages may render as empty for anything that is not a browser. A surprising share of APIs lose right here, before the quality of their documentation is ever tested.
 
@@ -64,14 +64,14 @@ Grading is mechanical and grounded. A comprehension task passes only when two th
 Unlike docs platforms and checklist scanners, Discry independently tests real models against your public documentation and benchmarks the results across APIs. Holding that position means being clear about where the measurement stops:
 
 - **THE COMPETITIVE BOUNDARY: Discoverability, not usability** Discry measures whether agents can discover and understand your API, because that is what determines whether they choose it. We do not write or host documentation, and we grade every docs stack the same way, whether it is platform-hosted or hand-rolled. Usability matters, but it sits downstream and is not ours to claim. Staying out of the docs business is what keeps the grade neutral.
-- **THE MEASUREMENT BOUNDARY: Public-surface readiness, not runtime API quality** The score grades what an agent can find and understand on your public documentation surface, before anything executes. We do not test authentication, successful calls, reliability, SDK behavior, or end-to-end task completion. No Discry product tests execution, and nothing outside the canonical docs-surface path can reach the published Index. That separation is enforced in code, not by policy, by two independent guards.
+- **THE MEASUREMENT BOUNDARY: Public-surface readiness, not runtime API quality** The score grades what an agent can discover and understand on your public documentation surface, before anything executes. We do not test authentication, successful calls, reliability, SDK behavior, or end-to-end task completion. No Discry product tests execution, and nothing outside the canonical docs-surface path can reach the published Index. That separation is enforced in code, not by policy, by two independent guards.
 
 ## See the results
 
 The methodology is one page. The data is the product. Explore it wherever you work:
 
 - [The Discry Index](https://index.discry.ai/index): every scored API, ranked, with per-profile receipts
-- [Scan your API free](https://index.discry.ai/scan): probe your own discovery signals in seconds
+- [Discry your API](https://index.discry.ai/scan): probe your own discovery signals in seconds
 - [Machine-readable](https://index.discry.ai/api/index.json): the full index as JSON (CSV at /api/index.csv, this page at /methodology.md)
 
 # The instrument in depth
@@ -131,7 +131,7 @@ The shipped instrument gets the same trace-level audit, at a wider sample, befor
 
 ## Think your grade is wrong?
 
-The appeals path is a rescan, not an argument. Request an on-demand rescan of your API and the published profile updates from the fresh artifact. On-demand rescans land with the Index launch. Until then, start from the free scan. [Scan your API free](https://index.discry.ai/scan)
+The appeals path is a rescan, not an argument. Request an on-demand rescan of your API and the published profile updates from the fresh artifact. On-demand rescans land with the Index launch. Until then, start from the free scan. [Discry your API](https://index.discry.ai/scan)
 
 ## What is published, and what is held out
 

@@ -1,24 +1,26 @@
 {
   "slug": "avalara",
   "discovery": {
-    "score": 21.1,
+    "score": 50,
     "checks": {
       "llmsTxt": {
-        "result": "fail",
-        "detail": "not present"
+        "result": "pass",
+        "detail": "89 described links",
+        "url": "https://developer.avalara.com/llms.txt"
       },
       "llmsFullTxt": {
-        "result": "fail",
-        "detail": "not present"
+        "result": "pass",
+        "detail": "4730 tokens",
+        "url": "https://developer.avalara.com/llms-full.txt"
       },
       "robotsTxt": {
         "result": "pass",
         "detail": "parsed AI-bot rules"
       },
       "openApiSpec": {
-        "result": "fail",
-        "detail": "no publicly accessible spec found",
-        "url": null
+        "result": "partial",
+        "detail": "found at https://developer.avalara.com/api-reference/avatax/rest/v2/openapi.json but invalid: unparseable",
+        "url": "https://developer.avalara.com/api-reference/avatax/rest/v2/openapi.json"
       },
       "agentsMd": {
         "result": "fail",
@@ -33,13 +35,13 @@
         "detail": "not present"
       },
       "mcpRegistry": {
-        "result": "pass",
-        "detail": "smithery match for \"avalara\""
+        "result": "fail",
+        "detail": "not found in probed registries"
       }
     }
   },
   "comprehension": {
-    "score": 32.3,
+    "score": 32.1,
     "affectedCriteria": [
       "factual"
     ],
@@ -75,7 +77,7 @@
     "taskBankVersion": "1.3.0",
     "referenceTier": "opus",
     "runs": 3,
-    "lastAssessed": "2026-09-03T06:21:11.741Z",
+    "lastAssessed": "2026-12-03T18:16:29.951Z",
     "derivation": "majority-across-reference-tier-runs"
   }
 }

@@ -1,24 +1,26 @@
 {
   "slug": "basicmachines",
   "discovery": {
-    "score": 0,
+    "score": 47.4,
     "checks": {
       "llmsTxt": {
-        "result": "fail",
-        "detail": "not present"
+        "result": "pass",
+        "detail": "91 described links",
+        "url": "https://docs.basicmemory.com/llms.txt"
       },
       "llmsFullTxt": {
-        "result": "fail",
-        "detail": "not present"
+        "result": "pass",
+        "detail": "241458 tokens",
+        "url": "https://docs.basicmemory.com/llms-full.txt"
       },
       "robotsTxt": {
         "result": "fail",
         "detail": "no robots.txt"
       },
       "openApiSpec": {
-        "result": "fail",
-        "detail": "no publicly accessible spec found",
-        "url": null
+        "result": "pass",
+        "detail": "11 endpoints",
+        "url": "https://docs.basicmemory.com/openapi.json"
       },
       "agentsMd": {
         "result": "fail",
@@ -39,7 +41,7 @@
     }
   },
   "comprehension": {
-    "score": 34.1,
+    "score": 0,
     "affectedCriteria": [
       "factual"
     ],
@@ -83,7 +85,7 @@
     "taskBankVersion": "1.3.0",
     "referenceTier": "opus",
     "runs": 3,
-    "lastAssessed": "2026-08-04T20:36:36.403Z",
+    "lastAssessed": "2026-12-03T18:02:17.911Z",
     "derivation": "majority-across-reference-tier-runs"
   }
 }

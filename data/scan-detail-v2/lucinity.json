@@ -44,7 +44,7 @@
     "taskBankVersion": "1.3.0",
     "referenceTier": null,
     "runs": null,
-    "lastAssessed": "2026-09-22T18:33:26.498Z",
+    "lastAssessed": "2026-12-03T18:00:53.121Z",
     "derivation": "majority-across-reference-tier-runs"
   }
 }

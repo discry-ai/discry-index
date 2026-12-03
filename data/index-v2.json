@@ -1,6 +1,6 @@
 {
   "indexContractVersion": "2.3.0",
-  "generatedAt": "2026-09-30T15:40:17.481Z",
+  "generatedAt": "2026-12-03T18:38:15.783Z",
   "labelScheme": {
     "labelSchemeVersion": "1.0.0",
     "provisional": false,
@@ -59,18 +59,18 @@
   },
   "corpus": {
     "counts": {
-      "total": 451,
-      "scored": 387,
+      "total": 447,
+      "scored": 376,
       "insufficientCoverage": 0,
-      "docsUnreachable": 52,
-      "blocked": 12
+      "docsUnreachable": 58,
+      "blocked": 13
     },
     "bandOccupancy": {
       "T5": 23,
       "T4": 89,
-      "T3": 131,
-      "T2": 98,
-      "T1": 46
+      "T3": 134,
+      "T2": 96,
+      "T1": 34
     },
     "rosters": {
       "byStatus": {
@@ -187,6 +187,7 @@
           "cloudflare",
           "umbraco",
           "tealium",
+          "capsulecrm",
           "datanomik",
           "fusionauth",
           "activepieces",
@@ -271,7 +272,9 @@
           "datocms",
           "copper",
           "taxjar",
+          "fal",
           "prismic",
+          "gorgias",
           "planetscale",
           "ahrefs",
           "keycloak",
@@ -326,6 +329,7 @@
           "dreamfactory",
           "pipedrive",
           "getunblocked",
+          "streak",
           "adyen",
           "discord",
           "bitbucket",
@@ -367,9 +371,8 @@
           "hygraph",
           "swell",
           "gravitee",
-          "lucinity",
-          "metricool",
           "codecov",
+          "apptivo",
           "vonage",
           "wrike",
           "instagram",
@@ -391,10 +394,10 @@
           "appwrite",
           "temporal",
           "reddit",
+          "metricool",
           "vultr",
           "konghq",
           "shipstation",
-          "streak",
           "kinde",
           "clickup",
           "harness",
@@ -408,32 +411,29 @@
           "kentico",
           "apigee",
           "ovhcloud",
-          "icconsult",
           "braintree",
           "predictleads",
           "snowflake",
           "nutshell",
-          "web3auth",
           "lula",
           "egnyte",
           "cloudinary",
           "octopus",
           "lottiefiles",
           "redhat",
+          "trello",
           "emnify",
           "newrelic",
-          "cashflowfrog",
           "senzing",
           "thoughtspot",
+          "avalara",
           "clidey",
           "airship",
           "vtiger",
-          "trello",
           "nimbleway",
           "payabli",
           "apimatic",
           "anchore",
-          "gorgias",
           "xero",
           "escape",
           "edera",
@@ -441,25 +441,14 @@
           "alphavantage",
           "opsera",
           "webdriver",
-          "voicemod",
           "hashicorp",
           "formester",
-          "basecamp",
-          "clootrack",
           "clay",
           "curity",
           "salt",
           "craftcms",
           "cypress",
-          "capsulecrm",
-          "avalara",
-          "apptivo",
           "sugarcrm",
-          "insightly",
-          "revolut",
-          "fal",
-          "livemylegend",
-          "basicmachines",
           "supertokens",
           "axelar"
         ],
@@ -473,6 +462,8 @@
           "apacta",
           "apillon",
           "apis",
+          "basecamp",
+          "basicmachines",
           "blueskyhq",
           "builderio",
           "cisco",
@@ -496,9 +487,11 @@
           "google-workspace",
           "hetzner",
           "honeycomb",
+          "insightly",
           "linode",
           "logto",
           "looker",
+          "lucinity",
           "matomo",
           "mercadolibre",
           "microsoft-azure",
@@ -513,6 +506,8 @@
           "stream",
           "unit",
           "vitrine3d",
+          "voicemod",
+          "web3auth",
           "wecashup",
           "whatsapp-cloud",
           "xai",
@@ -528,6 +523,7 @@
           "equinix",
           "instacart",
           "pexels",
+          "revolut",
           "segment",
           "shutterstock",
           "splunk"
@@ -572,21 +568,20 @@
           "llamaindex",
           "langchain",
           "voyageai",
+          "fal",
           "retrain",
           "huggingface",
           "serpapi",
           "pipeboard",
           "modal",
-          "voicemod",
-          "fal",
-          "livemylegend",
-          "basicmachines",
           "aiception",
+          "basicmachines",
           "emblem",
           "google-gemini",
           "openrouter",
           "runpod",
           "stabilityai",
+          "voicemod",
           "xai"
         ],
         "communication": [
@@ -662,8 +657,8 @@
           "braintree",
           "payabli",
           "xero",
-          "revolut",
           "easebuzz",
+          "revolut",
           "unit",
           "wecashup"
         ],
@@ -693,13 +688,12 @@
           "frontegg",
           "cerbos",
           "kinde",
-          "icconsult",
-          "web3auth",
           "curity",
           "supertokens",
           "firebase-auth",
           "logto",
-          "permitio"
+          "permitio",
+          "web3auth"
         ],
         "devtools": [
           "circleci",
@@ -782,8 +776,8 @@
           "egnyte",
           "trello",
           "formester",
-          "basecamp",
           "apacta",
+          "basecamp",
           "coda",
           "doist",
           "getclockwise",
@@ -891,19 +885,17 @@
           "rudderstack",
           "amplitude",
           "plausible",
-          "lucinity",
           "metricool",
           "predictleads",
-          "cashflowfrog",
           "thoughtspot",
           "alphavantage",
-          "clootrack",
           "aletaindex",
           "blueskyhq",
           "dbt-cloud",
           "gamescorekeeper",
           "google-analytics",
           "looker",
+          "lucinity",
           "matomo",
           "qualtrics",
           "segment"
@@ -949,31 +941,31 @@
           "kustomer",
           "bitrix24",
           "close",
+          "capsulecrm",
           "folk",
           "hubspot",
           "copper",
+          "gorgias",
           "front",
           "incwo",
           "pipedrive",
+          "streak",
           "intercom",
           "freshsales",
           "freshworks",
           "pipelinedeals",
           "keap",
+          "apptivo",
           "activecampaign",
-          "streak",
           "nutshell",
           "vtiger",
-          "gorgias",
           "salesforce",
           "clay",
-          "capsulecrm",
-          "apptivo",
           "sugarcrm",
-          "insightly",
           "agilecrm",
           "crossbeam",
           "dynamics365",
+          "insightly",
           "zoho-crm"
         ],
         "commerce": [
@@ -1010,15 +1002,15 @@
       }
     },
     "medians": {
-      "overall": 67.9,
+      "overall": 68.7,
       "discovery": 47.4,
-      "comprehension": 75.7,
+      "comprehension": 77.55,
       "byCategory": {
         "ai": {
-          "scoredCount": 46,
-          "overall": 78.05,
-          "discovery": 61.85,
-          "comprehension": 86.85
+          "scoredCount": 43,
+          "overall": 79.3,
+          "discovery": 65.8,
+          "comprehension": 87.1
         },
         "communication": {
           "scoredCount": 34,
@@ -1027,14 +1019,14 @@
           "comprehension": 82.9
         },
         "payments": {
-          "scoredCount": 34,
-          "overall": 68.95,
+          "scoredCount": 33,
+          "overall": 69.2,
           "discovery": 42.1,
-          "comprehension": 81.25
+          "comprehension": 82
         },
         "auth": {
-          "scoredCount": 29,
-          "overall": 66.3,
+          "scoredCount": 27,
+          "overall": 66.6,
           "discovery": 47.4,
           "comprehension": 77.7
         },
@@ -1045,10 +1037,10 @@
           "comprehension": 65.3
         },
         "productivity": {
-          "scoredCount": 30,
-          "overall": 70.75,
+          "scoredCount": 29,
+          "overall": 71.2,
           "discovery": 47.4,
-          "comprehension": 77.9
+          "comprehension": 78
         },
         "infrastructure": {
           "scoredCount": 66,
@@ -1057,10 +1049,10 @@
           "comprehension": 64.45
         },
         "analytics": {
-          "scoredCount": 29,
-          "overall": 65.9,
+          "scoredCount": 26,
+          "overall": 66.4,
           "discovery": 47.4,
-          "comprehension": 71.2
+          "comprehension": 74
         },
         "cms": {
           "scoredCount": 29,
@@ -1069,68 +1061,68 @@
           "comprehension": 85.5
         },
         "crm": {
-          "scoredCount": 27,
-          "overall": 54.8,
-          "discovery": 39.5,
-          "comprehension": 64.1
+          "scoredCount": 26,
+          "overall": 58.75,
+          "discovery": 40.8,
+          "comprehension": 64.65
         },
         "commerce": {
           "scoredCount": 18,
           "overall": 70.3,
-          "discovery": 39.45,
+          "discovery": 44.75,
           "comprehension": 82.8
         }
       }
     },
     "adoption": {
       "llmsTxt": {
-        "count": 345,
-        "total": 451,
-        "pct": 0.765
+        "count": 347,
+        "total": 447,
+        "pct": 0.7763
       },
       "llmsFullTxt": {
-        "count": 221,
-        "total": 451,
-        "pct": 0.49
+        "count": 225,
+        "total": 447,
+        "pct": 0.5034
       },
       "robotsTxt": {
-        "count": 398,
-        "total": 451,
-        "pct": 0.8825
+        "count": 396,
+        "total": 447,
+        "pct": 0.8859
       },
       "openApiSpec": {
-        "count": 199,
-        "total": 451,
-        "pct": 0.4412
+        "count": 203,
+        "total": 447,
+        "pct": 0.4541
       },
       "agentsMd": {
         "count": 12,
-        "total": 451,
-        "pct": 0.0266
+        "total": 447,
+        "pct": 0.0268
       },
       "sitemap": {
-        "count": 337,
-        "total": 451,
+        "count": 334,
+        "total": 447,
         "pct": 0.7472
       },
       "wellKnownMcp": {
-        "count": 54,
-        "total": 451,
-        "pct": 0.1197
+        "count": 53,
+        "total": 447,
+        "pct": 0.1186
       },
       "mcpRegistry": {
-        "count": 130,
-        "total": 451,
-        "pct": 0.2882
+        "count": 126,
+        "total": 447,
+        "pct": 0.2819
       }
     },
     "versionStory": {
       "policy": "single-version-launch-full-2.5-rescan",
       "harnessVersions": {
-        "3.0.1": 451
+        "3.0.1": 447
       },
       "taskBankVersions": {
-        "1.3.0": 451
+        "1.3.0": 447
       }
     }
   },
@@ -12265,6 +12257,109 @@
       ]
     },
     {
+      "slug": "capsulecrm",
+      "name": "Capsule CRM",
+      "domain": "capsulecrm.com",
+      "category": "crm",
+      "surface": "docs",
+      "status": "scored",
+      "reason": null,
+      "reasonSummary": null,
+      "receipts": null,
+      "scores": {
+        "overall": 74.9,
+        "bandId": "T3",
+        "discovery": 21.1,
+        "comprehension": 97.9,
+        "capabilityFloor": "sonnet-gated",
+        "requestCoverage": null,
+        "ci": {
+          "comprehension": [
+            85.91,
+            97.91
+          ],
+          "overall": [
+            66.5,
+            74.9
+          ]
+        },
+        "borderline": false
+      },
+      "report": {
+        "closedBookBaseline": 0.9333333333333333,
+        "familiarity": 0.9333333333333333,
+        "closedBookRuns": 3,
+        "lift": 0.0667,
+        "trapPassRate": 1,
+        "tokensToComprehension": {
+          "perPassedTask": 7593,
+          "efficiencyScore": 79.1
+        },
+        "signals": {
+          "llmsTxt": false,
+          "llmsFullTxt": false,
+          "robotsTxt": true,
+          "openApiSpec": false,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": 15
+      },
+      "rank": 113,
+      "categoryRank": 6,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "e4ff743369b00acb08dbb91196136a8fce029979620992a31ea8add164912e1a",
+        "environment": {
+          "harnessGitSha": "b0bd99567",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:01:04.273Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": 74.9,
+          "min": 70.5,
+          "max": 74.9
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-03T13:04:41.128Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 29.2,
+          "bandId": "T1",
+          "rank": 278,
+          "categoryRank": 14
+        },
+        {
+          "scannedAt": "2026-12-03T18:01:04.273Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 74.9,
+          "bandId": "T3",
+          "rank": 113,
+          "categoryRank": 6
+        }
+      ]
+    },
+    {
       "slug": "datanomik",
       "name": "Datanomik",
       "domain": "datanomik.com",
@@ -12532,7 +12627,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 115,
+      "rank": 116,
       "categoryRank": 11,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -12635,7 +12730,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 116,
+      "rank": 117,
       "categoryRank": 7,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -12738,7 +12833,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 117,
+      "rank": 118,
       "categoryRank": 11,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -12841,7 +12936,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 118,
+      "rank": 119,
       "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -12933,7 +13028,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 118,
+      "rank": 119,
       "categoryRank": 29,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13025,8 +13120,8 @@
         },
         "applicableTasks": 15
       },
-      "rank": 120,
-      "categoryRank": 6,
+      "rank": 121,
+      "categoryRank": 7,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -13117,7 +13212,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 120,
+      "rank": 121,
       "categoryRank": 9,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13209,7 +13304,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 120,
+      "rank": 121,
       "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13312,7 +13407,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 123,
+      "rank": 124,
       "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13415,7 +13510,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 123,
+      "rank": 124,
       "categoryRank": 10,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13507,7 +13602,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 123,
+      "rank": 124,
       "categoryRank": 10,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13621,7 +13716,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 126,
+      "rank": 127,
       "categoryRank": 10,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13713,7 +13808,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 127,
+      "rank": 128,
       "categoryRank": 30,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13805,7 +13900,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 128,
+      "rank": 129,
       "categoryRank": 11,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13897,7 +13992,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 129,
+      "rank": 130,
       "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -13989,7 +14084,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 130,
+      "rank": 131,
       "categoryRank": 31,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14081,7 +14176,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 130,
+      "rank": 131,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14173,7 +14268,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 132,
+      "rank": 133,
       "categoryRank": 7,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14265,7 +14360,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 132,
+      "rank": 133,
       "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14357,7 +14452,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 132,
+      "rank": 133,
       "categoryRank": 9,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14449,7 +14544,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 135,
+      "rank": 136,
       "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14541,7 +14636,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 136,
+      "rank": 137,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14633,7 +14728,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 137,
+      "rank": 138,
       "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14736,7 +14831,7 @@
         },
         "applicableTasks": 18
       },
-      "rank": 138,
+      "rank": 139,
       "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14839,7 +14934,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 139,
+      "rank": 140,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -14931,7 +15026,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 139,
+      "rank": 140,
       "categoryRank": 32,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15034,7 +15129,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 139,
+      "rank": 140,
       "categoryRank": 8,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15137,7 +15232,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 142,
+      "rank": 143,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15229,7 +15324,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 143,
+      "rank": 144,
       "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15332,7 +15427,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 143,
+      "rank": 144,
       "categoryRank": 33,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15435,7 +15530,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 143,
+      "rank": 144,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15527,7 +15622,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 146,
+      "rank": 147,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15619,7 +15714,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 146,
+      "rank": 147,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15711,7 +15806,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 148,
+      "rank": 149,
       "categoryRank": 8,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15803,7 +15898,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 149,
+      "rank": 150,
       "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15906,7 +16001,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 150,
+      "rank": 151,
       "categoryRank": 9,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -15998,7 +16093,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 151,
+      "rank": 152,
       "categoryRank": 9,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16090,7 +16185,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 151,
+      "rank": 152,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16193,7 +16288,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 153,
+      "rank": 154,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16296,7 +16391,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 153,
+      "rank": 154,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16399,7 +16494,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 155,
+      "rank": 156,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16502,7 +16597,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 156,
+      "rank": 157,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16605,7 +16700,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 157,
+      "rank": 158,
       "categoryRank": 10,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16697,7 +16792,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 158,
+      "rank": 159,
       "categoryRank": 34,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16789,7 +16884,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 159,
+      "rank": 160,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16892,7 +16987,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 160,
+      "rank": 161,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -16984,7 +17079,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 161,
+      "rank": 162,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17076,7 +17171,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 161,
+      "rank": 162,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17168,7 +17263,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 161,
+      "rank": 162,
       "categoryRank": 11,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17260,7 +17355,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 161,
+      "rank": 162,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17374,7 +17469,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 165,
+      "rank": 166,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17466,7 +17561,7 @@
         },
         "applicableTasks": 18
       },
-      "rank": 165,
+      "rank": 166,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17569,7 +17664,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 167,
+      "rank": 168,
       "categoryRank": 10,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17661,7 +17756,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 167,
+      "rank": 168,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17753,7 +17848,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 169,
+      "rank": 170,
       "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17856,7 +17951,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 170,
+      "rank": 171,
       "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -17948,7 +18043,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 170,
+      "rank": 171,
       "categoryRank": 11,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18051,7 +18146,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 172,
+      "rank": 173,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18154,7 +18249,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 173,
+      "rank": 174,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18257,7 +18352,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 173,
+      "rank": 174,
       "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18349,7 +18444,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 173,
+      "rank": 174,
       "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18441,7 +18536,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 176,
+      "rank": 177,
       "categoryRank": 35,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18533,7 +18628,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 176,
+      "rank": 177,
       "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18647,7 +18742,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 178,
+      "rank": 179,
       "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18739,7 +18834,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 178,
+      "rank": 179,
       "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -18842,8 +18937,8 @@
         },
         "applicableTasks": 15
       },
-      "rank": 178,
-      "categoryRank": 7,
+      "rank": 179,
+      "categoryRank": 8,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -18956,7 +19051,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 181,
+      "rank": 182,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19059,7 +19154,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 182,
+      "rank": 183,
       "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19151,7 +19246,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 183,
+      "rank": 184,
       "categoryRank": 10,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19243,7 +19338,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 184,
+      "rank": 185,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19335,7 +19430,7 @@
         },
         "applicableTasks": 18
       },
-      "rank": 184,
+      "rank": 185,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19427,7 +19522,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 186,
+      "rank": 187,
       "categoryRank": 22,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19519,7 +19614,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 186,
+      "rank": 187,
       "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19622,7 +19717,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 186,
+      "rank": 187,
       "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19725,7 +19820,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 189,
+      "rank": 190,
       "categoryRank": 36,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19828,7 +19923,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 190,
+      "rank": 191,
       "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -19942,7 +20037,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 191,
+      "rank": 192,
       "categoryRank": 23,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20045,7 +20140,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 192,
+      "rank": 193,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20148,7 +20243,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 193,
+      "rank": 194,
       "categoryRank": 37,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20240,7 +20335,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 194,
+      "rank": 195,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20354,8 +20449,8 @@
         },
         "applicableTasks": 14
       },
-      "rank": 195,
-      "categoryRank": 8,
+      "rank": 196,
+      "categoryRank": 9,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -20468,7 +20563,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 196,
+      "rank": 197,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20506,6 +20601,109 @@
           "bandId": "T3",
           "rank": 163,
           "categoryRank": 19
+        }
+      ]
+    },
+    {
+      "slug": "fal",
+      "name": "fal",
+      "domain": "fal.ai",
+      "category": "ai",
+      "surface": "docs",
+      "status": "scored",
+      "reason": null,
+      "reasonSummary": null,
+      "receipts": null,
+      "scores": {
+        "overall": 67.1,
+        "bandId": "T3",
+        "discovery": 47.4,
+        "comprehension": 75.6,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": {
+          "comprehension": [
+            54.8015,
+            96.34
+          ],
+          "overall": [
+            52.6,
+            81.7
+          ]
+        },
+        "borderline": true
+      },
+      "report": {
+        "closedBookBaseline": 0.5384615384615384,
+        "familiarity": 0.5384615384615384,
+        "closedBookRuns": 3,
+        "lift": 0.2308,
+        "trapPassRate": 1,
+        "tokensToComprehension": {
+          "perPassedTask": 11723,
+          "efficiencyScore": 63.4
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": true,
+          "robotsTxt": true,
+          "openApiSpec": false,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": 13
+      },
+      "rank": 198,
+      "categoryRank": 38,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "a4207072aa60bdfb24e85bc0764933728b21aba879e5c196df74f2f77ae48fef",
+        "environment": {
+          "harnessGitSha": "a5238d6ea",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:29:00.521Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": 67.1,
+          "min": 67.1,
+          "max": 67.1
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-04T09:23:24.556Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 25.8,
+          "bandId": "T1",
+          "rank": 290,
+          "categoryRank": 40
+        },
+        {
+          "scannedAt": "2026-12-03T18:29:00.521Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 67.1,
+          "bandId": "T3",
+          "rank": 198,
+          "categoryRank": 38
         }
       ]
     },
@@ -20560,7 +20758,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 197,
+      "rank": 198,
       "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20624,6 +20822,109 @@
       ]
     },
     {
+      "slug": "gorgias",
+      "name": "Gorgias",
+      "domain": "gorgias.com",
+      "category": "crm",
+      "surface": "docs",
+      "status": "scored",
+      "reason": null,
+      "reasonSummary": null,
+      "receipts": null,
+      "scores": {
+        "overall": 67,
+        "bandId": "T3",
+        "discovery": 42.1,
+        "comprehension": 77.6,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": {
+          "comprehension": [
+            58.3486,
+            96.92
+          ],
+          "overall": [
+            53.5,
+            80.5
+          ]
+        },
+        "borderline": true
+      },
+      "report": {
+        "closedBookBaseline": 0.8571428571428571,
+        "familiarity": 0.8571428571428571,
+        "closedBookRuns": 3,
+        "lift": -0.0714,
+        "trapPassRate": 1,
+        "tokensToComprehension": {
+          "perPassedTask": 9983,
+          "efficiencyScore": 69.2
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": false,
+          "robotsTxt": true,
+          "openApiSpec": false,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": 14
+      },
+      "rank": 200,
+      "categoryRank": 10,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "253254136aad5fa5bf2152d2c769915ece8b0a5e613445ac6ab263b6fae11c1a",
+        "environment": {
+          "harnessGitSha": "b0bd99567",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:04:47.392Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": 67,
+          "min": 67,
+          "max": 67
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-04T19:09:00.903Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 35.3,
+          "bandId": "T1",
+          "rank": 278,
+          "categoryRank": 12
+        },
+        {
+          "scannedAt": "2026-12-03T18:04:47.392Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 67,
+          "bandId": "T3",
+          "rank": 200,
+          "categoryRank": 10
+        }
+      ]
+    },
+    {
       "slug": "planetscale",
       "name": "PlanetScale",
       "domain": "planetscale.com",
@@ -20674,7 +20975,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 198,
+      "rank": 201,
       "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20766,7 +21067,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 199,
+      "rank": 202,
       "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20869,7 +21170,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 199,
+      "rank": 202,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -20961,7 +21262,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 201,
+      "rank": 204,
       "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21053,7 +21354,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 202,
+      "rank": 205,
       "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21156,7 +21457,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 202,
+      "rank": 205,
       "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21248,7 +21549,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 204,
+      "rank": 207,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21340,7 +21641,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 204,
+      "rank": 207,
       "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21443,7 +21744,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 206,
+      "rank": 209,
       "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21535,7 +21836,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 206,
+      "rank": 209,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21627,7 +21928,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 208,
+      "rank": 211,
       "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21741,7 +22042,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 208,
+      "rank": 211,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21833,7 +22134,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 210,
+      "rank": 213,
       "categoryRank": 22,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -21925,7 +22226,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 211,
+      "rank": 214,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22039,7 +22340,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 212,
+      "rank": 215,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22142,8 +22443,8 @@
         },
         "applicableTasks": 10
       },
-      "rank": 213,
-      "categoryRank": 9,
+      "rank": 216,
+      "categoryRank": 11,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -22256,7 +22557,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 214,
+      "rank": 217,
       "categoryRank": 11,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22359,7 +22660,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 215,
+      "rank": 218,
       "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22462,7 +22763,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 215,
+      "rank": 218,
       "categoryRank": 23,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22565,7 +22866,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 217,
+      "rank": 220,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22668,7 +22969,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 218,
+      "rank": 221,
       "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22760,7 +23061,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 218,
+      "rank": 221,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22874,7 +23175,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 218,
+      "rank": 221,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -22966,7 +23267,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 218,
+      "rank": 221,
       "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23080,7 +23381,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 222,
+      "rank": 225,
       "categoryRank": 22,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23183,7 +23484,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 222,
+      "rank": 225,
       "categoryRank": 27,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23275,7 +23576,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 224,
+      "rank": 227,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23389,7 +23690,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 224,
+      "rank": 227,
       "categoryRank": 28,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23492,7 +23793,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 226,
+      "rank": 229,
       "categoryRank": 29,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23584,7 +23885,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 227,
+      "rank": 230,
       "categoryRank": 23,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23687,7 +23988,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 228,
+      "rank": 231,
       "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23790,7 +24091,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 228,
+      "rank": 231,
       "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23882,7 +24183,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 230,
+      "rank": 233,
       "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -23974,8 +24275,8 @@
         },
         "applicableTasks": 9
       },
-      "rank": 231,
-      "categoryRank": 38,
+      "rank": 234,
+      "categoryRank": 39,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -24066,7 +24367,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 232,
+      "rank": 235,
       "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24158,7 +24459,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 233,
+      "rank": 236,
       "categoryRank": 22,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24250,7 +24551,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 234,
+      "rank": 237,
       "categoryRank": 30,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24353,7 +24654,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 235,
+      "rank": 238,
       "categoryRank": 31,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24445,7 +24746,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 235,
+      "rank": 238,
       "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24548,7 +24849,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 237,
+      "rank": 240,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24640,7 +24941,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 238,
+      "rank": 241,
       "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24732,7 +25033,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 239,
+      "rank": 242,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24824,7 +25125,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 240,
+      "rank": 243,
       "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -24916,7 +25217,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 241,
+      "rank": 244,
       "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25019,7 +25320,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 241,
+      "rank": 244,
       "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25122,7 +25423,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 243,
+      "rank": 246,
       "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25214,7 +25515,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 244,
+      "rank": 247,
       "categoryRank": 22,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25306,7 +25607,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 245,
+      "rank": 248,
       "categoryRank": 32,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25398,8 +25699,8 @@
         },
         "applicableTasks": 17
       },
-      "rank": 246,
-      "categoryRank": 10,
+      "rank": 249,
+      "categoryRank": 12,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -25512,7 +25813,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 246,
+      "rank": 249,
       "categoryRank": 20,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25604,7 +25905,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 248,
+      "rank": 251,
       "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25707,7 +26008,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 249,
+      "rank": 252,
       "categoryRank": 33,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25821,8 +26122,8 @@
         },
         "applicableTasks": 11
       },
-      "rank": 250,
-      "categoryRank": 11,
+      "rank": 253,
+      "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -25935,7 +26236,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 251,
+      "rank": 254,
       "categoryRank": 23,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -25973,6 +26274,109 @@
           "bandId": "T2",
           "rank": 175,
           "categoryRank": 16
+        }
+      ]
+    },
+    {
+      "slug": "streak",
+      "name": "Streak",
+      "domain": "streak.com",
+      "category": "crm",
+      "surface": "docs",
+      "status": "scored",
+      "reason": null,
+      "reasonSummary": null,
+      "receipts": null,
+      "scores": {
+        "overall": 58.6,
+        "bandId": "T2",
+        "discovery": 68.4,
+        "comprehension": 54.3,
+        "capabilityFloor": "indeterminate",
+        "requestCoverage": null,
+        "ci": {
+          "comprehension": [
+            24.33,
+            74.33
+          ],
+          "overall": [
+            37.6,
+            72.6
+          ]
+        },
+        "borderline": true
+      },
+      "report": {
+        "closedBookBaseline": 0.4444444444444444,
+        "familiarity": 0.4444444444444444,
+        "closedBookRuns": 3,
+        "lift": 0.1111,
+        "trapPassRate": 1,
+        "tokensToComprehension": {
+          "perPassedTask": 20455,
+          "efficiencyScore": 43.3
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": false,
+          "robotsTxt": true,
+          "openApiSpec": true,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": 9
+      },
+      "rank": 255,
+      "categoryRank": 14,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "a6e579e617a8f365b22e9ea236d529fab0372bb4fc68dbf32239728f9584ac7f",
+        "environment": {
+          "harnessGitSha": "b0bd99567",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T17:59:19.546Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": 58.6,
+          "min": 51,
+          "max": 58.6
+        },
+        "groundTruth": "spec-verified"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-27T10:13:18.087Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 44.9,
+          "bandId": "T2",
+          "rank": 297,
+          "categoryRank": 15
+        },
+        {
+          "scannedAt": "2026-12-03T17:59:19.546Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 58.6,
+          "bandId": "T2",
+          "rank": 255,
+          "categoryRank": 14
         }
       ]
     },
@@ -26027,7 +26431,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 252,
+      "rank": 256,
       "categoryRank": 27,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26130,7 +26534,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 252,
+      "rank": 256,
       "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26222,7 +26626,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 254,
+      "rank": 258,
       "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26325,7 +26729,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 255,
+      "rank": 259,
       "categoryRank": 23,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26417,7 +26821,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 256,
+      "rank": 260,
       "categoryRank": 28,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26520,7 +26924,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 257,
+      "rank": 261,
       "categoryRank": 22,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26612,7 +27016,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 257,
+      "rank": 261,
       "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26704,7 +27108,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 259,
+      "rank": 263,
       "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26796,7 +27200,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 260,
+      "rank": 264,
       "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26899,7 +27303,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 260,
+      "rank": 264,
       "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -26991,7 +27395,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 260,
+      "rank": 264,
       "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -27083,8 +27487,8 @@
         },
         "applicableTasks": 15
       },
-      "rank": 263,
-      "categoryRank": 39,
+      "rank": 267,
+      "categoryRank": 40,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -27175,7 +27579,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 264,
+      "rank": 268,
       "categoryRank": 34,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -27278,8 +27682,8 @@
         },
         "applicableTasks": 14
       },
-      "rank": 264,
-      "categoryRank": 12,
+      "rank": 268,
+      "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -27392,7 +27796,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 266,
+      "rank": 270,
       "categoryRank": 35,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -27495,7 +27899,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 266,
+      "rank": 270,
       "categoryRank": 13,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -27598,8 +28002,8 @@
         },
         "applicableTasks": 18
       },
-      "rank": 268,
-      "categoryRank": 13,
+      "rank": 272,
+      "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -27690,7 +28094,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 269,
+      "rank": 273,
       "categoryRank": 23,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -27793,7 +28197,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 270,
+      "rank": 274,
       "categoryRank": 36,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -27885,7 +28289,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 271,
+      "rank": 275,
       "categoryRank": 37,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -28010,7 +28414,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 271,
+      "rank": 275,
       "categoryRank": 37,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -28102,7 +28506,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 273,
+      "rank": 277,
       "categoryRank": 27,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -28194,8 +28598,8 @@
         },
         "applicableTasks": 9
       },
-      "rank": 274,
-      "categoryRank": 14,
+      "rank": 278,
+      "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -28308,7 +28712,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 274,
+      "rank": 278,
       "categoryRank": 27,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -28411,8 +28815,8 @@
         },
         "applicableTasks": 9
       },
-      "rank": 276,
-      "categoryRank": 40,
+      "rank": 280,
+      "categoryRank": 41,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -28503,7 +28907,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 277,
+      "rank": 281,
       "categoryRank": 39,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -28595,8 +28999,8 @@
         },
         "applicableTasks": 18
       },
-      "rank": 278,
-      "categoryRank": 15,
+      "rank": 282,
+      "categoryRank": 18,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -28687,7 +29091,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 279,
+      "rank": 283,
       "categoryRank": 28,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -28790,7 +29194,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 280,
+      "rank": 284,
       "categoryRank": 14,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -28893,7 +29297,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 280,
+      "rank": 284,
       "categoryRank": 40,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -28985,8 +29389,8 @@
         },
         "applicableTasks": 10
       },
-      "rank": 282,
-      "categoryRank": 41,
+      "rank": 286,
+      "categoryRank": 42,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -29077,7 +29481,7 @@
         },
         "applicableTasks": 8
       },
-      "rank": 282,
+      "rank": 286,
       "categoryRank": 29,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -29169,7 +29573,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 284,
+      "rank": 288,
       "categoryRank": 29,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -29261,7 +29665,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 285,
+      "rank": 289,
       "categoryRank": 22,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -29375,8 +29779,8 @@
         },
         "applicableTasks": 9
       },
-      "rank": 286,
-      "categoryRank": 16,
+      "rank": 290,
+      "categoryRank": 19,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -29467,7 +29871,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 287,
+      "rank": 291,
       "categoryRank": 28,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -29570,7 +29974,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 288,
+      "rank": 292,
       "categoryRank": 23,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -29684,7 +30088,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 288,
+      "rank": 292,
       "categoryRank": 30,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -29776,7 +30180,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 290,
+      "rank": 294,
       "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -29890,7 +30294,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 291,
+      "rank": 295,
       "categoryRank": 15,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -29993,7 +30397,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 292,
+      "rank": 296,
       "categoryRank": 41,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -30031,234 +30435,6 @@
           "bandId": "T2",
           "rank": 204,
           "categoryRank": 32
-        }
-      ]
-    },
-    {
-      "slug": "lucinity",
-      "name": "Lucinity",
-      "domain": "lucinity.com",
-      "category": "analytics",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 51.9,
-        "bandId": "T2",
-        "discovery": 26.3,
-        "comprehension": 62.8,
-        "capabilityFloor": "not-agent-ready",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            38.2973,
-            87.3882
-          ],
-          "overall": [
-            34.7,
-            69.1
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.2727272727272727,
-        "familiarity": 0.2727272727272727,
-        "closedBookRuns": 3,
-        "lift": 0.3636,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 14514,
-          "efficiencyScore": 55.7
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 11
-      },
-      "rank": 292,
-      "categoryRank": 23,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "3859d33167b8a275b6a56972fef611ca5074ce9b3a70c6b604c04145bdcae56d",
-        "environment": {
-          "harnessGitSha": "de92167a",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-22T18:33:26.498Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 51.9,
-          "min": 51.9,
-          "max": 51.9
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-07-16T19:50:10.509Z",
-          "surface": "docs",
-          "harnessVersion": "2.4.1",
-          "taskBankVersion": "1.0.0",
-          "status": "docs-unreachable",
-          "overall": 7.9,
-          "grade": "F",
-          "rank": null,
-          "categoryRank": null
-        },
-        {
-          "scannedAt": "2026-08-13T19:30:06.875Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "unreachable",
-          "overall": null,
-          "bandId": null,
-          "rank": null,
-          "categoryRank": null
-        },
-        {
-          "scannedAt": "2026-09-22T18:33:26.498Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 51.9,
-          "bandId": "T2",
-          "rank": 245,
-          "categoryRank": 21
-        }
-      ]
-    },
-    {
-      "slug": "metricool",
-      "name": "metricool",
-      "domain": "metricool.com",
-      "category": "analytics",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 51.9,
-        "bandId": "T2",
-        "discovery": 36.8,
-        "comprehension": 58.4,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            31.4,
-            85.4
-          ],
-          "overall": [
-            33,
-            70.8
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3,
-        "familiarity": 0.3,
-        "closedBookRuns": 3,
-        "lift": 0.3,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 20059,
-          "efficiencyScore": 44
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 10
-      },
-      "rank": 292,
-      "categoryRank": 23,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "a13c17bff374e581628cd0367025bc6326a35b5c4308342c87a3b915c39c15ef",
-        "environment": {
-          "harnessGitSha": "03aea1f1",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-23T03:20:41.666Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 51.9,
-          "min": 51.9,
-          "max": 51.9
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-07-17T00:30:10.164Z",
-          "surface": "docs",
-          "harnessVersion": "2.4.1",
-          "taskBankVersion": "1.0.0",
-          "status": "docs-unreachable",
-          "overall": 19,
-          "grade": "F",
-          "rank": null,
-          "categoryRank": null
-        },
-        {
-          "scannedAt": "2026-08-15T13:38:41.562Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "unreachable",
-          "overall": null,
-          "bandId": null,
-          "rank": null,
-          "categoryRank": null
-        },
-        {
-          "scannedAt": "2026-09-23T03:20:41.666Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 51.9,
-          "bandId": "T2",
-          "rank": 246,
-          "categoryRank": 21
         }
       ]
     },
@@ -30313,7 +30489,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 295,
+      "rank": 297,
       "categoryRank": 31,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -30351,6 +30527,109 @@
           "bandId": "T2",
           "rank": 220,
           "categoryRank": 25
+        }
+      ]
+    },
+    {
+      "slug": "apptivo",
+      "name": "Apptivo",
+      "domain": "apptivo.com",
+      "category": "crm",
+      "surface": "docs",
+      "status": "scored",
+      "reason": null,
+      "reasonSummary": null,
+      "receipts": null,
+      "scores": {
+        "overall": 51.4,
+        "bandId": "T2",
+        "discovery": 21.1,
+        "comprehension": 64.3,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": {
+          "comprehension": [
+            34.34,
+            94.34
+          ],
+          "overall": [
+            30.4,
+            72.4
+          ]
+        },
+        "borderline": true
+      },
+      "report": {
+        "closedBookBaseline": 0.3333333333333333,
+        "familiarity": 0.3333333333333333,
+        "closedBookRuns": 3,
+        "lift": 0.3333,
+        "trapPassRate": 1,
+        "tokensToComprehension": {
+          "perPassedTask": 20404,
+          "efficiencyScore": 43.4
+        },
+        "signals": {
+          "llmsTxt": false,
+          "llmsFullTxt": false,
+          "robotsTxt": true,
+          "openApiSpec": false,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": 9
+      },
+      "rank": 298,
+      "categoryRank": 20,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "7cca4f10607763366eb313bd0a285a2ff24d66b9b98e04ce09aabf4cd81ae9a0",
+        "environment": {
+          "harnessGitSha": "a5238d6ea",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:22:39.431Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": 51.4,
+          "min": 51.4,
+          "max": 51.4
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-25T07:16:44.850Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 28.8,
+          "bandId": "T1",
+          "rank": 339,
+          "categoryRank": 18
+        },
+        {
+          "scannedAt": "2026-12-03T18:22:39.431Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 51.4,
+          "bandId": "T2",
+          "rank": 298,
+          "categoryRank": 20
         }
       ]
     },
@@ -30405,7 +30684,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 296,
+      "rank": 299,
       "categoryRank": 29,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -30508,7 +30787,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 297,
+      "rank": 300,
       "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -30600,7 +30879,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 298,
+      "rank": 301,
       "categoryRank": 30,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -30703,7 +30982,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 299,
+      "rank": 302,
       "categoryRank": 42,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -30795,7 +31074,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 300,
+      "rank": 303,
       "categoryRank": 32,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -30887,7 +31166,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 301,
+      "rank": 304,
       "categoryRank": 33,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -30990,7 +31269,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 302,
+      "rank": 305,
       "categoryRank": 34,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -31082,7 +31361,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 303,
+      "rank": 306,
       "categoryRank": 43,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -31174,8 +31453,8 @@
         },
         "applicableTasks": 13
       },
-      "rank": 304,
-      "categoryRank": 17,
+      "rank": 307,
+      "categoryRank": 21,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -31266,8 +31545,8 @@
         },
         "applicableTasks": 9
       },
-      "rank": 305,
-      "categoryRank": 42,
+      "rank": 308,
+      "categoryRank": 43,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -31358,7 +31637,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 306,
+      "rank": 309,
       "categoryRank": 35,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -31461,7 +31740,7 @@
         },
         "applicableTasks": 8
       },
-      "rank": 307,
+      "rank": 310,
       "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -31553,7 +31832,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 308,
+      "rank": 311,
       "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -31667,7 +31946,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 309,
+      "rank": 312,
       "categoryRank": 44,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -31770,7 +32049,7 @@
         },
         "applicableTasks": 8
       },
-      "rank": 310,
+      "rank": 313,
       "categoryRank": 36,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -31862,7 +32141,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 311,
+      "rank": 314,
       "categoryRank": 45,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -31965,7 +32244,7 @@
         },
         "applicableTasks": 12
       },
-      "rank": 312,
+      "rank": 315,
       "categoryRank": 46,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32057,7 +32336,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 313,
+      "rank": 316,
       "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32149,7 +32428,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 314,
+      "rank": 317,
       "categoryRank": 47,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32241,7 +32520,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 315,
+      "rank": 318,
       "categoryRank": 48,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32355,7 +32634,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 316,
+      "rank": 319,
       "categoryRank": 31,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32393,6 +32672,131 @@
           "bandId": "T2",
           "rank": 277,
           "categoryRank": 30
+        }
+      ]
+    },
+    {
+      "slug": "metricool",
+      "name": "metricool",
+      "domain": "metricool.com",
+      "category": "analytics",
+      "surface": "docs",
+      "status": "scored",
+      "reason": null,
+      "reasonSummary": null,
+      "receipts": null,
+      "scores": {
+        "overall": 45.6,
+        "bandId": "T2",
+        "discovery": 36.8,
+        "comprehension": 49.3,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": {
+          "comprehension": [
+            22.34,
+            76.34
+          ],
+          "overall": [
+            26.7,
+            64.5
+          ]
+        },
+        "borderline": true
+      },
+      "report": {
+        "closedBookBaseline": 0.18181818181818182,
+        "familiarity": 0.18181818181818182,
+        "closedBookRuns": 3,
+        "lift": 0.3182,
+        "trapPassRate": 1,
+        "tokensToComprehension": {
+          "perPassedTask": 20397,
+          "efficiencyScore": 43.4
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": false,
+          "robotsTxt": true,
+          "openApiSpec": false,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": 11
+      },
+      "rank": 320,
+      "categoryRank": 23,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "d689f974c6573f4d7cad2aaa571010b388aad3cad42226dd5bdab8eb62364e97",
+        "environment": {
+          "harnessGitSha": "0b09efbf2",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:38:15.783Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": 45.6,
+          "min": 45.6,
+          "max": 55
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-07-17T00:30:10.164Z",
+          "surface": "docs",
+          "harnessVersion": "2.4.1",
+          "taskBankVersion": "1.0.0",
+          "status": "docs-unreachable",
+          "overall": 19,
+          "grade": "F",
+          "rank": null,
+          "categoryRank": null
+        },
+        {
+          "scannedAt": "2026-08-15T13:38:41.562Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "unreachable",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        },
+        {
+          "scannedAt": "2026-09-23T03:20:41.666Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 51.9,
+          "bandId": "T2",
+          "rank": 246,
+          "categoryRank": 21
+        },
+        {
+          "scannedAt": "2026-12-03T18:38:15.783Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 45.6,
+          "bandId": "T2",
+          "rank": 320,
+          "categoryRank": 23
         }
       ]
     },
@@ -32447,7 +32851,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 317,
+      "rank": 321,
       "categoryRank": 49,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32550,7 +32954,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 318,
+      "rank": 322,
       "categoryRank": 50,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32642,7 +33046,7 @@
         },
         "applicableTasks": 8
       },
-      "rank": 318,
+      "rank": 322,
       "categoryRank": 16,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32680,98 +33084,6 @@
           "bandId": "T2",
           "rank": 258,
           "categoryRank": 14
-        }
-      ]
-    },
-    {
-      "slug": "streak",
-      "name": "Streak",
-      "domain": "streak.com",
-      "category": "crm",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 44.9,
-        "bandId": "T2",
-        "discovery": 73.7,
-        "comprehension": 32.6,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.62,
-            62.62
-          ],
-          "overall": [
-            30.9,
-            65.9
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 32876,
-          "efficiencyScore": 26.2
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": true,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": true
-        },
-        "applicableTasks": 9
-      },
-      "rank": 318,
-      "categoryRank": 18,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "3d56e204d5f742e81c06feda57fe7d0c7d99c9b4836f39fcdd64a053355d4de6",
-        "environment": {
-          "harnessGitSha": "8e755861",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-27T10:13:18.087Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 44.9,
-          "min": 44.9,
-          "max": 44.9
-        },
-        "groundTruth": "spec-verified"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-27T10:13:18.087Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 44.9,
-          "bandId": "T2",
-          "rank": 297,
-          "categoryRank": 15
         }
       ]
     },
@@ -32826,7 +33138,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 321,
+      "rank": 324,
       "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -32940,7 +33252,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 322,
+      "rank": 325,
       "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33043,7 +33355,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 322,
+      "rank": 325,
       "categoryRank": 37,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33135,7 +33447,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 324,
+      "rank": 327,
       "categoryRank": 38,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33227,7 +33539,7 @@
         },
         "applicableTasks": 13
       },
-      "rank": 325,
+      "rank": 328,
       "categoryRank": 30,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33319,7 +33631,7 @@
         },
         "applicableTasks": 14
       },
-      "rank": 326,
+      "rank": 329,
       "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33411,7 +33723,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 327,
+      "rank": 330,
       "categoryRank": 17,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33514,7 +33826,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 328,
+      "rank": 331,
       "categoryRank": 51,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33606,7 +33918,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 329,
+      "rank": 332,
       "categoryRank": 39,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33720,7 +34032,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 329,
+      "rank": 332,
       "categoryRank": 52,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33812,7 +34124,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 331,
+      "rank": 334,
       "categoryRank": 27,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -33904,7 +34216,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 332,
+      "rank": 335,
       "categoryRank": 53,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -34007,7 +34319,7 @@
         },
         "applicableTasks": 17
       },
-      "rank": 333,
+      "rank": 336,
       "categoryRank": 54,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -34045,120 +34357,6 @@
           "bandId": "T2",
           "rank": 227,
           "categoryRank": 43
-        }
-      ]
-    },
-    {
-      "slug": "icconsult",
-      "name": "iC Consult",
-      "domain": "ic-consult.com",
-      "category": "auth",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 41.6,
-        "bandId": "T2",
-        "discovery": 63.2,
-        "comprehension": 32.4,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.37,
-            62.37
-          ],
-          "overall": [
-            27.6,
-            62.6
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 35293,
-          "efficiencyScore": 23.7
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": true,
-          "robotsTxt": true,
-          "openApiSpec": true,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": true,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 334,
-      "categoryRank": 26,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "2ce105d270cd6ad9a5b1ee60865ea088a78e40496a55ed2fa04f294fdfdec61a",
-        "environment": {
-          "harnessGitSha": "e7b68522",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-08-11T00:18:53.140Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 41.6,
-          "min": 41.6,
-          "max": 41.6
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-07-13T23:33:18.442Z",
-          "surface": "docs",
-          "harnessVersion": "2.4.0",
-          "taskBankVersion": "1.1.0",
-          "status": "scored",
-          "overall": 39.7,
-          "grade": "F",
-          "rank": 127,
-          "categoryRank": 14
-        },
-        {
-          "scannedAt": "2026-07-22T12:56:40.014Z",
-          "surface": "docs",
-          "harnessVersion": "2.5.0",
-          "taskBankVersion": "1.2.0",
-          "status": "scored",
-          "overall": 39.6,
-          "grade": "F",
-          "rank": 129,
-          "categoryRank": 15
-        },
-        {
-          "scannedAt": "2026-08-11T00:18:53.140Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 41.6,
-          "bandId": "T2",
-          "rank": 228,
-          "categoryRank": 14
         }
       ]
     },
@@ -34213,7 +34411,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 335,
+      "rank": 337,
       "categoryRank": 31,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -34316,8 +34514,8 @@
         },
         "applicableTasks": 8
       },
-      "rank": 335,
-      "categoryRank": 25,
+      "rank": 337,
+      "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -34419,7 +34617,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 337,
+      "rank": 339,
       "categoryRank": 55,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -34511,8 +34709,8 @@
         },
         "applicableTasks": 17
       },
-      "rank": 338,
-      "categoryRank": 19,
+      "rank": 340,
+      "categoryRank": 22,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -34549,109 +34747,6 @@
           "bandId": "T2",
           "rank": 303,
           "categoryRank": 14
-        }
-      ]
-    },
-    {
-      "slug": "web3auth",
-      "name": "Web3Auth",
-      "domain": "web3auth.io",
-      "category": "auth",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 40.6,
-        "bandId": "T2",
-        "discovery": 60.5,
-        "comprehension": 32,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.01,
-            62.01
-          ],
-          "overall": [
-            26.6,
-            61.6
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 38961,
-          "efficiencyScore": 20.1
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": true,
-          "robotsTxt": true,
-          "openApiSpec": true,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": true,
-          "mcpRegistry": true
-        },
-        "applicableTasks": 9
-      },
-      "rank": 339,
-      "categoryRank": 27,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "8991c081d06a6841789c39482eedfe85f3e83be734d42d29ef2329925f9b4941",
-        "environment": {
-          "harnessGitSha": "ea27a9e7",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-08-28T18:24:37.133Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 40.6,
-          "min": 40.6,
-          "max": 40.6
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-07-14T00:48:52.477Z",
-          "surface": "docs",
-          "harnessVersion": "2.4.0",
-          "taskBankVersion": "1.1.0",
-          "status": "scored",
-          "overall": 38.6,
-          "grade": "F",
-          "rank": 130,
-          "categoryRank": 15
-        },
-        {
-          "scannedAt": "2026-08-28T18:24:37.133Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 40.6,
-          "bandId": "T2",
-          "rank": 231,
-          "categoryRank": 15
         }
       ]
     },
@@ -34706,7 +34801,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 340,
+      "rank": 341,
       "categoryRank": 32,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -34809,7 +34904,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 341,
+      "rank": 342,
       "categoryRank": 27,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -34901,7 +34996,7 @@
         },
         "applicableTasks": 8
       },
-      "rank": 342,
+      "rank": 343,
       "categoryRank": 28,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -34993,7 +35088,7 @@
         },
         "applicableTasks": 11
       },
-      "rank": 342,
+      "rank": 343,
       "categoryRank": 56,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -35085,7 +35180,7 @@
         },
         "applicableTasks": 8
       },
-      "rank": 344,
+      "rank": 345,
       "categoryRank": 40,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -35177,7 +35272,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 345,
+      "rank": 346,
       "categoryRank": 57,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -35215,6 +35310,109 @@
           "bandId": "T1",
           "rank": 235,
           "categoryRank": 46
+        }
+      ]
+    },
+    {
+      "slug": "trello",
+      "name": "Trello",
+      "domain": "trello.com",
+      "category": "productivity",
+      "surface": "docs",
+      "status": "scored",
+      "reason": null,
+      "reasonSummary": null,
+      "receipts": null,
+      "scores": {
+        "overall": 38.7,
+        "bandId": "T1",
+        "discovery": 52.6,
+        "comprehension": 32.7,
+        "capabilityFloor": "indeterminate",
+        "requestCoverage": null,
+        "ci": {
+          "comprehension": [
+            12.68,
+            62.68
+          ],
+          "overall": [
+            24.7,
+            59.7
+          ]
+        },
+        "borderline": true
+      },
+      "report": {
+        "closedBookBaseline": 0.3333333333333333,
+        "familiarity": 0.3333333333333333,
+        "closedBookRuns": 3,
+        "lift": 0,
+        "trapPassRate": 1,
+        "tokensToComprehension": {
+          "perPassedTask": 32370,
+          "efficiencyScore": 26.8
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": true,
+          "robotsTxt": true,
+          "openApiSpec": true,
+          "agentsMd": false,
+          "sitemap": false,
+          "wellKnownMcp": true,
+          "mcpRegistry": false
+        },
+        "applicableTasks": 9
+      },
+      "rank": 347,
+      "categoryRank": 28,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "64837198b1a0faec4c3e642fefc3c4e077e2c1bcd7881746b4df4f5bd0e09052",
+        "environment": {
+          "harnessGitSha": "0b09efbf2",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:27:07.462Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": 38.7,
+          "min": 38.7,
+          "max": 38.7
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-06T15:06:50.084Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 36.5,
+          "bandId": "T1",
+          "rank": 293,
+          "categoryRank": 24
+        },
+        {
+          "scannedAt": "2026-12-03T18:27:07.462Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 38.7,
+          "bandId": "T1",
+          "rank": 347,
+          "categoryRank": 28
         }
       ]
     },
@@ -35269,7 +35467,7 @@
         },
         "applicableTasks": 10
       },
-      "rank": 346,
+      "rank": 348,
       "categoryRank": 33,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -35372,7 +35570,7 @@
         },
         "applicableTasks": 8
       },
-      "rank": 347,
+      "rank": 349,
       "categoryRank": 58,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -35410,109 +35608,6 @@
           "bandId": "T1",
           "rank": 237,
           "categoryRank": 47
-        }
-      ]
-    },
-    {
-      "slug": "cashflowfrog",
-      "name": "Cash Flow Frog",
-      "domain": "cashflowfrog.com",
-      "category": "analytics",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 37.9,
-        "bandId": "T1",
-        "discovery": 42.1,
-        "comprehension": 36.2,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            13.66,
-            69.91
-          ],
-          "overall": [
-            22.2,
-            61.6
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.375,
-        "familiarity": 0.375,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 34831,
-          "efficiencyScore": 24.1
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 8
-      },
-      "rank": 348,
-      "categoryRank": 26,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "526ec866e2168b882ab49638debf9507644a8222d156965c02acd6395916cd87",
-        "environment": {
-          "harnessGitSha": "40d5be6d",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-08-05T10:07:05.647Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 37.9,
-          "min": 37.9,
-          "max": 37.9
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-07-17T00:13:50.832Z",
-          "surface": "docs",
-          "harnessVersion": "2.4.1",
-          "taskBankVersion": "1.0.0",
-          "status": "scored",
-          "overall": 31.6,
-          "grade": "F",
-          "rank": 139,
-          "categoryRank": 10
-        },
-        {
-          "scannedAt": "2026-08-05T10:07:05.647Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 37.9,
-          "bandId": "T1",
-          "rank": 238,
-          "categoryRank": 18
         }
       ]
     },
@@ -35567,7 +35662,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 349,
+      "rank": 350,
       "categoryRank": 59,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -35659,8 +35754,8 @@
         },
         "applicableTasks": 8
       },
-      "rank": 349,
-      "categoryRank": 27,
+      "rank": 350,
+      "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -35697,6 +35792,109 @@
           "bandId": "T1",
           "rank": 239,
           "categoryRank": 19
+        }
+      ]
+    },
+    {
+      "slug": "avalara",
+      "name": "Avalara",
+      "domain": "avalara.com",
+      "category": "commerce",
+      "surface": "docs",
+      "status": "scored",
+      "reason": null,
+      "reasonSummary": null,
+      "receipts": null,
+      "scores": {
+        "overall": 37.5,
+        "bandId": "T1",
+        "discovery": 50,
+        "comprehension": 32.1,
+        "capabilityFloor": "indeterminate",
+        "requestCoverage": null,
+        "ci": {
+          "comprehension": [
+            12.11,
+            62.11
+          ],
+          "overall": [
+            23.5,
+            58.5
+          ]
+        },
+        "borderline": true
+      },
+      "report": {
+        "closedBookBaseline": 0.3333333333333333,
+        "familiarity": 0.3333333333333333,
+        "closedBookRuns": 3,
+        "lift": 0,
+        "trapPassRate": 1,
+        "tokensToComprehension": {
+          "perPassedTask": 37855,
+          "efficiencyScore": 21.1
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": true,
+          "robotsTxt": true,
+          "openApiSpec": true,
+          "agentsMd": false,
+          "sitemap": false,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": 9
+      },
+      "rank": 352,
+      "categoryRank": 18,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "d12707615342e7b8a2b5744520454077ebb5831f634a2171c481f9475ea20919",
+        "environment": {
+          "harnessGitSha": "a5238d6ea",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:16:29.951Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": 37.5,
+          "min": 37.5,
+          "max": 37.5
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-03T06:21:11.741Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 29,
+          "bandId": "T1",
+          "rank": 273,
+          "categoryRank": 13
+        },
+        {
+          "scannedAt": "2026-12-03T18:16:29.951Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 37.5,
+          "bandId": "T1",
+          "rank": 352,
+          "categoryRank": 18
         }
       ]
     },
@@ -35751,7 +35949,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 351,
+      "rank": 353,
       "categoryRank": 60,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -35843,7 +36041,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 352,
+      "rank": 354,
       "categoryRank": 34,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -35935,8 +36133,8 @@
         },
         "applicableTasks": 9
       },
-      "rank": 353,
-      "categoryRank": 20,
+      "rank": 355,
+      "categoryRank": 23,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -35973,98 +36171,6 @@
           "bandId": "T1",
           "rank": 328,
           "categoryRank": 16
-        }
-      ]
-    },
-    {
-      "slug": "trello",
-      "name": "Trello",
-      "domain": "trello.com",
-      "category": "productivity",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 36.5,
-        "bandId": "T1",
-        "discovery": 44.7,
-        "comprehension": 32.9,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.95,
-            62.95
-          ],
-          "overall": [
-            22.5,
-            57.5
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 30025,
-          "efficiencyScore": 29.5
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": true,
-          "robotsTxt": true,
-          "openApiSpec": true,
-          "agentsMd": false,
-          "sitemap": false,
-          "wellKnownMcp": true,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 354,
-      "categoryRank": 28,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "bd8cda5ca7db0c81ac21efb1e9209e9f5f334b5813e1e76f8a6c78ee84850155",
-        "environment": {
-          "harnessGitSha": "c7bd0ae6",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-06T15:06:50.084Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 36.5,
-          "min": 36.5,
-          "max": 36.5
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-06T15:06:50.084Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 36.5,
-          "bandId": "T1",
-          "rank": 293,
-          "categoryRank": 24
         }
       ]
     },
@@ -36119,7 +36225,7 @@
         },
         "applicableTasks": 15
       },
-      "rank": 355,
+      "rank": 356,
       "categoryRank": 61,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -36211,7 +36317,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 356,
+      "rank": 357,
       "categoryRank": 32,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -36314,7 +36420,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 357,
+      "rank": 358,
       "categoryRank": 41,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -36417,7 +36523,7 @@
         },
         "applicableTasks": 16
       },
-      "rank": 358,
+      "rank": 359,
       "categoryRank": 62,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -36466,98 +36572,6 @@
           "bandId": "T1",
           "rank": 245,
           "categoryRank": 51
-        }
-      ]
-    },
-    {
-      "slug": "gorgias",
-      "name": "Gorgias",
-      "domain": "gorgias.com",
-      "category": "crm",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 35.3,
-        "bandId": "T1",
-        "discovery": 42.1,
-        "comprehension": 32.4,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.42,
-            62.42
-          ],
-          "overall": [
-            21.3,
-            56.3
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 34763,
-          "efficiencyScore": 24.2
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 359,
-      "categoryRank": 21,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "a2abf58bee4797f33d35d68bc7e97ff2467514a64a606c33e4a56bd43df09abf",
-        "environment": {
-          "harnessGitSha": "3bc26146",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-04T19:09:00.903Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 35.3,
-          "min": 35.3,
-          "max": 35.3
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-04T19:09:00.903Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 35.3,
-          "bandId": "T1",
-          "rank": 278,
-          "categoryRank": 12
         }
       ]
     },
@@ -36612,7 +36626,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 359,
+      "rank": 360,
       "categoryRank": 33,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -36911,7 +36925,7 @@
         "applicableTasks": 9
       },
       "rank": 362,
-      "categoryRank": 22,
+      "categoryRank": 24,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -37025,7 +37039,7 @@
         "applicableTasks": 12
       },
       "rank": 364,
-      "categoryRank": 28,
+      "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -37261,98 +37275,6 @@
       ]
     },
     {
-      "slug": "voicemod",
-      "name": "Voicemod",
-      "domain": "voicemod.net",
-      "category": "ai",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 33.7,
-        "bandId": "T1",
-        "discovery": 28.9,
-        "comprehension": 35.8,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            13.25,
-            69.5
-          ],
-          "overall": [
-            17.9,
-            57.3
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.375,
-        "familiarity": 0.375,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 39028,
-          "efficiencyScore": 20
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 8
-      },
-      "rank": 367,
-      "categoryRank": 43,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "c88337a173227de75e013e6beb4bb9f5952c220ed0c19f4fa217fc9dd57615dd",
-        "environment": {
-          "harnessGitSha": "d1b96439",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-08-28T12:56:43.250Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 33.7,
-          "min": 33.7,
-          "max": 33.7
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-08-28T12:56:43.250Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 33.7,
-          "bandId": "T1",
-          "rank": 253,
-          "categoryRank": 37
-        }
-      ]
-    },
-    {
       "slug": "hashicorp",
       "name": "HashiCorp",
       "domain": "hashicorp.com",
@@ -37403,7 +37325,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 368,
+      "rank": 367,
       "categoryRank": 64,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -37495,7 +37417,7 @@
         },
         "applicableTasks": 8
       },
-      "rank": 369,
+      "rank": 368,
       "categoryRank": 29,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -37570,201 +37492,6 @@
       ]
     },
     {
-      "slug": "basecamp",
-      "name": "Basecamp",
-      "domain": "basecamp.com",
-      "category": "productivity",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 33.3,
-        "bandId": "T1",
-        "discovery": 26.3,
-        "comprehension": 36.3,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            13.75,
-            70
-          ],
-          "overall": [
-            17.5,
-            56.9
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.375,
-        "familiarity": 0.375,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 34017,
-          "efficiencyScore": 25
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 8
-      },
-      "rank": 370,
-      "categoryRank": 30,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "9f6573fba00a42cca321af85fbb92bd2b33efc6b34ed7232c540d340805d8fb1",
-        "environment": {
-          "harnessGitSha": "2c313a1f",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-03T06:20:43.148Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 33.3,
-          "min": 33.3,
-          "max": 33.3
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-03T06:20:43.148Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 33.3,
-          "bandId": "T1",
-          "rank": 268,
-          "categoryRank": 21
-        }
-      ]
-    },
-    {
-      "slug": "clootrack",
-      "name": "Clootrack",
-      "domain": "clootrack.com",
-      "category": "analytics",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 33,
-        "bandId": "T1",
-        "discovery": 34.2,
-        "comprehension": 32.5,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.47,
-            62.47
-          ],
-          "overall": [
-            19,
-            54
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 34289,
-          "efficiencyScore": 24.7
-        },
-        "signals": {
-          "llmsTxt": true,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 371,
-      "categoryRank": 29,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "0d2739ece246e5bbfccc80847820bfd6f3ae54a8053d51708a82aa7f7138b63b",
-        "environment": {
-          "harnessGitSha": "773ad124",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-08-05T19:24:59.827Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 33,
-          "min": 33,
-          "max": 33
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-07-17T00:12:49.676Z",
-          "surface": "docs",
-          "harnessVersion": "2.4.1",
-          "taskBankVersion": "1.0.0",
-          "status": "scored",
-          "overall": 29.3,
-          "grade": "F",
-          "rank": 141,
-          "categoryRank": 11
-        },
-        {
-          "scannedAt": "2026-08-05T19:24:59.827Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 33,
-          "bandId": "T1",
-          "rank": 255,
-          "categoryRank": 21
-        }
-      ]
-    },
-    {
       "slug": "clay",
       "name": "Clay",
       "domain": "clay.com",
@@ -37815,8 +37542,8 @@
         },
         "applicableTasks": 9
       },
-      "rank": 372,
-      "categoryRank": 23,
+      "rank": 369,
+      "categoryRank": 25,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -37929,8 +37656,8 @@
         },
         "applicableTasks": 8
       },
-      "rank": 372,
-      "categoryRank": 28,
+      "rank": 369,
+      "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -38021,7 +37748,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 374,
+      "rank": 371,
       "categoryRank": 65,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -38113,7 +37840,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 375,
+      "rank": 372,
       "categoryRank": 29,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -38205,7 +37932,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 376,
+      "rank": 373,
       "categoryRank": 45,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -38254,282 +37981,6 @@
           "bandId": "T1",
           "rank": 258,
           "categoryRank": 33
-        }
-      ]
-    },
-    {
-      "slug": "capsulecrm",
-      "name": "Capsule CRM",
-      "domain": "capsulecrm.com",
-      "category": "crm",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 29.2,
-        "bandId": "T1",
-        "discovery": 21.1,
-        "comprehension": 32.7,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.69,
-            62.69
-          ],
-          "overall": [
-            15.2,
-            50.2
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 32260,
-          "efficiencyScore": 26.9
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 377,
-      "categoryRank": 24,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "488b2fbaea0ae283e2aa2656dc80c39482d331517cbea3f7c581d9f5828b285f",
-        "environment": {
-          "harnessGitSha": "83e68d43",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-03T13:04:41.128Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 29.2,
-          "min": 29.2,
-          "max": 29.2
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-03T13:04:41.128Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 29.2,
-          "bandId": "T1",
-          "rank": 278,
-          "categoryRank": 14
-        }
-      ]
-    },
-    {
-      "slug": "avalara",
-      "name": "Avalara",
-      "domain": "avalara.com",
-      "category": "commerce",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 29,
-        "bandId": "T1",
-        "discovery": 21.1,
-        "comprehension": 32.3,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.33,
-            62.33
-          ],
-          "overall": [
-            15,
-            50
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 35677,
-          "efficiencyScore": 23.3
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": false,
-          "wellKnownMcp": false,
-          "mcpRegistry": true
-        },
-        "applicableTasks": 9
-      },
-      "rank": 378,
-      "categoryRank": 18,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "497438c6a6c786f6d140e4fca73c33307205b6c2ab122c7fc23d4c68993d8cef",
-        "environment": {
-          "harnessGitSha": "2c313a1f",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-03T06:21:11.741Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 29,
-          "min": 29,
-          "max": 29
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-03T06:21:11.741Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 29,
-          "bandId": "T1",
-          "rank": 273,
-          "categoryRank": 13
-        }
-      ]
-    },
-    {
-      "slug": "apptivo",
-      "name": "Apptivo",
-      "domain": "apptivo.com",
-      "category": "crm",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 28.8,
-        "bandId": "T1",
-        "discovery": 21.1,
-        "comprehension": 32.1,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.13,
-            62.13
-          ],
-          "overall": [
-            14.8,
-            49.8
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 37702,
-          "efficiencyScore": 21.3
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 379,
-      "categoryRank": 25,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "254cbd16fb77a0c7ed1599303e350a2532bf9162fadadabf4c703ce40472ba19",
-        "environment": {
-          "harnessGitSha": "26f38b31",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-25T07:16:44.850Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 28.8,
-          "min": 28.8,
-          "max": 28.8
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-25T07:16:44.850Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 28.8,
-          "bandId": "T1",
-          "rank": 339,
-          "categoryRank": 18
         }
       ]
     },
@@ -38584,7 +38035,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 380,
+      "rank": 374,
       "categoryRank": 26,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -38622,477 +38073,6 @@
           "bandId": "T1",
           "rank": 338,
           "categoryRank": 18
-        }
-      ]
-    },
-    {
-      "slug": "insightly",
-      "name": "Insightly",
-      "domain": "insightly.com",
-      "category": "crm",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 27.6,
-        "bandId": "T1",
-        "discovery": 15.8,
-        "comprehension": 32.7,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.69,
-            62.69
-          ],
-          "overall": [
-            13.6,
-            48.6
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 32260,
-          "efficiencyScore": 26.9
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": false,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 381,
-      "categoryRank": 27,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "bb3cc95aa56426e79566a8502d5262ea9064dfd6a0efb0a5205d53953b73216d",
-        "environment": {
-          "harnessGitSha": "383184c3",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-04T22:39:05.559Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 27.6,
-          "min": 27.6,
-          "max": 27.6
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-04T22:39:05.559Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 27.6,
-          "bandId": "T1",
-          "rank": 295,
-          "categoryRank": 16
-        }
-      ]
-    },
-    {
-      "slug": "revolut",
-      "name": "Revolut",
-      "domain": "revolut.com",
-      "category": "payments",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 27.6,
-        "bandId": "T1",
-        "discovery": 15.8,
-        "comprehension": 32.6,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.64,
-            62.64
-          ],
-          "overall": [
-            13.6,
-            48.6
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 32709,
-          "efficiencyScore": 26.4
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": true,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": false,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 381,
-      "categoryRank": 34,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "09bb0921a7d876a00abfe1f93cd3c4eb8b20d6e7896894a864b2fc907a9f60a0",
-        "environment": {
-          "harnessGitSha": "222e3bd4",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-05T21:50:05.264Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 27.6,
-          "min": 27.6,
-          "max": 27.6
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-05T21:50:05.264Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 27.6,
-          "bandId": "T1",
-          "rank": 305,
-          "categoryRank": 28
-        }
-      ]
-    },
-    {
-      "slug": "fal",
-      "name": "fal",
-      "domain": "fal.com",
-      "category": "ai",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 25.8,
-        "bandId": "T1",
-        "discovery": 5.3,
-        "comprehension": 34.6,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            14.57,
-            64.57
-          ],
-          "overall": [
-            11.8,
-            46.8
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 19133,
-          "efficiencyScore": 45.7
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": false,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": false,
-          "wellKnownMcp": false,
-          "mcpRegistry": true
-        },
-        "applicableTasks": 9
-      },
-      "rank": 383,
-      "categoryRank": 44,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "11c3836ed5c10683fc796ee364571aae1803db7db76e6b294331200ddb3153fc",
-        "environment": {
-          "harnessGitSha": "8fade105",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-09-04T09:23:24.556Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 25.8,
-          "min": 25.8,
-          "max": 25.8
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-09-04T09:23:24.556Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 25.8,
-          "bandId": "T1",
-          "rank": 290,
-          "categoryRank": 40
-        }
-      ]
-    },
-    {
-      "slug": "livemylegend",
-      "name": "Legends",
-      "domain": "livemylegend.com",
-      "category": "ai",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 25.7,
-        "bandId": "T1",
-        "discovery": 10.5,
-        "comprehension": 32.2,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            12.15,
-            62.15
-          ],
-          "overall": [
-            11.7,
-            46.7
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 37479,
-          "efficiencyScore": 21.5
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": false,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": true,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 384,
-      "categoryRank": 45,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "b5a0bc94e74295a8575afc495e9dfcdef2ad8dd45d9ad7f181cbdd2f5e5b8da0",
-        "environment": {
-          "harnessGitSha": "99199bfe",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-08-13T11:17:01.157Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 25.7,
-          "min": 25.7,
-          "max": 25.7
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-08-13T11:17:01.157Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 25.7,
-          "bandId": "T1",
-          "rank": 259,
-          "categoryRank": 38
-        }
-      ]
-    },
-    {
-      "slug": "basicmachines",
-      "name": "Basic Machines",
-      "domain": "basicmachines.co",
-      "category": "ai",
-      "surface": "docs",
-      "status": "scored",
-      "reason": null,
-      "reasonSummary": null,
-      "receipts": null,
-      "scores": {
-        "overall": 23.9,
-        "bandId": "T1",
-        "discovery": 0,
-        "comprehension": 34.1,
-        "capabilityFloor": "indeterminate",
-        "requestCoverage": null,
-        "ci": {
-          "comprehension": [
-            14.09,
-            64.09
-          ],
-          "overall": [
-            9.9,
-            44.9
-          ]
-        },
-        "borderline": true
-      },
-      "report": {
-        "closedBookBaseline": 0.3333333333333333,
-        "familiarity": 0.3333333333333333,
-        "closedBookRuns": 3,
-        "lift": 0,
-        "trapPassRate": 1,
-        "tokensToComprehension": {
-          "perPassedTask": 21849,
-          "efficiencyScore": 40.9
-        },
-        "signals": {
-          "llmsTxt": false,
-          "llmsFullTxt": false,
-          "robotsTxt": false,
-          "openApiSpec": false,
-          "agentsMd": false,
-          "sitemap": false,
-          "wellKnownMcp": false,
-          "mcpRegistry": false
-        },
-        "applicableTasks": 9
-      },
-      "rank": 385,
-      "categoryRank": 46,
-      "provenance": {
-        "harnessVersion": "3.0.1",
-        "taskBankVersion": "1.3.0",
-        "corpusHash": "21534e92a806cb8440418256d26276cf906c4995ab05eb9c915d20b24e0e4be9",
-        "environment": {
-          "harnessGitSha": "e01469cb",
-          "cliVersion": "2.1.202 (Claude Code)",
-          "node": "v22.22.0",
-          "host": "discry-scan-host"
-        },
-        "model": {
-          "id": "claude-opus-4-8",
-          "provider": "claude-cli",
-          "weightsHash": null
-        },
-        "scannedAt": "2026-08-04T20:36:36.403Z",
-        "runs": 3,
-        "invalidRuns": 0,
-        "scoreSpread": {
-          "median": 23.9,
-          "min": 23.9,
-          "max": 23.9
-        },
-        "groundTruth": "docs-attested"
-      },
-      "history": [
-        {
-          "scannedAt": "2026-07-17T09:04:32.036Z",
-          "surface": "docs",
-          "harnessVersion": "2.4.1",
-          "taskBankVersion": "1.1.0",
-          "status": "scored",
-          "overall": 22,
-          "grade": "F",
-          "rank": 144,
-          "categoryRank": 11
-        },
-        {
-          "scannedAt": "2026-08-04T20:36:36.403Z",
-          "surface": "docs",
-          "harnessVersion": "3.0.1",
-          "taskBankVersion": "1.3.0",
-          "status": "scored",
-          "overall": 23.9,
-          "bandId": "T1",
-          "rank": 260,
-          "categoryRank": 39
         }
       ]
     },
@@ -39147,8 +38127,8 @@
         },
         "applicableTasks": 14
       },
-      "rank": 386,
-      "categoryRank": 29,
+      "rank": 375,
+      "categoryRank": 27,
       "provenance": {
         "harnessVersion": "3.0.1",
         "taskBankVersion": "1.3.0",
@@ -39250,7 +38230,7 @@
         },
         "applicableTasks": 9
       },
-      "rank": 387,
+      "rank": 376,
       "categoryRank": 66,
       "provenance": {
         "harnessVersion": "3.0.1",
@@ -41336,6 +40316,382 @@
         },
         {
           "scannedAt": "2026-09-01T13:45:35.076Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "unreachable",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        }
+      ]
+    },
+    {
+      "slug": "basecamp",
+      "name": "Basecamp",
+      "domain": "basecamp.com",
+      "category": "productivity",
+      "surface": "docs",
+      "status": "unreachable",
+      "reason": "docs-unreachable: docs host(s) [github.com, api.basecamp.com] yielded 0 agent-readable tokens (< 15000); 0 shell page(s) detected; F6 fallback tried 13 URL(s) without finding a readable docs surface",
+      "reasonSummary": "Docs host returned nothing agent-readable.",
+      "receipts": [
+        {
+          "url": "https://github.com/basecamp/bc-api",
+          "kind": "docsUrl-resolution",
+          "status": 200,
+          "tokens": 6073,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://basecamp.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.basecamp.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.basecamp.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.basecamp.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.basecamp.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://github.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 200,
+          "tokens": 7163,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://docs.basecamp.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.basecamp.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.basecamp.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.basecamp.com/",
+          "kind": "subdomain-probe",
+          "status": 200,
+          "tokens": 2041,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://github.com/",
+          "kind": "subdomain-probe",
+          "status": 200,
+          "tokens": 2214,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://github.com/basecamp/bc-api.md",
+          "kind": "md-variant",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        }
+      ],
+      "scores": {
+        "overall": null,
+        "bandId": null,
+        "discovery": 60.5,
+        "comprehension": 0,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": null,
+        "borderline": false
+      },
+      "report": {
+        "closedBookBaseline": null,
+        "familiarity": null,
+        "closedBookRuns": null,
+        "lift": null,
+        "trapPassRate": null,
+        "tokensToComprehension": {
+          "perPassedTask": null,
+          "efficiencyScore": null
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": true,
+          "robotsTxt": true,
+          "openApiSpec": true,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": null
+      },
+      "rank": null,
+      "categoryRank": null,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "18e863a9a1220c0b8deeee45efd045214c27758dec7f6fd81ee9efa001d78b31",
+        "environment": {
+          "harnessGitSha": "a5238d6ea",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:01:27.327Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-03T06:20:43.148Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 33.3,
+          "bandId": "T1",
+          "rank": 268,
+          "categoryRank": 21
+        },
+        {
+          "scannedAt": "2026-12-03T18:01:27.327Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "unreachable",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        }
+      ]
+    },
+    {
+      "slug": "basicmachines",
+      "name": "Basic Machines",
+      "domain": "basicmachines.co",
+      "category": "ai",
+      "surface": "docs",
+      "status": "unreachable",
+      "reason": "docs-unreachable: docs host(s) [docs.basicmemory.com] yielded 0 agent-readable tokens (< 15000); 0 shell page(s) detected; F6 fallback tried 12 URL(s) without finding a readable docs surface",
+      "reasonSummary": "Docs host returned nothing agent-readable.",
+      "receipts": [
+        {
+          "url": "https://docs.basicmemory.com/",
+          "kind": "docsUrl-resolution",
+          "status": 200,
+          "tokens": 623,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://basicmachines.co/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.basicmachines.co/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.basicmachines.co/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.basicmachines.co/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.basicmachines.co/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.basicmemory.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 200,
+          "tokens": 4314,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://docs.basicmachines.co/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.basicmachines.co/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.basicmachines.co/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.basicmachines.co/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.basicmemory.com.md",
+          "kind": "md-variant",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        }
+      ],
+      "scores": {
+        "overall": null,
+        "bandId": null,
+        "discovery": 47.4,
+        "comprehension": 0,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": null,
+        "borderline": false
+      },
+      "report": {
+        "closedBookBaseline": null,
+        "familiarity": null,
+        "closedBookRuns": null,
+        "lift": null,
+        "trapPassRate": null,
+        "tokensToComprehension": {
+          "perPassedTask": null,
+          "efficiencyScore": null
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": true,
+          "robotsTxt": false,
+          "openApiSpec": true,
+          "agentsMd": false,
+          "sitemap": false,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": null
+      },
+      "rank": null,
+      "categoryRank": null,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "21534e92a806cb8440418256d26276cf906c4995ab05eb9c915d20b24e0e4be9",
+        "environment": {
+          "harnessGitSha": "a5238d6ea",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:02:17.911Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "groundTruth": "spec-verified"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-07-17T09:04:32.036Z",
+          "surface": "docs",
+          "harnessVersion": "2.4.1",
+          "taskBankVersion": "1.1.0",
+          "status": "scored",
+          "overall": 22,
+          "grade": "F",
+          "rank": 144,
+          "categoryRank": 11
+        },
+        {
+          "scannedAt": "2026-08-04T20:36:36.403Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 23.9,
+          "bandId": "T1",
+          "rank": 260,
+          "categoryRank": 39
+        },
+        {
+          "scannedAt": "2026-12-03T18:02:17.911Z",
           "surface": "docs",
           "harnessVersion": "3.0.1",
           "taskBankVersion": "1.3.0",
@@ -46076,6 +45432,178 @@
       ]
     },
     {
+      "slug": "insightly",
+      "name": "Insightly",
+      "domain": "insightly.com",
+      "category": "crm",
+      "surface": "docs",
+      "status": "unreachable",
+      "reason": "docs-unreachable: docs host(s) [api.insightly.com] yielded 3541 agent-readable tokens (< 15000); 1 shell page(s) detected; F6 fallback tried 11 URL(s) without finding a readable docs surface",
+      "reasonSummary": "Docs too thin to score: 3,541 agent-readable tokens.",
+      "receipts": [
+        {
+          "url": "https://api.insightly.com/v3.1/Help",
+          "kind": "docsUrl-resolution",
+          "status": 200,
+          "tokens": 3541,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://insightly.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 200,
+          "tokens": 2441,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://docs.insightly.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.insightly.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.insightly.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.insightly.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.insightly.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.insightly.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.insightly.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.insightly.com/",
+          "kind": "subdomain-probe",
+          "status": 200,
+          "tokens": 3541,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://api.insightly.com/v3.1/Help.md",
+          "kind": "md-variant",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        }
+      ],
+      "scores": {
+        "overall": null,
+        "bandId": null,
+        "discovery": 50,
+        "comprehension": 0,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": null,
+        "borderline": false
+      },
+      "report": {
+        "closedBookBaseline": null,
+        "familiarity": null,
+        "closedBookRuns": null,
+        "lift": null,
+        "trapPassRate": null,
+        "tokensToComprehension": {
+          "perPassedTask": null,
+          "efficiencyScore": null
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": true,
+          "robotsTxt": true,
+          "openApiSpec": true,
+          "agentsMd": false,
+          "sitemap": false,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": null
+      },
+      "rank": null,
+      "categoryRank": null,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "990586ebf0e1553de0b7014b90666218a85d9db102cdfb51f3f5653e14cd10a3",
+        "environment": {
+          "harnessGitSha": "a5238d6ea",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:00:08.198Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-04T22:39:05.559Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 27.6,
+          "bandId": "T1",
+          "rank": 295,
+          "categoryRank": 16
+        },
+        {
+          "scannedAt": "2026-12-03T18:00:08.198Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "unreachable",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        }
+      ]
+    },
+    {
       "slug": "instacart",
       "name": "instacart",
       "domain": "instacart.com",
@@ -46740,6 +46268,193 @@
       "history": [
         {
           "scannedAt": "2026-09-05T05:02:38.557Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "unreachable",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        }
+      ]
+    },
+    {
+      "slug": "lucinity",
+      "name": "Lucinity",
+      "domain": "lucinity.com",
+      "category": "analytics",
+      "surface": "docs",
+      "status": "unreachable",
+      "reason": "docs-unreachable: docs host(s) [docs.lucinity.com] yielded 6000 agent-readable tokens (< 15000); 3 shell page(s) detected; F6 fallback tried 10 URL(s) without finding a readable docs surface",
+      "reasonSummary": "Docs too thin to score: 6,000 agent-readable tokens.",
+      "receipts": [
+        {
+          "url": "https://docs.lucinity.com/",
+          "kind": "docsUrl-resolution",
+          "status": 200,
+          "tokens": 43264,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://lucinity.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.lucinity.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.lucinity.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.lucinity.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.lucinity.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.lucinity.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.lucinity.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.lucinity.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.lucinity.com.md",
+          "kind": "md-variant",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        }
+      ],
+      "scores": {
+        "overall": null,
+        "bandId": null,
+        "discovery": 26.3,
+        "comprehension": 0,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": null,
+        "borderline": false
+      },
+      "report": {
+        "closedBookBaseline": null,
+        "familiarity": null,
+        "closedBookRuns": null,
+        "lift": null,
+        "trapPassRate": null,
+        "tokensToComprehension": {
+          "perPassedTask": null,
+          "efficiencyScore": null
+        },
+        "signals": {
+          "llmsTxt": false,
+          "llmsFullTxt": false,
+          "robotsTxt": true,
+          "openApiSpec": false,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": null
+      },
+      "rank": null,
+      "categoryRank": null,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "948d5914f363f2fcb75ae55043b3ba1db96ada26e77c74fbe68b96dd240055d5",
+        "environment": {
+          "harnessGitSha": "a5238d6ea",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:00:53.121Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-07-16T19:50:10.509Z",
+          "surface": "docs",
+          "harnessVersion": "2.4.1",
+          "taskBankVersion": "1.0.0",
+          "status": "docs-unreachable",
+          "overall": 7.9,
+          "grade": "F",
+          "rank": null,
+          "categoryRank": null
+        },
+        {
+          "scannedAt": "2026-08-13T19:30:06.875Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "unreachable",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        },
+        {
+          "scannedAt": "2026-09-22T18:33:26.498Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 51.9,
+          "bandId": "T2",
+          "rank": 245,
+          "categoryRank": 21
+        },
+        {
+          "scannedAt": "2026-12-03T18:00:53.121Z",
           "surface": "docs",
           "harnessVersion": "3.0.1",
           "taskBankVersion": "1.3.0",
@@ -48301,6 +48016,178 @@
       ]
     },
     {
+      "slug": "revolut",
+      "name": "Revolut",
+      "domain": "revolut.com",
+      "category": "payments",
+      "surface": "docs",
+      "status": "blocked",
+      "reason": "blocked: docs host(s) [developer.revolut.com] refused agent fetches (401/403/429 across F6 probes, after retry-with-backoff); 0 agent-readable tokens (< 15000); F6 fallback tried 11 URL(s)",
+      "reasonSummary": "Docs host refuses automated fetches.",
+      "receipts": [
+        {
+          "url": "https://developer.revolut.com/docs/",
+          "kind": "docsUrl-resolution",
+          "status": 403,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://revolut.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 403,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.revolut.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.revolut.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 403,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.revolut.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 403,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.revolut.com/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.revolut.com/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.revolut.com/",
+          "kind": "subdomain-probe",
+          "status": 403,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.revolut.com/",
+          "kind": "subdomain-probe",
+          "status": 403,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.revolut.com/",
+          "kind": "subdomain-probe",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.revolut.com/docs.md",
+          "kind": "md-variant",
+          "status": 403,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        }
+      ],
+      "scores": {
+        "overall": null,
+        "bandId": null,
+        "discovery": 28.9,
+        "comprehension": 0,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": null,
+        "borderline": false
+      },
+      "report": {
+        "closedBookBaseline": null,
+        "familiarity": null,
+        "closedBookRuns": null,
+        "lift": null,
+        "trapPassRate": null,
+        "tokensToComprehension": {
+          "perPassedTask": null,
+          "efficiencyScore": null
+        },
+        "signals": {
+          "llmsTxt": false,
+          "llmsFullTxt": false,
+          "robotsTxt": true,
+          "openApiSpec": true,
+          "agentsMd": false,
+          "sitemap": false,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": null
+      },
+      "rank": null,
+      "categoryRank": null,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment": {
+          "harnessGitSha": "0b09efbf2",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:27:20.037Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-09-05T21:50:05.264Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 27.6,
+          "bandId": "T1",
+          "rank": 305,
+          "categoryRank": 28
+        },
+        {
+          "scannedAt": "2026-12-03T18:27:20.037Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "blocked",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        }
+      ]
+    },
+    {
       "slug": "runpod",
       "name": "Runpod",
       "domain": "runpod.com",
@@ -49848,6 +49735,382 @@
         },
         {
           "scannedAt": "2026-08-28T12:47:43.895Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "unreachable",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        }
+      ]
+    },
+    {
+      "slug": "voicemod",
+      "name": "Voicemod",
+      "domain": "voicemod.net",
+      "category": "ai",
+      "surface": "docs",
+      "status": "unreachable",
+      "reason": "docs-unreachable: docs host(s) [control-api.voicemod.net] yielded 357 agent-readable tokens (< 15000); 1 shell page(s) detected; F6 fallback tried 12 URL(s) without finding a readable docs surface",
+      "reasonSummary": "Docs too thin to score: 357 agent-readable tokens.",
+      "receipts": [
+        {
+          "url": "https://control-api.voicemod.net/",
+          "kind": "docsUrl-resolution",
+          "status": 200,
+          "tokens": 357,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://voicemod.net/llms.txt",
+          "kind": "llms-txt",
+          "status": 200,
+          "tokens": 12683,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://docs.voicemod.net/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.voicemod.net/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.voicemod.net/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.voicemod.net/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://control-api.voicemod.net/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.voicemod.net/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.voicemod.net/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.voicemod.net/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.voicemod.net/",
+          "kind": "subdomain-probe",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://control-api.voicemod.net.md",
+          "kind": "md-variant",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        }
+      ],
+      "scores": {
+        "overall": null,
+        "bandId": null,
+        "discovery": 28.9,
+        "comprehension": 0,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": null,
+        "borderline": false
+      },
+      "report": {
+        "closedBookBaseline": null,
+        "familiarity": null,
+        "closedBookRuns": null,
+        "lift": null,
+        "trapPassRate": null,
+        "tokensToComprehension": {
+          "perPassedTask": null,
+          "efficiencyScore": null
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": false,
+          "robotsTxt": true,
+          "openApiSpec": false,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": false,
+          "mcpRegistry": false
+        },
+        "applicableTasks": null
+      },
+      "rank": null,
+      "categoryRank": null,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "381a88ad6381517f2d8a7587d0c1ce8b5c634d99c3953bc944b8e61a2cd3592a",
+        "environment": {
+          "harnessGitSha": "0b09efbf2",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:23:57.268Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-08-28T12:56:43.250Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 33.7,
+          "bandId": "T1",
+          "rank": 253,
+          "categoryRank": 37
+        },
+        {
+          "scannedAt": "2026-12-03T18:23:57.268Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "unreachable",
+          "overall": null,
+          "bandId": null,
+          "rank": null,
+          "categoryRank": null
+        }
+      ]
+    },
+    {
+      "slug": "web3auth",
+      "name": "Web3Auth",
+      "domain": "web3auth.io",
+      "category": "auth",
+      "surface": "docs",
+      "status": "unreachable",
+      "reason": "docs-unreachable: docs host(s) [docs.metamask.io, docs.metamask.com] yielded 0 agent-readable tokens (< 15000); 1 shell page(s) detected; F6 fallback tried 13 URL(s) without finding a readable docs surface",
+      "reasonSummary": "Docs render as JavaScript shells; nothing agent-readable.",
+      "receipts": [
+        {
+          "url": "https://docs.metamask.io/embedded-wallets/",
+          "kind": "docsUrl-resolution",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://web3auth.io/llms.txt",
+          "kind": "llms-txt",
+          "status": 200,
+          "tokens": 252,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://docs.web3auth.io/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.web3auth.io/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.web3auth.io/llms.txt",
+          "kind": "llms-txt",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.web3auth.io/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.metamask.io/llms.txt",
+          "kind": "llms-txt",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.web3auth.io/",
+          "kind": "subdomain-probe",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developer.web3auth.io/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://developers.web3auth.io/",
+          "kind": "subdomain-probe",
+          "status": 0,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://api.web3auth.io/",
+          "kind": "subdomain-probe",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        },
+        {
+          "url": "https://docs.metamask.io/",
+          "kind": "subdomain-probe",
+          "status": 200,
+          "tokens": 299,
+          "outcome": "readable"
+        },
+        {
+          "url": "https://docs.metamask.io/embedded-wallets.md",
+          "kind": "md-variant",
+          "status": 404,
+          "tokens": 0,
+          "outcome": "fetch-failed"
+        }
+      ],
+      "scores": {
+        "overall": null,
+        "bandId": null,
+        "discovery": 55.3,
+        "comprehension": 0,
+        "capabilityFloor": "not-agent-ready",
+        "requestCoverage": null,
+        "ci": null,
+        "borderline": false
+      },
+      "report": {
+        "closedBookBaseline": null,
+        "familiarity": null,
+        "closedBookRuns": null,
+        "lift": null,
+        "trapPassRate": null,
+        "tokensToComprehension": {
+          "perPassedTask": null,
+          "efficiencyScore": null
+        },
+        "signals": {
+          "llmsTxt": true,
+          "llmsFullTxt": true,
+          "robotsTxt": true,
+          "openApiSpec": true,
+          "agentsMd": false,
+          "sitemap": true,
+          "wellKnownMcp": true,
+          "mcpRegistry": false
+        },
+        "applicableTasks": null
+      },
+      "rank": null,
+      "categoryRank": null,
+      "provenance": {
+        "harnessVersion": "3.0.1",
+        "taskBankVersion": "1.3.0",
+        "corpusHash": "9a6635b9c48e975d96fc2d4f3313a6ab5e45a4bc1bd9d44c0eb9e846fd51c9f0",
+        "environment": {
+          "harnessGitSha": "a5238d6ea",
+          "cliVersion": "2.1.299 (Claude Code)",
+          "node": "v22.22.0",
+          "host": "discry-scan-host"
+        },
+        "model": {
+          "id": "claude-opus-4-8",
+          "provider": "claude-cli",
+          "weightsHash": null
+        },
+        "scannedAt": "2026-12-03T18:01:48.914Z",
+        "runs": 3,
+        "invalidRuns": 0,
+        "scoreSpread": {
+          "median": null,
+          "min": null,
+          "max": null
+        },
+        "groundTruth": "docs-attested"
+      },
+      "history": [
+        {
+          "scannedAt": "2026-07-14T00:48:52.477Z",
+          "surface": "docs",
+          "harnessVersion": "2.4.0",
+          "taskBankVersion": "1.1.0",
+          "status": "scored",
+          "overall": 38.6,
+          "grade": "F",
+          "rank": 130,
+          "categoryRank": 15
+        },
+        {
+          "scannedAt": "2026-08-28T18:24:37.133Z",
+          "surface": "docs",
+          "harnessVersion": "3.0.1",
+          "taskBankVersion": "1.3.0",
+          "status": "scored",
+          "overall": 40.6,
+          "bandId": "T2",
+          "rank": 231,
+          "categoryRank": 15
+        },
+        {
+          "scannedAt": "2026-12-03T18:01:48.914Z",
           "surface": "docs",
           "harnessVersion": "3.0.1",
           "taskBankVersion": "1.3.0",

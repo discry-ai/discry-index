@@ -1,7 +1,7 @@
 {
   "slug": "streak",
   "discovery": {
-    "score": 73.7,
+    "score": 68.4,
     "checks": {
       "llmsTxt": {
         "result": "pass",
@@ -18,7 +18,7 @@
       },
       "openApiSpec": {
         "result": "pass",
-        "detail": "58 endpoints",
+        "detail": "103 endpoints",
         "url": "https://streak.com/api/openapi.json"
       },
       "agentsMd": {
@@ -34,13 +34,13 @@
         "detail": "not present"
       },
       "mcpRegistry": {
-        "result": "pass",
-        "detail": "smithery match for \"streak\""
+        "result": "fail",
+        "detail": "not found in probed registries"
       }
     }
   },
   "comprehension": {
-    "score": 32.6,
+    "score": 54.3,
     "affectedCriteria": [
       "factual"
     ],
@@ -76,7 +76,7 @@
     "taskBankVersion": "1.3.0",
     "referenceTier": "opus",
     "runs": 3,
-    "lastAssessed": "2026-09-27T10:13:18.087Z",
+    "lastAssessed": "2026-12-03T17:59:19.546Z",
     "derivation": "majority-across-reference-tier-runs"
   }
 }
