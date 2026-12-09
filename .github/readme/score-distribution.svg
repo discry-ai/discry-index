@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="400" viewBox="0 0 880 400" role="img" aria-label="Histogram of Discry Scores for 376 APIs; median 68.7">
+<rect x="0.5" y="0.5" width="879" height="399" rx="14" fill="#0A0B14" stroke="#1C1F3A"/>
+<text x="32" y="46" font-family="'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="22" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">How well can agents read an API's docs?</text>
+<text x="32" y="72" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">Discry Score (0–100) for 376 public APIs. Each bar counts the APIs in a 5-point range.</text>
+<rect x="58" y="104" width="194" height="3" rx="1.5" fill="#56698F"/>
+<text x="155" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4ECD8" fill-opacity="1" text-anchor="middle">Opaque</text>
+<text x="155" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">34 APIs</text>
+<rect x="256" y="104" width="194" height="3" rx="1.5" fill="#8A7E8E"/>
+<text x="353" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4ECD8" fill-opacity="1" text-anchor="middle">Murky</text>
+<text x="353" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">96 APIs</text>
+<rect x="454" y="104" width="144.5" height="3" rx="1.5" fill="#C98E6E"/>
+<text x="526.25" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4ECD8" fill-opacity="1" text-anchor="middle">Legible</text>
+<text x="526.25" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">134 APIs</text>
+<rect x="602.5" y="104" width="95" height="3" rx="1.5" fill="#E8B06A"/>
+<text x="650" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4ECD8" fill-opacity="1" text-anchor="middle">Clear</text>
+<text x="650" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">89 APIs</text>
+<rect x="701.5" y="104" width="144.5" height="3" rx="1.5" fill="#FFC24A"/>
+<text x="773.75" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F4ECD8" fill-opacity="1" text-anchor="middle">Sharp</text>
+<text x="773.75" y="142" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">23 APIs</text>
+<path d="M57,330V326.8965517241379Q57,323.7931034482759 60.103448275862064,323.7931034482759H101.39655172413794Q104.5,323.7931034482759 104.5,326.8965517241379V330Z" fill="#56698F"><title>20–25: 2 APIs</title></path>
+<path d="M106.5,330V326.8965517241379Q106.5,323.7931034482759 109.60344827586206,323.7931034482759H150.89655172413794Q154,323.7931034482759 154,326.8965517241379V330Z" fill="#56698F"><title>25–30: 2 APIs</title></path>
+<path d="M156,330V299.86206896551727Q156,295.86206896551727 160,295.86206896551727H199.5Q203.5,295.86206896551727 203.5,299.86206896551727V330Z" fill="#56698F"><title>30–35: 11 APIs</title></path>
+<path d="M205.5,330V275.0344827586207Q205.5,271.0344827586207 209.5,271.0344827586207H249Q253,271.0344827586207 253,275.0344827586207V330Z" fill="#56698F"><title>35–40: 19 APIs</title></path>
+<path d="M255,330V268.82758620689657Q255,264.82758620689657 259,264.82758620689657H298.5Q302.5,264.82758620689657 302.5,268.82758620689657V330Z" fill="#8A7E8E"><title>40–45: 21 APIs</title></path>
+<path d="M304.5,330V278.13793103448273Q304.5,274.13793103448273 308.5,274.13793103448273H348Q352,274.13793103448273 352,278.13793103448273V330Z" fill="#8A7E8E"><title>45–50: 18 APIs</title></path>
+<path d="M354,330V253.31034482758622Q354,249.31034482758622 358,249.31034482758622H397.5Q401.5,249.31034482758622 401.5,253.31034482758622V330Z" fill="#8A7E8E"><title>50–55: 26 APIs</title></path>
+<path d="M403.5,330V237.79310344827587Q403.5,233.79310344827587 407.5,233.79310344827587H447Q451,233.79310344827587 451,237.79310344827587V330Z" fill="#8A7E8E"><title>55–60: 31 APIs</title></path>
+<path d="M453,330V234.68965517241378Q453,230.68965517241378 457,230.68965517241378H496.5Q500.5,230.68965517241378 500.5,234.68965517241378V330Z" fill="#C98E6E"><title>60–65: 32 APIs</title></path>
+<path d="M502.5,330V197.44827586206898Q502.5,193.44827586206898 506.5,193.44827586206898H546Q550,193.44827586206898 550,197.44827586206898V330Z" fill="#C98E6E"><title>65–70: 44 APIs</title></path>
+<path d="M552,330V154Q552,150 556,150H595.5Q599.5,150 599.5,154V330Z" fill="#C98E6E"><title>70–75: 58 APIs</title></path>
+<path d="M601.5,330V160.20689655172413Q601.5,156.20689655172413 605.5,156.20689655172413H645Q649,156.20689655172413 649,160.20689655172413V330Z" fill="#E8B06A"><title>75–80: 56 APIs</title></path>
+<path d="M651,330V231.58620689655172Q651,227.58620689655172 655,227.58620689655172H694.5Q698.5,227.58620689655172 698.5,231.58620689655172V330Z" fill="#E8B06A"><title>80–85: 33 APIs</title></path>
+<path d="M700.5,330V275.0344827586207Q700.5,271.0344827586207 704.5,271.0344827586207H744Q748,271.0344827586207 748,275.0344827586207V330Z" fill="#FFC24A"><title>85–90: 19 APIs</title></path>
+<path d="M750,330V324.6896551724138Q750,320.6896551724138 754,320.6896551724138H793.5Q797.5,320.6896551724138 797.5,324.6896551724138V330Z" fill="#FFC24A"><title>90–95: 3 APIs</title></path>
+<path d="M799.5,330V328.44827586206895Q799.5,326.8965517241379 801.051724137931,326.8965517241379H845.448275862069Q847,326.8965517241379 847,328.44827586206895V330Z" fill="#FFC24A"><title>95–100: 1 APIs</title></path>
+<line x1="538.13" x2="538.13" y1="146" y2="330" stroke="#F4ECD8" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="532.13" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="end">median 68.7</text>
+<line x1="56" x2="848" y1="330" y2="330" stroke="#5A6B8C"/>
+<text x="56" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">20</text>
+<text x="155" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">30</text>
+<text x="254" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">40</text>
+<text x="353" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">50</text>
+<text x="452" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">60</text>
+<text x="551" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">70</text>
+<text x="650" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">80</text>
+<text x="749" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">90</text>
+<text x="848" y="350" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">100</text>
+<text x="848" y="378" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="end">Highest: Firecrawl 96.2  ·  data/index-v2.json, instrument 3.0.1</text>
+</svg>

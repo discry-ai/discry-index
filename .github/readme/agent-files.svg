@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="482" viewBox="0 0 880 482" role="img" aria-label="Adoption of agent-facing files and median Discry Score with and without each">
+<rect x="0.5" y="0.5" width="879" height="481" rx="14" fill="#0A0B14" stroke="#1C1F3A"/>
+<text x="32" y="46" font-family="'Iowan Old Style', 'Palatino Linotype', Georgia, serif" font-size="22" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">What the docs agents read best have in common</text>
+<text x="32" y="72" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">Share of the 376 scored APIs that publish each agent-facing file, and their median Discry Score with and without it.</text>
+<text x="220" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">APIs that publish it</text>
+<text x="470" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">Median score</text>
+<circle cx="566" cy="110" r="5" fill="#5A6B8C"/><text x="576" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">without</text>
+<circle cx="636" cy="110" r="5" fill="#FFB23E"/><text x="646" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">with</text>
+<line x1="470" x2="470" y1="128" y2="400" stroke="#1C1F3A"/>
+<text x="470" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">50</text>
+<line x1="593.3333333333334" x2="593.3333333333334" y1="128" y2="400" stroke="#1C1F3A"/>
+<text x="593.3333333333334" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">60</text>
+<line x1="716.6666666666666" x2="716.6666666666666" y1="128" y2="400" stroke="#1C1F3A"/>
+<text x="716.6666666666666" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">70</text>
+<line x1="840" x2="840" y1="128" y2="400" stroke="#1C1F3A"/>
+<text x="840" y="418" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="middle">80</text>
+<text x="32" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">robots.txt</text>
+<rect x="220" y="139" width="180" height="10" rx="5" fill="#13152A"/>
+<rect x="220" y="139" width="168.031914893617" height="10" rx="5" fill="#F4ECD8" fill-opacity="0.85"/>
+<text x="410" y="148" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">93%</text>
+<line x1="529.1999999999999" x2="706.8000000000001" y1="144" y2="144" stroke="#A9A49A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="529.1999999999999" cy="144" r="5" fill="#5A6B8C" stroke="#0A0B14" stroke-width="2"><title>without: 54.8</title></circle>
+<circle cx="706.8000000000001" cy="144" r="5" fill="#FFB23E" stroke="#0A0B14" stroke-width="2"><title>with: 69.2 (n=351)</title></circle>
+<text x="32" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">llms.txt</text>
+<rect x="220" y="173" width="180" height="10" rx="5" fill="#13152A"/>
+<rect x="220" y="173" width="150.79787234042553" height="10" rx="5" fill="#F4ECD8" fill-opacity="0.85"/>
+<text x="410" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">84%</text>
+<line x1="534.1333333333333" x2="720.3666666666666" y1="178" y2="178" stroke="#A9A49A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="534.1333333333333" cy="178" r="5" fill="#5A6B8C" stroke="#0A0B14" stroke-width="2"><title>without: 55.2</title></circle>
+<circle cx="720.3666666666666" cy="178" r="5" fill="#FFB23E" stroke="#0A0B14" stroke-width="2"><title>with: 70.3 (n=315)</title></circle>
+<text x="32" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">sitemap.xml</text>
+<rect x="220" y="207" width="180" height="10" rx="5" fill="#13152A"/>
+<rect x="220" y="207" width="146.01063829787233" height="10" rx="5" fill="#F4ECD8" fill-opacity="0.85"/>
+<text x="410" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">81%</text>
+<line x1="597.0333333333333" x2="710.5" y1="212" y2="212" stroke="#A9A49A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="597.0333333333333" cy="212" r="5" fill="#5A6B8C" stroke="#0A0B14" stroke-width="2"><title>without: 60.3</title></circle>
+<circle cx="710.5" cy="212" r="5" fill="#FFB23E" stroke="#0A0B14" stroke-width="2"><title>with: 69.5 (n=305)</title></circle>
+<text x="32" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">llms-full.txt</text>
+<rect x="220" y="241" width="180" height="10" rx="5" fill="#13152A"/>
+<rect x="220" y="241" width="98.13829787234043" height="10" rx="5" fill="#F4ECD8" fill-opacity="0.85"/>
+<text x="410" y="250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">55%</text>
+<line x1="638.9666666666667" x2="754.8999999999999" y1="246" y2="246" stroke="#A9A49A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="638.9666666666667" cy="246" r="5" fill="#5A6B8C" stroke="#0A0B14" stroke-width="2"><title>without: 63.7</title></circle>
+<circle cx="754.8999999999999" cy="246" r="5" fill="#FFB23E" stroke="#0A0B14" stroke-width="2"><title>with: 73.1 (n=205)</title></circle>
+<text x="32" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">OpenAPI spec</text>
+<rect x="220" y="275" width="180" height="10" rx="5" fill="#13152A"/>
+<rect x="220" y="275" width="83.29787234042553" height="10" rx="5" fill="#F4ECD8" fill-opacity="0.85"/>
+<text x="410" y="284" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">46%</text>
+<line x1="641.4333333333333" x2="760.4500000000002" y1="280" y2="280" stroke="#A9A49A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="641.4333333333333" cy="280" r="5" fill="#5A6B8C" stroke="#0A0B14" stroke-width="2"><title>without: 63.9</title></circle>
+<circle cx="760.4500000000002" cy="280" r="5" fill="#FFB23E" stroke="#0A0B14" stroke-width="2"><title>with: 73.6 (n=174)</title></circle>
+<text x="32" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">MCP Registry listing</text>
+<rect x="220" y="309" width="180" height="10" rx="5" fill="#13152A"/>
+<rect x="220" y="309" width="56.01063829787235" height="10" rx="5" fill="#F4ECD8" fill-opacity="0.85"/>
+<text x="410" y="318" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">31%</text>
+<line x1="669.8000000000001" x2="748.7333333333333" y1="314" y2="314" stroke="#A9A49A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="669.8000000000001" cy="314" r="5" fill="#5A6B8C" stroke="#0A0B14" stroke-width="2"><title>without: 66.2</title></circle>
+<circle cx="748.7333333333333" cy="314" r="5" fill="#FFB23E" stroke="#0A0B14" stroke-width="2"><title>with: 72.6 (n=117)</title></circle>
+<text x="32" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">/.well-known MCP</text>
+<rect x="220" y="343" width="180" height="10" rx="5" fill="#13152A"/>
+<rect x="220" y="343" width="17.23404255319149" height="10" rx="5" fill="#F4ECD8" fill-opacity="0.85"/>
+<text x="410" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">10%</text>
+<line x1="694.4666666666665" x2="780.7999999999998" y1="348" y2="348" stroke="#A9A49A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="694.4666666666665" cy="348" r="5" fill="#5A6B8C" stroke="#0A0B14" stroke-width="2"><title>without: 68.2</title></circle>
+<circle cx="780.7999999999998" cy="348" r="5" fill="#FFB23E" stroke="#0A0B14" stroke-width="2"><title>with: 75.2 (n=36)</title></circle>
+<text x="792.7999999999998" y="352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">n=36</text>
+<text x="32" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">AGENTS.md</text>
+<rect x="220" y="377" width="180" height="10" rx="5" fill="#13152A"/>
+<rect x="220" y="377" width="10" height="10" rx="5" fill="#F4ECD8" fill-opacity="0.85"/>
+<text x="410" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400" fill="#F4ECD8" fill-opacity="1" text-anchor="start">3%</text>
+<line x1="697.5500000000001" x2="770.9333333333334" y1="382" y2="382" stroke="#A9A49A" stroke-opacity="0.5" stroke-width="2"/>
+<circle cx="697.5500000000001" cy="382" r="5" fill="#5A6B8C" stroke="#0A0B14" stroke-width="2"><title>without: 68.5</title></circle>
+<circle cx="770.9333333333334" cy="382" r="5" fill="#FFB23E" stroke="#0A0B14" stroke-width="2"><title>with: 74.4 (n=12)</title></circle>
+<text x="782.9333333333334" y="386" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">n=12</text>
+<text x="32" y="460" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#A9A49A" fill-opacity="1" text-anchor="start">Discovery checks feed the score, so part of each gap is by construction. A comparison across the Index, not a controlled test.</text>
+</svg>
