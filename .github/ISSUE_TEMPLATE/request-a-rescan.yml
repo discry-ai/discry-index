@@ -1,0 +1,31 @@
+name: Request a rescan
+description: You changed your docs or discovery files since the last scan. Ask for the API to be scanned again in the next batch.
+labels: [rescan]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Scans run in batches a few times a year, so a rescan waits for the next batch. The new score is published when the batch is, and it can go up or down. Only scans Discry runs enter the Index.
+  - type: input
+    id: slug
+    attributes:
+      label: API slug or profile URL
+      description: As shown in the profile URL, for example `stripe` from index.discry.ai/api/stripe.
+      placeholder: stripe
+    validations:
+      required: true
+  - type: textarea
+    id: changed
+    attributes:
+      label: What changed
+      description: For example, "published llms.txt" or "moved the API reference off client-side rendering".
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where to see it
+      description: A public URL that shows the change.
+      placeholder: https://docs.example.com/llms.txt
+    validations:
+      required: true

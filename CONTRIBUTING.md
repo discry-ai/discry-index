@@ -26,6 +26,10 @@ Requests are reviewed about once a month and scan batches run a few times a year
 
 Outside the project, only the public tasks can be reproduced. Most tasks are held out, so a full score cannot be recomputed from the repo alone.
 
+## Rescans
+
+Fixed something since your API was scanned? Use the "Request a rescan" issue form. Requests are reviewed in the monthly pass and queued for the next scan batch; the issue is labelled `queued` when that happens. The new score can go up or down.
+
 ## Corrections
 
 To report a wrong score, use the "Report a wrong score" issue form, or write to legal@discry.ai.
