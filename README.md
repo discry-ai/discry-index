@@ -30,7 +30,7 @@ Every score comes in two parts because the two fail differently. Postmark scores
 The Index is an MCP server. In Claude Code:
 
 ```sh
-claude mcp add --transport http discry https://index.discry.ai/mcp
+claude mcp add --transport http discry https://index.discry.ai/api/mcp
 ```
 
 Then ask something like *"Which email API do agents read best?"* or *"What does Discry say about Stripe's docs?"*. Two tools, both read-only: `discry_find` (search by need or category) and `discry_profile` (the full score for one API). Install steps for Cursor, VS Code and other clients are at [index.discry.ai/mcp](https://index.discry.ai/mcp).
